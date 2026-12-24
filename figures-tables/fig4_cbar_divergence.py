@@ -36,7 +36,7 @@ from style import DOUBLE_COL, DPI, clean_axes, panel_label
 # ── Configuration ──────────────────────────────────────────────────────────
 NE_VALUES    = [20, 50, 100]
 H2_VALUES    = [0.1, 0.3, 0.5]
-PANEL_LABELS = ['(A)', '(B)', '(C)']
+PANEL_LABELS = ['(a)', '(b)', '(c)']
 
 # One colour per h2 value (Paul Tol muted set, same hues as Ne palette)
 H2_COLORS = {

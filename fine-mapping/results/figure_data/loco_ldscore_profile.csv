@@ -1,0 +1,181 @@
+population,maf_class,kind,window,median_kb,p10_kb,p90_kb
+Duroc,all,cumulative,±2 Mb,437.82,153.3,944.17
+Duroc,all,cumulative,±5 Mb,594.55,220.67,1387.5
+Duroc,all,cumulative,±10 Mb,697.8,260.56,1684.6
+Duroc,all,cumulative,±20 Mb,777.32,272.82,1924.5
+Duroc,all,cumulative,whole chromosome,856.45,141.84,2362.2
+Duroc,all,band,2-5 Mb,144.97,22.07,836.67
+Duroc,all,band,5-10 Mb,89.648,-6.0416,614.8
+Duroc,all,band,10-20 Mb,61.985,-36.264,531.46
+Duroc,all,band,>20 Mb,19.743,-336.32,858.06
+Duroc,0.01-0.05,cumulative,±2 Mb,302.52,65.265,783.69
+Duroc,0.01-0.05,cumulative,±5 Mb,392.76,87.761,1162.6
+Duroc,0.01-0.05,cumulative,±10 Mb,447.46,94.04,1328.1
+Duroc,0.01-0.05,cumulative,±20 Mb,479.87,77.305,1511.7
+Duroc,0.01-0.05,cumulative,whole chromosome,459.99,-113.69,1638.1
+Duroc,0.01-0.05,band,2-5 Mb,73.854,-7.3269,721.36
+Duroc,0.01-0.05,band,5-10 Mb,35.904,-27.948,403.6
+Duroc,0.01-0.05,band,10-20 Mb,11.766,-63.386,335.62
+Duroc,0.01-0.05,band,>20 Mb,-74.691,-423.46,592.64
+Duroc,0.05-0.10,cumulative,±2 Mb,401.68,130.9,938.82
+Duroc,0.05-0.10,cumulative,±5 Mb,536.29,197.84,1400.5
+Duroc,0.05-0.10,cumulative,±10 Mb,634.05,237.99,1620.7
+Duroc,0.05-0.10,cumulative,±20 Mb,720.77,252.07,1867.4
+Duroc,0.05-0.10,cumulative,whole chromosome,792.58,125.98,2277.9
+Duroc,0.05-0.10,band,2-5 Mb,134.05,19.978,906.68
+Duroc,0.05-0.10,band,5-10 Mb,86.764,-7.8215,588.05
+Duroc,0.05-0.10,band,10-20 Mb,64.072,-36.5,516.47
+Duroc,0.05-0.10,band,>20 Mb,30.641,-312.89,751.52
+Duroc,0.10-0.20,cumulative,±2 Mb,448.68,172.83,940.21
+Duroc,0.10-0.20,cumulative,±5 Mb,610.76,253.25,1368.4
+Duroc,0.10-0.20,cumulative,±10 Mb,710.62,305.88,1663.6
+Duroc,0.10-0.20,cumulative,±20 Mb,803.83,329.99,1867.5
+Duroc,0.10-0.20,cumulative,whole chromosome,898.52,215.47,2347
+Duroc,0.10-0.20,band,2-5 Mb,150.79,31.849,760.96
+Duroc,0.10-0.20,band,5-10 Mb,97.148,2.5575,625.82
+Duroc,0.10-0.20,band,10-20 Mb,68.341,-29.981,535.08
+Duroc,0.10-0.20,band,>20 Mb,43.114,-332.27,881.07
+Duroc,0.20-0.50,cumulative,±2 Mb,483.88,215.3,996.79
+Duroc,0.20-0.50,cumulative,±5 Mb,675.38,315.27,1481.3
+Duroc,0.20-0.50,cumulative,±10 Mb,792.79,374.91,1833.3
+Duroc,0.20-0.50,cumulative,±20 Mb,884.22,398.37,2084.7
+Duroc,0.20-0.50,cumulative,whole chromosome,1006.6,297.32,2541.4
+Duroc,0.20-0.50,band,2-5 Mb,171.87,44.448,881.51
+Duroc,0.20-0.50,band,5-10 Mb,109.6,6.3551,707.93
+Duroc,0.20-0.50,band,10-20 Mb,79.51,-23.367,583.86
+Duroc,0.20-0.50,band,>20 Mb,54.303,-290.85,956.72
+Holstein bulls,all,cumulative,±2 Mb,193.37,67.415,363
+Holstein bulls,all,cumulative,±5 Mb,330.02,111.57,604.3
+Holstein bulls,all,cumulative,±10 Mb,446.65,150.12,824.36
+Holstein bulls,all,cumulative,±20 Mb,531.52,180.72,1001.3
+Holstein bulls,all,cumulative,whole chromosome,574.08,199.33,1120.8
+Holstein bulls,all,band,2-5 Mb,140.53,41.008,278.35
+Holstein bulls,all,band,5-10 Mb,117.31,29.167,267.06
+Holstein bulls,all,band,10-20 Mb,82.702,13.039,240.73
+Holstein bulls,all,band,>20 Mb,36.695,-32.369,188.99
+Holstein bulls,0.01-0.05,cumulative,±2 Mb,76.827,27.127,176.71
+Holstein bulls,0.01-0.05,cumulative,±5 Mb,125.24,44.921,287.17
+Holstein bulls,0.01-0.05,cumulative,±10 Mb,169.67,61.725,395.34
+Holstein bulls,0.01-0.05,cumulative,±20 Mb,210.81,73.563,496.03
+Holstein bulls,0.01-0.05,cumulative,whole chromosome,252.55,67.478,592.4
+Holstein bulls,0.01-0.05,band,2-5 Mb,47.706,12.756,127.84
+Holstein bulls,0.01-0.05,band,5-10 Mb,43.891,7.67,128.58
+Holstein bulls,0.01-0.05,band,10-20 Mb,38.32,-2.678,126.86
+Holstein bulls,0.01-0.05,band,>20 Mb,21.009,-50.153,171.45
+Holstein bulls,0.05-0.10,cumulative,±2 Mb,153.4,80.155,280.23
+Holstein bulls,0.05-0.10,cumulative,±5 Mb,265.42,139,470.82
+Holstein bulls,0.05-0.10,cumulative,±10 Mb,362.26,186.4,656.39
+Holstein bulls,0.05-0.10,cumulative,±20 Mb,436.29,216.04,820.02
+Holstein bulls,0.05-0.10,cumulative,whole chromosome,478.61,220.6,929.17
+Holstein bulls,0.05-0.10,band,2-5 Mb,113.43,51.702,221.57
+Holstein bulls,0.05-0.10,band,5-10 Mb,99.77,34.202,224.05
+Holstein bulls,0.05-0.10,band,10-20 Mb,73.136,12.596,204.43
+Holstein bulls,0.05-0.10,band,>20 Mb,30.626,-34.732,178.73
+Holstein bulls,0.10-0.20,cumulative,±2 Mb,201.16,116.24,357.17
+Holstein bulls,0.10-0.20,cumulative,±5 Mb,345.36,201.85,610.25
+Holstein bulls,0.10-0.20,cumulative,±10 Mb,473.52,266.28,830.79
+Holstein bulls,0.10-0.20,cumulative,±20 Mb,573.22,305.31,1009.3
+Holstein bulls,0.10-0.20,cumulative,whole chromosome,621.64,310.68,1139.7
+Holstein bulls,0.10-0.20,band,2-5 Mb,150.81,77.532,286.62
+Holstein bulls,0.10-0.20,band,5-10 Mb,131.48,49.876,274.91
+Holstein bulls,0.10-0.20,band,10-20 Mb,96.331,20.997,252.09
+Holstein bulls,0.10-0.20,band,>20 Mb,39.972,-27.435,189.48
+Holstein bulls,0.20-0.50,cumulative,±2 Mb,246.37,148.85,412.57
+Holstein bulls,0.20-0.50,cumulative,±5 Mb,421.24,258.44,676.8
+Holstein bulls,0.20-0.50,cumulative,±10 Mb,566.91,335.15,919
+Holstein bulls,0.20-0.50,cumulative,±20 Mb,676.48,383.52,1140.7
+Holstein bulls,0.20-0.50,cumulative,whole chromosome,729.92,389.29,1277.8
+Holstein bulls,0.20-0.50,band,2-5 Mb,180.15,100.33,314.48
+Holstein bulls,0.20-0.50,band,5-10 Mb,154.31,59.615,305.63
+Holstein bulls,0.20-0.50,band,10-20 Mb,110.08,26.382,284
+Holstein bulls,0.20-0.50,band,>20 Mb,44.771,-23.641,198.4
+Holstein cows,all,cumulative,±2 Mb,188.6,69.704,353.51
+Holstein cows,all,cumulative,±5 Mb,312.24,113.28,574.85
+Holstein cows,all,cumulative,±10 Mb,409.54,148.9,761.92
+Holstein cows,all,cumulative,±20 Mb,476.5,174.28,910.58
+Holstein cows,all,cumulative,whole chromosome,511.47,168.17,1006
+Holstein cows,all,band,2-5 Mb,126.87,37.915,257.85
+Holstein cows,all,band,5-10 Mb,99.101,24.644,235.4
+Holstein cows,all,band,10-20 Mb,64.7,9.7972,198.35
+Holstein cows,all,band,>20 Mb,13.363,-36.318,151.7
+Holstein cows,0.01-0.05,cumulative,±2 Mb,75.747,28.08,178.19
+Holstein cows,0.01-0.05,cumulative,±5 Mb,119.77,42.378,268.31
+Holstein cows,0.01-0.05,cumulative,±10 Mb,159.19,53.637,358.45
+Holstein cows,0.01-0.05,cumulative,±20 Mb,190.67,57.287,451.92
+Holstein cows,0.01-0.05,cumulative,whole chromosome,195.71,28.887,612.91
+Holstein cows,0.01-0.05,band,2-5 Mb,42.971,10.364,110.58
+Holstein cows,0.01-0.05,band,5-10 Mb,36.357,5.1209,110.29
+Holstein cows,0.01-0.05,band,10-20 Mb,24.804,-3.6124,123.21
+Holstein cows,0.01-0.05,band,>20 Mb,-8.8,-57.497,229.95
+Holstein cows,0.05-0.10,cumulative,±2 Mb,144.05,75.345,263.65
+Holstein cows,0.05-0.10,cumulative,±5 Mb,237.4,126.04,433.07
+Holstein cows,0.05-0.10,cumulative,±10 Mb,315.21,163.94,584.74
+Holstein cows,0.05-0.10,cumulative,±20 Mb,372.52,186.52,708.9
+Holstein cows,0.05-0.10,cumulative,whole chromosome,395.28,178.35,799.2
+Holstein cows,0.05-0.10,band,2-5 Mb,95.757,42.546,202.65
+Holstein cows,0.05-0.10,band,5-10 Mb,79.042,26.198,194.51
+Holstein cows,0.05-0.10,band,10-20 Mb,52.853,8.5188,169.13
+Holstein cows,0.05-0.10,band,>20 Mb,1.9104,-40.226,135.78
+Holstein cows,0.10-0.20,cumulative,±2 Mb,195.91,109.41,347.28
+Holstein cows,0.10-0.20,cumulative,±5 Mb,327.22,186.7,580
+Holstein cows,0.10-0.20,cumulative,±10 Mb,431.3,244.62,771.52
+Holstein cows,0.10-0.20,cumulative,±20 Mb,505.9,277.46,926.18
+Holstein cows,0.10-0.20,cumulative,whole chromosome,538.23,276.55,1016.3
+Holstein cows,0.10-0.20,band,2-5 Mb,136.56,67.454,268.52
+Holstein cows,0.10-0.20,band,5-10 Mb,110.58,40.308,244.12
+Holstein cows,0.10-0.20,band,10-20 Mb,72.704,17.293,204.6
+Holstein cows,0.10-0.20,band,>20 Mb,14.841,-27.615,135.97
+Holstein cows,0.20-0.50,cumulative,±2 Mb,234.02,142.16,401.66
+Holstein cows,0.20-0.50,cumulative,±5 Mb,391.92,240.48,649.38
+Holstein cows,0.20-0.50,cumulative,±10 Mb,516.12,313.71,863.25
+Holstein cows,0.20-0.50,cumulative,±20 Mb,605.17,353.08,1027.7
+Holstein cows,0.20-0.50,cumulative,whole chromosome,643.23,353.71,1123.1
+Holstein cows,0.20-0.50,band,2-5 Mb,164.61,87.53,292.98
+Holstein cows,0.20-0.50,band,5-10 Mb,130.8,51.456,268.91
+Holstein cows,0.20-0.50,band,10-20 Mb,84.882,21.491,221.76
+Holstein cows,0.20-0.50,band,>20 Mb,24.594,-22.965,145.39
+Human EUR,all,cumulative,±2 Mb,22.8,4.6106,76.482
+Human EUR,all,cumulative,±5 Mb,23.274,4.7069,78.116
+Human EUR,all,cumulative,±10 Mb,23.521,4.5451,78.735
+Human EUR,all,cumulative,±20 Mb,23.761,4.2096,78.942
+Human EUR,all,cumulative,whole chromosome,24.039,0.45695,82.698
+Human EUR,all,band,2-5 Mb,0.22612,-1.4533,2.8657
+Human EUR,all,band,5-10 Mb,0.00356,-2.1635,2.861
+Human EUR,all,band,10-20 Mb,-0.14748,-3.2739,3.6644
+Human EUR,all,band,>20 Mb,-1.0253,-10.94,11.143
+Human EUR,0.01-0.05,cumulative,±2 Mb,10.027,1.8012,43.382
+Human EUR,0.01-0.05,cumulative,±5 Mb,10.449,1.5536,45.358
+Human EUR,0.01-0.05,cumulative,±10 Mb,10.674,1.1745,46.151
+Human EUR,0.01-0.05,cumulative,±20 Mb,10.859,0.2522,46.63
+Human EUR,0.01-0.05,cumulative,whole chromosome,10.501,-5.1549,52.136
+Human EUR,0.01-0.05,band,2-5 Mb,0.16313,-1.5647,2.9713
+Human EUR,0.01-0.05,band,5-10 Mb,-0.1099,-2.2862,2.8562
+Human EUR,0.01-0.05,band,10-20 Mb,-0.25515,-3.4739,3.7401
+Human EUR,0.01-0.05,band,>20 Mb,-1.4297,-11.424,10.223
+Human EUR,0.05-0.10,cumulative,±2 Mb,22.386,6.8809,71.203
+Human EUR,0.05-0.10,cumulative,±5 Mb,22.812,6.9681,73.157
+Human EUR,0.05-0.10,cumulative,±10 Mb,23.011,6.8753,73.651
+Human EUR,0.05-0.10,cumulative,±20 Mb,23.148,6.3619,73.721
+Human EUR,0.05-0.10,cumulative,whole chromosome,23.432,2.823,77.647
+Human EUR,0.05-0.10,band,2-5 Mb,0.2289,-1.4165,2.9701
+Human EUR,0.05-0.10,band,5-10 Mb,0.046892,-2.1117,2.9388
+Human EUR,0.05-0.10,band,10-20 Mb,-0.12343,-3.2214,3.6264
+Human EUR,0.05-0.10,band,>20 Mb,-0.85385,-10.534,10.795
+Human EUR,0.10-0.20,cumulative,±2 Mb,27.48,9.31,79.473
+Human EUR,0.10-0.20,cumulative,±5 Mb,27.83,9.4464,80.69
+Human EUR,0.10-0.20,cumulative,±10 Mb,28.294,9.2738,81.287
+Human EUR,0.10-0.20,cumulative,±20 Mb,28.457,8.9593,81.84
+Human EUR,0.10-0.20,cumulative,whole chromosome,29.227,5.8964,84.955
+Human EUR,0.10-0.20,band,2-5 Mb,0.22077,-1.4002,2.7158
+Human EUR,0.10-0.20,band,5-10 Mb,0.044883,-2.0832,2.8746
+Human EUR,0.10-0.20,band,10-20 Mb,-0.08916,-3.1969,3.5848
+Human EUR,0.10-0.20,band,>20 Mb,-0.75055,-10.707,11.639
+Human EUR,0.20-0.50,cumulative,±2 Mb,34.664,12.366,95.986
+Human EUR,0.20-0.50,cumulative,±5 Mb,35.085,12.469,97.286
+Human EUR,0.20-0.50,cumulative,±10 Mb,35.312,12.382,97.855
+Human EUR,0.20-0.50,cumulative,±20 Mb,35.672,12.082,98.444
+Human EUR,0.20-0.50,cumulative,whole chromosome,36.61,9.1375,101.53
+Human EUR,0.20-0.50,band,2-5 Mb,0.29107,-1.3842,2.8173
+Human EUR,0.20-0.50,band,5-10 Mb,0.059812,-2.1,2.7963
+Human EUR,0.20-0.50,band,10-20 Mb,-0.088012,-3.1433,3.6585
+Human EUR,0.20-0.50,band,>20 Mb,-0.83592,-10.711,11.884

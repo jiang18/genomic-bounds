@@ -1,14 +1,14 @@
 """
-compute_tableS4_cbar.py
+compute_tableS7_cbar.py
 -----------------------
-Generates Supplementary Table S4: average GRAMMAR-Gamma coefficients
+Generates Supplementary Table S7: average GRAMMAR-Gamma coefficients
 (c-bar full-GRM and LOCO) underlying Figure 4.
 
 Reads the three pre-computed cbar CSV tables in ../msprime/ and
 stacks them into one publication-ready table.
 
 Usage:
-    python compute_tableS4_cbar.py --cbar_dir ../msprime --out_dir tables
+    python compute_tableS7_cbar.py --cbar_dir ../msprime --out_dir tables
 """
 
 import argparse
@@ -48,16 +48,16 @@ def main(cbar_dir, out_dir):
 
     df = df.sort_values(['Ne', 'h2', 'N']).reset_index(drop=True)
 
-    out_path = os.path.join(out_dir, 'tableS4_cbar.csv')
+    out_path = os.path.join(out_dir, 'tableS7_cbar.csv')
     df.to_csv(out_path, index=False)
-    print('\n=== Table S4: c-bar (full-GRM and LOCO) underlying Figure 4 ===')
+    print('\n=== Table S7: c-bar (full-GRM and LOCO) underlying Figure 4 ===')
     print(df.to_string(index=False))
     print(f'\nSaved: {out_path}')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(
-        description='Table S4: c-bar values underlying Figure 4.')
+        description='Table S7: c-bar values underlying Figure 4.')
     parser.add_argument('--cbar_dir', default='../msprime',
                         help='Directory containing cbar_Ne{20,50,100}.csv')
     parser.add_argument('--out_dir', default='tables',

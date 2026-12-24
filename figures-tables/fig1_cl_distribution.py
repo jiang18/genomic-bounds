@@ -66,8 +66,8 @@ GRID = {
 }
 
 PANEL_LABELS = {
-    (0, 0): '(A)', (0, 1): '(B)', (0, 2): '(C)',
-    (1, 0): '(D)', (1, 1): '(E)',
+    (0, 0): '(a)', (0, 1): '(b)', (0, 2): '(c)',
+    (1, 0): '(d)', (1, 1): '(e)',
 }
 
 H2_VALUES = [0.1, 0.3, 0.5]
@@ -187,7 +187,7 @@ def make_figure(coeff_dir, out_path):
 
         # Axis labels
         if row == 1 or (row == 0 and col == 2):
-            ax.set_xlabel(r'Per-SNP coefficient $c_\ell$')
+            ax.set_xlabel(r'Per-SNP coefficient $c_l$')
         if col == 0:
             ax.set_ylabel('Density')
 

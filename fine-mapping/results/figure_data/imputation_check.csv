@@ -1,0 +1,11 @@
+genotype_set,maf_class,share_r2_0999_beyond5kb,n_causal
+filled,all,0.6204,666
+filled,0.01-0.05,0.7655,145
+filled,0.05-0.10,0.7081,161
+filled,0.10-0.20,0.5924,157
+filled,0.20-0.50,0.5369,203
+observed,all,0.6577,666
+observed,0.01-0.05,0.7931,145
+observed,0.05-0.10,0.7516,161
+observed,0.10-0.20,0.6306,157
+observed,0.20-0.50,0.5764,203

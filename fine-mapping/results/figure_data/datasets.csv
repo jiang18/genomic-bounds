@@ -1,0 +1,5 @@
+population,species,source,accession,assembly,genotypes,n_all,n_unrelated_parts_A_C,n_variants,n_part_d,variant_qc
+Duroc,pig,"SWIM public panel (Ding et al. 2023, Commun Biol 6:577); SCAU",PRJNA842867,Sscrofa11.1,"SHAPEIT4-phased WGS, no missing",331,191,14914519,331,autosomal biallelic SNVs and indels; MAF >= 1% and HWE mid-p >= 1e-6 in the unrelated sample
+Holstein bulls,cattle,1000 Bull Genomes Run 8 + Run 9 (public),ERZ1738264; ERZ14211345,ARS-UCD1.2,"WGS, GQ<20 masked, joint Beagle 5.4 imputation; depth >= 8x",480,247,11315931,480,autosomal biallelic SNVs and indels; MAF >= 1% and HWE mid-p >= 1e-6 in the unrelated sample
+Holstein cows,cattle,Imputed Holstein cows (Yangzhou University; unpublished),EVA PRJEB124190,ARS-UCD1.2,Beagle 5.4 imputed sequence; typed or DR2 > 0.9,6461,1257,11089476,6461,autosomal biallelic SNVs and indels; MAF >= 1% and HWE mid-p >= 1e-6 in the unrelated sample
+Human EUR,human,"1000 Genomes 30x phased panel, NYGC 20220422 (Byrska-Bishop et al. 2022, Cell)",1kGP 20220422,GRCh38,phased WGS,633,525,11322613,NA,autosomal biallelic SNVs and indels; MAF >= 1% and HWE mid-p >= 1e-6 in the unrelated sample

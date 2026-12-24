@@ -1,0 +1,5 @@
+population,n,n_causal_ge_2mb_from_end,M_tot,floor_r2adj,floor_se,one_over_n,validation_corr_0.25_2mb,validation_sparse_over_exact_median,pool5000_over_20000_far_median,pool5000_vs_20000_far_corr,background_window_kb,noise_over_genuine_sampling,noise_over_genuine_sampling_plus_floor,max_abs_share_k1e4_minus_share_lambda1e4_M1e4,max_abs_share_k1e4_minus_share_lambda1e4_M1e5,n_causal_k_sim_M1e4,n_causal_k_sim_M1e5
+Duroc,191,48841,14914519,0.0041634,4.7778e-05,0.0052356,0.99641,1.002,0.99994,0.99842,10000,0.13507,0.24192,8e-05,8e-05,50000,50000
+Holstein bulls,247,48945,11315931,0.00079643,2.3811e-05,0.0040486,0.99396,0.99734,0.99702,0.99696,10000,0.17986,0.2151,0.0004,0.0004,50000,50000
+Holstein cows,1257,48713,11089476,0.0010402,1.2905e-05,0.00079554,0.99484,0.99769,0.99737,0.99796,10000,0.039101,0.090188,0.00584,0.00584,50000,50000
+Human EUR,525,49085,11322613,3.365e-05,9.1253e-06,0.0019048,0.99523,0.98574,1.0367,0.98224,1000,0.16639,0.16932,0.0008,0.0008,50000,50000

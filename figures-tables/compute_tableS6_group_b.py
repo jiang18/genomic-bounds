@@ -1,7 +1,7 @@
 """
-compute_tableS5_group_b.py
+compute_tableS6_group_b.py
 --------------------------
-Generates Supplementary Table S5: Group B properties underlying
+Generates Supplementary Table S6: Group B properties underlying
 Figures S1 and S2.
 
 For each (Ne, h2, N) combination, reports:
@@ -15,7 +15,7 @@ The single table supports both supplementary figures since they share
 the same (Ne, h2, N) evaluation grid.
 
 Usage:
-    python compute_tableS5_group_b.py \
+    python compute_tableS6_group_b.py \
         --eigen_dir ../eigen_out --out_dir tables
 """
 
@@ -84,10 +84,10 @@ def main(eigen_dir, out_dir):
                 })
 
     df = pd.DataFrame(rows).sort_values(['Ne', 'h2', 'N']).reset_index(drop=True)
-    out_path = os.path.join(out_dir, 'tableS5_group_b.csv')
+    out_path = os.path.join(out_dir, 'tableS6_group_b.csv')
     df.to_csv(out_path, index=False)
 
-    print('\n=== Table S5: Group B properties underlying Figures S1 and S2 ===')
+    print('\n=== Table S6: Group B properties underlying Figures S1 and S2 ===')
     print(df.to_string(index=False))
     print(f'\nMax S_B/S_A ratio:                {df["SB_over_SA"].max():.4f}')
     print(f'Max relative Jensen gap (U_B-S_B)/U_B: {df["rel_gap"].max():.4f}')
@@ -98,7 +98,7 @@ def main(eigen_dir, out_dir):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(
-        description='Table S5: Group B properties underlying Figures S1 and S2.')
+        description='Table S6: Group B properties underlying Figures S1 and S2.')
     parser.add_argument('--eigen_dir', required=True,
                         help='Path to eigen_out/ directory')
     parser.add_argument('--out_dir', default='tables',

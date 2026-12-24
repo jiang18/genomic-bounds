@@ -38,7 +38,7 @@ from style import (LS, DOUBLE_COL, DPI, NE_VALUES,
                    panel_label, clean_axes)
 
 H2_VALUES    = [0.1, 0.3, 0.5]
-PANEL_LABELS = ['(A)', '(B)', '(C)']
+PANEL_LABELS = ['(a)', '(b)', '(c)']
 
 # Same h2 palette as Fig 3, Fig 4
 H2_COLORS = {

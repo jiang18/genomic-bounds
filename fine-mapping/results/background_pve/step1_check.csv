@@ -1,0 +1,13 @@
+population,comparison,median_estimate,median_every_variant,diff_pct,correlation,share_le0_estimate,share_le0_every_variant
+Duroc,"400, whole chromosome",0.0083748,0.0083135,0.73825,0.99975,0.044484,0.044842
+Duroc,"400, within 2 Mb",0.004154,0.004154,1.662e-06,1,0,0
+Duroc,"all 50,000, whole chromosome",0.008814,0.0088016,0.14152,0.99971,0.052066,0.052812
+Holstein bulls,"400, whole chromosome",0.0067906,0.0068847,-1.3669,0.99956,0.0041652,0.0041652
+Holstein bulls,"400, within 2 Mb",0.0022859,0.0022859,1.8605e-05,1,0,0
+Holstein bulls,"all 50,000, whole chromosome",0.0067704,0.0067736,-0.047966,0.99953,0.0051609,0.0051276
+Holstein cows,"400, whole chromosome",0.0065561,0.0065134,0.65523,0.99963,0.0113,0.0113
+Holstein cows,"400, within 2 Mb",0.0021796,0.0021796,-2.2023e-05,1,0,0
+Holstein cows,"all 50,000, whole chromosome",0.0060572,0.0060549,0.037945,0.99965,0.0096314,0.0094958
+Human EUR,"400, whole chromosome",0.0001812,0.00017736,2.1642,0.99959,0.077356,0.084412
+Human EUR,"400, within 2 Mb",0.00015674,0.00015674,2.0021e-05,1,0.006494,0.006494
+Human EUR,"all 50,000, whole chromosome",0.00018003,0.00017993,0.053981,0.9993,0.093889,0.089376

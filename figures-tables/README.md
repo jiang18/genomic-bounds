@@ -5,13 +5,18 @@
 | File | Purpose |
 |---|---|
 | `style.py` | Shared rcParams, colours, constants, helper functions. Imported by all other scripts. |
-| `compute_table1_eigenspectrum.py` | Table 1 (long form) and Tables S6/S7: eigenvalue spectral parameters at three Me definitions |
-| `compute_table2_thresholds.py` | Table 2 (transposed, species as columns): detection and fine-mapping thresholds |
+| `compute_table1_eigenspectrum.py` | Table 1 (long form) and Tables S3/S4: eigenvalue spectral parameters at three Me definitions |
+| `compute_table2_thresholds.py` | Table 2 (transposed, species as columns): detection thresholds |
+| `compute_table3_finemap.py` | Table 3 and Table S9: fine-mapping resolution from sequence LD, eta*(X), ceiling (share localized at eta = 1e4), idealized minimum PVE (Eq 15) (reads `../fine-mapping/results/figure_data/`) |
+| `compute_tableS10_fullgrm.py` | Table S10: full-GRM check, eta*_full(X), full/idealized ratio within the Eq 16 bracket (reads `../fine-mapping/results/figure_data/`) |
+| `compute_tableS11_background_pve.py` | Table S11: r-bar^2_i, background PVE, and N for a background LOCO NCP of 30 (reads `../fine-mapping/results/background_pve/rbar2_per_variant.csv.gz`) |
+| `compute_tableS12_loco.py` | Table S12: LOCO kappa*(X), LOCO threshold vs q_min (reads `../fine-mapping/results/figure_data/` and, for q_bg, `../fine-mapping/results/background_pve/`) |
+| `fig6_finemap_resolution.py` | Figure 6 and Supplementary Figure S3 (`--which main/curves`; reads `../fine-mapping/results/figure_data/`). |
 | `compute_tableS1_cl_summary.py` | Table S1: per-SNP c_l summary statistics (full-GRM and LOCO) for Fig 1 |
 | `compute_tableS2_per_snp_ncp.py` | Table S2: 360-row per-SNP NCP for Fig 2, including MAF |
-| `compute_tableS3_sigmoid_sum.py` | Table S3: S(N), S_A(N), S_B(N) values for Fig 3 |
-| `compute_tableS4_cbar.py` | Table S4: c-bar full-GRM and LOCO + bound for Fig 4 |
-| `compute_tableS5_group_b.py` | Table S5: Group B properties (S_A, S_B, S_B/S_A, U_B, Jensen gap) for Figs S1 and S2 |
+| `compute_tableS5_sigmoid_sum.py` | Table S5: S(N), S_A(N), S_B(N) values for Fig 3 |
+| `compute_tableS7_cbar.py` | Table S7: c-bar full-GRM and LOCO + bound for Fig 4 |
+| `compute_tableS6_group_b.py` | Table S6: Group B properties (S_A, S_B, S_B/S_A, U_B, Jensen gap) for Figs S1 and S2 |
 | `fig1_cl_distribution.py` | Figure 1: 2 x 3 grid of per-SNP c_l KDEs (full-GRM and LOCO) |
 | `fig2_ncp_scatter.py` | Figure 2: theoretical vs empirical NCP scatter (360 points) |
 | `fig3_sigmoid_sum.py` | Figure 3: S(N) saturation at Me (3 panels per Ne) |
@@ -69,17 +74,24 @@ via relative paths:
 | Figure 4: c-bar divergence | 4.3 | `fig4_cbar_divergence.py` | `figures/fig4_cbar_divergence.pdf` |
 | Figure 5: GBLUP reliability | 4.4 | `fig5_gblup_reliability.py` | `figures/fig5_gblup_reliability.pdf` |
 | Table 1: eigenspectrum parameters | 4.3 | `compute_table1_eigenspectrum.py` | `tables/table1_eigenspectrum.csv` |
-| Table 2: detection and fine-mapping | 4.5 | `compute_table2_thresholds.py` | `tables/table2_thresholds.csv` |
+| Table 2: detection thresholds | 4.5 | `compute_table2_thresholds.py` | `tables/table2_thresholds.csv` |
+| Table 3: fine-mapping resolution | 4.5 | `compute_table3_finemap.py` | `tables/table3_finemap.csv` |
+| Figure 6: fine-mapping resolution from sequence LD | 4.5 | `fig6_finemap_resolution.py --which main` | `figures/fig6_finemap_resolution.pdf` |
+| Supp. Figure S3: share localized vs eta | 4.5 | `fig6_finemap_resolution.py --which curves` | `figures/fig_supp_finemap_curves.pdf` |
+| Supp. Table S9: eta*, ceiling, required PVE (idealized) | 4.5 | `compute_table3_finemap.py` | `tables/tableS9_idealized.csv` |
+| Supp. Table S10: full-GRM check | 4.5 | `compute_tableS10_fullgrm.py` | `tables/tableS10_fullgrm.csv` |
+| Supp. Table S11: background PVE | 4.5 | `compute_tableS11_background_pve.py` | `tables/tableS11_background_pve.csv` |
+| Supp. Table S12: LOCO kappa* and threshold | 4.5 | `compute_tableS12_loco.py` | `tables/tableS12_loco.csv` |
 | Supp. Figure S1: S_B/S_A ratio | 4.3 | `fig_supp_sb_sa_ratio.py` | `figures/fig_supp_sb_sa_ratio.pdf` |
 | Supp. Figure S2: S_B vs U_B | 4.3 | `fig_supp_group_b.py` | `figures/fig_supp_group_b.pdf` |
 | Supp. Table S1: c_l summary | 4.1 | `compute_tableS1_cl_summary.py` | `tables/tableS1_cl_summary.csv` |
 | Supp. Table S2: per-SNP NCP | 4.2 | `compute_tableS2_per_snp_ncp.py` | `tables/tableS2_per_snp_ncp.csv` |
-| Supp. Table S3: S(N) values | 4.3 | `compute_tableS3_sigmoid_sum.py` | `tables/tableS3_sigmoid_sum.csv` |
-| Supp. Table S4: c-bar values | 4.3 | `compute_tableS4_cbar.py` | `tables/tableS4_cbar.csv` |
-| Supp. Table S5: Group B properties (S_A, S_B, U_B, Jensen gap) | 4.3 | `compute_tableS5_group_b.py` | `tables/tableS5_group_b.csv` |
-| Supp. Table S6: EIG98 spectrum | 4.3 | `compute_table1_eigenspectrum.py` | `tables/tableS6_eig98.csv` |
-| Supp. Table S7: EIG99 spectrum | 4.3 | `compute_table1_eigenspectrum.py` | `tables/tableS7_eig99.csv` |
+| Supp. Table S5: S(N) values | 4.3 | `compute_tableS5_sigmoid_sum.py` | `tables/tableS5_sigmoid_sum.csv` |
+| Supp. Table S7: c-bar values | 4.3 | `compute_tableS7_cbar.py` | `tables/tableS7_cbar.csv` |
 | Supp. Table S8: GBLUP reliability | 4.4 | ≈`../msprime/gblup_reliability.csv` | `tables/tableS8_gblup_reliability.csv` |
+| Supp. Table S6: Group B properties (S_A, S_B, U_B, Jensen gap) | 4.3 | `compute_tableS6_group_b.py` | `tables/tableS6_group_b.csv` |
+| Supp. Table S3: EIG98 spectrum | 4.3 | `compute_table1_eigenspectrum.py` | `tables/tableS3_eig98.csv` |
+| Supp. Table S4: EIG99 spectrum | 4.3 | `compute_table1_eigenspectrum.py` | `tables/tableS4_eig99.csv` |
 
 ## Usage
 
@@ -90,18 +102,25 @@ All commands are run from inside `figures-tables/`. The `--eigen_dir`,
 into the sibling `msprime/` and `grammar-gamma-coeffs/` folders.
 
 ```bash
-# Table 1 (long form) + Tables S6, S7
+# Table 1 (long form) + Tables S3, S4
 python compute_table1_eigenspectrum.py --eigen_dir ../msprime/eigen_out
 
 # Table 2 (transposed)
 python compute_table2_thresholds.py
 
+# Table 3 + Tables S9-S12 (fine-mapping from sequence LD; revision data)
+# On Windows set PYTHONIOENCODING=utf-8 first (window labels contain the plus-minus sign)
+python compute_table3_finemap.py --data_dir ../fine-mapping/results/figure_data --out_dir tables
+python compute_tableS10_fullgrm.py --data_dir ../fine-mapping/results/figure_data --out tables/tableS10_fullgrm.csv
+python compute_tableS11_background_pve.py --out tables/tableS11_background_pve.csv
+python compute_tableS12_loco.py --data_dir ../fine-mapping/results/figure_data --qbg_dir ../fine-mapping/results/background_pve --out tables/tableS12_loco.csv
+
 # Supplementary tables
 python compute_tableS1_cl_summary.py
 python compute_tableS2_per_snp_ncp.py --plink_dir ../msprime/plink_out
-python compute_tableS3_sigmoid_sum.py --eigen_dir ../msprime/eigen_out
-python compute_tableS4_cbar.py
-python compute_tableS5_group_b.py --eigen_dir ../msprime/eigen_out
+python compute_tableS5_sigmoid_sum.py --eigen_dir ../msprime/eigen_out
+python compute_tableS7_cbar.py
+python compute_tableS6_group_b.py --eigen_dir ../msprime/eigen_out
 ```
 
 ### Figures
@@ -117,6 +136,10 @@ python fig5_gblup_reliability.py --csv ../msprime/gblup_reliability.csv --out fi
 # Supplementary figures
 python fig_supp_sb_sa_ratio.py --eigen_dir ../msprime/eigen_out --out figures/fig_supp_sb_sa_ratio.pdf
 python fig_supp_group_b.py --eigen_dir ../msprime/eigen_out --out figures/fig_supp_group_b.pdf
+
+# Fine-mapping from sequence LD: Figure 6 and Supplementary Figure S3
+python fig6_finemap_resolution.py --which main   --out figures/fig6_finemap_resolution.pdf
+python fig6_finemap_resolution.py --which curves --out figures/fig_supp_finemap_curves.pdf
 ```
 
 ### Raw data
@@ -125,7 +148,7 @@ python fig_supp_group_b.py --eigen_dir ../msprime/eigen_out --out figures/fig_su
 NCP analysis (`empirical_ncp.csv`, `ncp_validation_summary.csv`).  These
 are kept for reproducibility but are not publication tables.
 
-## Species parameters (from Supplementary Methods S15)
+## Species parameters (from Supplementary Note S15)
 
 | Species | Ne | L (Morgans) | Me = 4NeL |
 |---|---|---|---|

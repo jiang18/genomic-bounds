@@ -40,8 +40,8 @@ from style import (DOUBLE_COL, DPI, NE_VALUES, me_theory,
 
 H2_VALUES        = [0.1, 0.3, 0.5]
 N_FIXED_VALUES   = [10_000, 20_000, 50_000]   # bottom-row curves; typical DRP-cohort scale
-PANEL_LABELS_TOP = ['(A)', '(B)', '(C)']
-PANEL_LABELS_BOT = ['(D)', '(E)', '(F)']
+PANEL_LABELS_TOP = ['(a)', '(b)', '(c)']
+PANEL_LABELS_BOT = ['(d)', '(e)', '(f)']
 
 # One colour per h2 (top row)
 H2_COLORS = {

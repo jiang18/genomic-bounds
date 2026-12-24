@@ -153,7 +153,7 @@ def main():
     # Axis limits and labels
     ax.set_xlim(0, xy_max)
     ax.set_ylim(0, xy_max)
-    ax.set_xlabel(r'Theoretical NCP (per-SNP $c_\ell$, Eq. 1)')
+    ax.set_xlabel(r'Theoretical NCP (per-SNP $c_l$, Eq. 1)')
     ax.set_ylabel(r'Empirical NCP (mean $\chi^2 - 1$)')
 
     # Stats annotation --- upper left, white rounded box

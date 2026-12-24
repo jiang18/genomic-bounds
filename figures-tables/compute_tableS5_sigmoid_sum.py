@@ -1,7 +1,7 @@
 """
-compute_tableS3_sigmoid_sum.py
+compute_tableS5_sigmoid_sum.py
 ------------------------------
-Generates Supplementary Table S3: S(N) values underlying Figure 3.
+Generates Supplementary Table S5: S(N) values underlying Figure 3.
 
 The table has two blocks distinguished by the column ``fig3_row``:
 
@@ -22,7 +22,7 @@ For each row, the table reports:
     fig3_row, Ne, M, Me, h2, N, Mlambda, S, S_A, S_B, S_over_Me
 
 Usage:
-    python compute_tableS3_sigmoid_sum.py \
+    python compute_tableS5_sigmoid_sum.py \
         --eigen_dir ../eigen_out --out_dir tables
 """
 
@@ -120,9 +120,9 @@ def main(eigen_dir, out_dir):
               .sort_values(['Ne', 'N', 'h2']))
     df_out = pd.concat([df_top, df_bot], ignore_index=True)
 
-    out_path = os.path.join(out_dir, 'tableS3_sigmoid_sum.csv')
+    out_path = os.path.join(out_dir, 'tableS5_sigmoid_sum.csv')
     df_out.to_csv(out_path, index=False)
-    print('\n=== Table S3: S(N) values underlying Figure 3 ===')
+    print('\n=== Table S5: S(N) values underlying Figure 3 ===')
     print(f'Top-row rows (panels A, B, C):    {len(df_top):4d}')
     print(f'Bottom-row rows (panels D, E, F): {len(df_bot):4d}')
     print(f'Total rows:                       {len(df_out):4d}')
@@ -131,7 +131,7 @@ def main(eigen_dir, out_dir):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(
-        description='Table S3: sigmoid sum S(N) underlying Figure 3.')
+        description='Table S5: sigmoid sum S(N) underlying Figure 3.')
     parser.add_argument('--eigen_dir', required=True,
                         help='Path to eigen_out/ directory')
     parser.add_argument('--out_dir', default='tables',

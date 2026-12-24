@@ -1,0 +1,2731 @@
+population,run,n,maf_class,window,window_kb,lambda,share_localized,mean_PX
+Duroc,main,191,all,itself,0,10,0,0.0027763
+Duroc,main,191,all,itself,0,30,0.00025893,0.026636
+Duroc,main,191,all,itself,0,100,0.011437,0.16007
+Duroc,main,191,all,itself,0,300,0.1527,0.43905
+Duroc,main,191,all,itself,0,1000,0.50029,0.62447
+Duroc,main,191,all,itself,0,3000,0.55609,0.64642
+Duroc,main,191,all,itself,0,10000,0.55614,0.64705
+Duroc,main,191,all,±5 kb,5,10,0,0.040275
+Duroc,main,191,all,±5 kb,5,30,0.00047124,0.13346
+Duroc,main,191,all,±5 kb,5,100,0.048141,0.323
+Duroc,main,191,all,±5 kb,5,300,0.29982,0.59277
+Duroc,main,191,all,±5 kb,5,1000,0.66386,0.75049
+Duroc,main,191,all,±5 kb,5,3000,0.70359,0.76607
+Duroc,main,191,all,±5 kb,5,10000,0.70366,0.76643
+Duroc,main,191,all,±10 kb,10,10,0,0.063133
+Duroc,main,191,all,±10 kb,10,30,0.00093438,0.18359
+Duroc,main,191,all,±10 kb,10,100,0.079716,0.37938
+Duroc,main,191,all,±10 kb,10,300,0.34166,0.62691
+Duroc,main,191,all,±10 kb,10,1000,0.67817,0.76862
+Duroc,main,191,all,±10 kb,10,3000,0.71349,0.78245
+Duroc,main,191,all,±10 kb,10,10000,0.71353,0.78276
+Duroc,main,191,all,±25 kb,25,10,0,0.11144
+Duroc,main,191,all,±25 kb,25,30,0.0048702,0.27393
+Duroc,main,191,all,±25 kb,25,100,0.15013,0.47595
+Duroc,main,191,all,±25 kb,25,300,0.4186,0.68682
+Duroc,main,191,all,±25 kb,25,1000,0.70787,0.80147
+Duroc,main,191,all,±25 kb,25,3000,0.73508,0.81229
+Duroc,main,191,all,±25 kb,25,10000,0.73515,0.81253
+Duroc,main,191,all,±50 kb,50,10,0,0.16851
+Duroc,main,191,all,±50 kb,50,30,0.014607,0.36296
+Duroc,main,191,all,±50 kb,50,100,0.22529,0.56435
+Duroc,main,191,all,±50 kb,50,300,0.49445,0.74225
+Duroc,main,191,all,±50 kb,50,1000,0.73843,0.83316
+Duroc,main,191,all,±50 kb,50,3000,0.75843,0.84136
+Duroc,main,191,all,±50 kb,50,10000,0.7585,0.84154
+Duroc,main,191,all,±100 kb,100,10,0,0.25517
+Duroc,main,191,all,±100 kb,100,30,0.043249,0.47613
+Duroc,main,191,all,±100 kb,100,100,0.33267,0.66633
+Duroc,main,191,all,±100 kb,100,300,0.58881,0.80583
+Duroc,main,191,all,±100 kb,100,1000,0.7782,0.87135
+Duroc,main,191,all,±100 kb,100,3000,0.79161,0.87692
+Duroc,main,191,all,±100 kb,100,10000,0.79167,0.87703
+Duroc,main,191,0.01-0.05,itself,0,10,0,0.0044968
+Duroc,main,191,0.01-0.05,itself,0,30,0.0012418,0.034376
+Duroc,main,191,0.01-0.05,itself,0,100,0.0284,0.10439
+Duroc,main,191,0.01-0.05,itself,0,300,0.098553,0.16847
+Duroc,main,191,0.01-0.05,itself,0,1000,0.12592,0.18101
+Duroc,main,191,0.01-0.05,itself,0,3000,0.12592,0.18107
+Duroc,main,191,0.01-0.05,itself,0,10000,0.12592,0.18107
+Duroc,main,191,0.01-0.05,±5 kb,5,10,0,0.036839
+Duroc,main,191,0.01-0.05,±5 kb,5,30,0.0020261,0.10912
+Duroc,main,191,0.01-0.05,±5 kb,5,100,0.046,0.20667
+Duroc,main,191,0.01-0.05,±5 kb,5,300,0.14205,0.27909
+Duroc,main,191,0.01-0.05,±5 kb,5,1000,0.17216,0.29248
+Duroc,main,191,0.01-0.05,±5 kb,5,3000,0.17216,0.29254
+Duroc,main,191,0.01-0.05,±5 kb,5,10000,0.17216,0.29254
+Duroc,main,191,0.01-0.05,±10 kb,10,10,0,0.056828
+Duroc,main,191,0.01-0.05,±10 kb,10,30,0.0027597,0.14669
+Duroc,main,191,0.01-0.05,±10 kb,10,100,0.05896,0.24853
+Duroc,main,191,0.01-0.05,±10 kb,10,300,0.15762,0.3184
+Duroc,main,191,0.01-0.05,±10 kb,10,1000,0.18624,0.33108
+Duroc,main,191,0.01-0.05,±10 kb,10,3000,0.18632,0.33114
+Duroc,main,191,0.01-0.05,±10 kb,10,10000,0.18632,0.33114
+Duroc,main,191,0.01-0.05,±25 kb,25,10,0,0.10101
+Duroc,main,191,0.01-0.05,±25 kb,25,30,0.0080401,0.22085
+Duroc,main,191,0.01-0.05,±25 kb,25,100,0.08944,0.32895
+Duroc,main,191,0.01-0.05,±25 kb,25,300,0.19442,0.39446
+Duroc,main,191,0.01-0.05,±25 kb,25,1000,0.22072,0.40597
+Duroc,main,191,0.01-0.05,±25 kb,25,3000,0.22088,0.40602
+Duroc,main,191,0.01-0.05,±25 kb,25,10000,0.22088,0.40602
+Duroc,main,191,0.01-0.05,±50 kb,50,10,0,0.15508
+Duroc,main,191,0.01-0.05,±50 kb,50,30,0.018783,0.30023
+Duroc,main,191,0.01-0.05,±50 kb,50,100,0.13104,0.41172
+Duroc,main,191,0.01-0.05,±50 kb,50,300,0.23937,0.47204
+Duroc,main,191,0.01-0.05,±50 kb,50,1000,0.2632,0.48223
+Duroc,main,191,0.01-0.05,±50 kb,50,3000,0.26352,0.48228
+Duroc,main,191,0.01-0.05,±50 kb,50,10000,0.26352,0.48228
+Duroc,main,191,0.01-0.05,±100 kb,100,10,0,0.23954
+Duroc,main,191,0.01-0.05,±100 kb,100,30,0.046858,0.40939
+Duroc,main,191,0.01-0.05,±100 kb,100,100,0.20192,0.52048
+Duroc,main,191,0.01-0.05,±100 kb,100,300,0.31001,0.57299
+Duroc,main,191,0.01-0.05,±100 kb,100,1000,0.32944,0.58134
+Duroc,main,191,0.01-0.05,±100 kb,100,3000,0.32969,0.58138
+Duroc,main,191,0.01-0.05,±100 kb,100,10000,0.32968,0.58138
+Duroc,main,191,0.05-0.10,itself,0,10,0,0.0027957
+Duroc,main,191,0.05-0.10,itself,0,30,0.00021072,0.02556
+Duroc,main,191,0.05-0.10,itself,0,100,0.01352,0.14141
+Duroc,main,191,0.05-0.10,itself,0,300,0.13475,0.35203
+Duroc,main,191,0.05-0.10,itself,0,1000,0.35272,0.45412
+Duroc,main,191,0.05-0.10,itself,0,3000,0.35296,0.45784
+Duroc,main,191,0.05-0.10,itself,0,10000,0.35296,0.45785
+Duroc,main,191,0.05-0.10,±5 kb,5,10,0,0.036313
+Duroc,main,191,0.05-0.10,±5 kb,5,30,0.00048679,0.11289
+Duroc,main,191,0.05-0.10,±5 kb,5,100,0.03824,0.27404
+Duroc,main,191,0.05-0.10,±5 kb,5,300,0.23509,0.49807
+Duroc,main,191,0.05-0.10,±5 kb,5,1000,0.47968,0.60047
+Duroc,main,191,0.05-0.10,±5 kb,5,3000,0.48008,0.6041
+Duroc,main,191,0.05-0.10,±5 kb,5,10000,0.48008,0.6041
+Duroc,main,191,0.05-0.10,±10 kb,10,10,0,0.057113
+Duroc,main,191,0.05-0.10,±10 kb,10,30,0.00074822,0.15507
+Duroc,main,191,0.05-0.10,±10 kb,10,100,0.05632,0.32213
+Duroc,main,191,0.05-0.10,±10 kb,10,300,0.26163,0.53522
+Duroc,main,191,0.05-0.10,±10 kb,10,1000,0.49824,0.6313
+Duroc,main,191,0.05-0.10,±10 kb,10,3000,0.49888,0.63468
+Duroc,main,191,0.05-0.10,±10 kb,10,10000,0.49888,0.63469
+Duroc,main,191,0.05-0.10,±25 kb,25,10,0,0.10233
+Duroc,main,191,0.05-0.10,±25 kb,25,30,0.004619,0.23563
+Duroc,main,191,0.05-0.10,±25 kb,25,100,0.10224,0.40994
+Duroc,main,191,0.05-0.10,±25 kb,25,300,0.32441,0.60282
+Duroc,main,191,0.05-0.10,±25 kb,25,1000,0.54024,0.68666
+Duroc,main,191,0.05-0.10,±25 kb,25,3000,0.54096,0.68957
+Duroc,main,191,0.05-0.10,±25 kb,25,10000,0.54104,0.68957
+Duroc,main,191,0.05-0.10,±50 kb,50,10,0,0.15732
+Duroc,main,191,0.05-0.10,±50 kb,50,30,0.014285,0.32002
+Duroc,main,191,0.05-0.10,±50 kb,50,100,0.15952,0.49664
+Duroc,main,191,0.05-0.10,±50 kb,50,300,0.39186,0.66778
+Duroc,main,191,0.05-0.10,±50 kb,50,1000,0.58624,0.73924
+Duroc,main,191,0.05-0.10,±50 kb,50,3000,0.58689,0.74169
+Duroc,main,191,0.05-0.10,±50 kb,50,10000,0.58696,0.7417
+Duroc,main,191,0.05-0.10,±100 kb,100,10,0,0.24222
+Duroc,main,191,0.05-0.10,±100 kb,100,30,0.037746,0.43147
+Duroc,main,191,0.05-0.10,±100 kb,100,100,0.2468,0.6031
+Duroc,main,191,0.05-0.10,±100 kb,100,300,0.4876,0.74664
+Duroc,main,191,0.05-0.10,±100 kb,100,1000,0.65232,0.80353
+Duroc,main,191,0.05-0.10,±100 kb,100,3000,0.6528,0.80543
+Duroc,main,191,0.05-0.10,±100 kb,100,10000,0.6528,0.80544
+Duroc,main,191,0.10-0.20,itself,0,10,0,0.0023209
+Duroc,main,191,0.10-0.20,itself,0,30,0,0.023381
+Duroc,main,191,0.10-0.20,itself,0,100,0.0072,0.15876
+Duroc,main,191,0.10-0.20,itself,0,300,0.14878,0.46384
+Duroc,main,191,0.10-0.20,itself,0,1000,0.54848,0.68015
+Duroc,main,191,0.10-0.20,itself,0,3000,0.59112,0.70209
+Duroc,main,191,0.10-0.20,itself,0,10000,0.59112,0.70232
+Duroc,main,191,0.10-0.20,±5 kb,5,10,0,0.039463
+Duroc,main,191,0.10-0.20,±5 kb,5,30,0.00013072,0.12906
+Duroc,main,191,0.10-0.20,±5 kb,5,100,0.04096,0.32133
+Duroc,main,191,0.10-0.20,±5 kb,5,300,0.29136,0.6238
+Duroc,main,191,0.10-0.20,±5 kb,5,1000,0.72912,0.82111
+Duroc,main,191,0.10-0.20,±5 kb,5,3000,0.76791,0.8401
+Duroc,main,191,0.10-0.20,±5 kb,5,10000,0.76808,0.84028
+Duroc,main,191,0.10-0.20,±10 kb,10,10,0,0.062194
+Duroc,main,191,0.10-0.20,±10 kb,10,30,0.00065358,0.17903
+Duroc,main,191,0.10-0.20,±10 kb,10,100,0.07072,0.37802
+Duroc,main,191,0.10-0.20,±10 kb,10,300,0.33277,0.65812
+Duroc,main,191,0.10-0.20,±10 kb,10,1000,0.74568,0.83838
+Duroc,main,191,0.10-0.20,±10 kb,10,3000,0.78095,0.85571
+Duroc,main,191,0.10-0.20,±10 kb,10,10000,0.78104,0.85588
+Duroc,main,191,0.10-0.20,±25 kb,25,10,0,0.11052
+Duroc,main,191,0.10-0.20,±25 kb,25,30,0.0047711,0.26966
+Duroc,main,191,0.10-0.20,±25 kb,25,100,0.1372,0.47625
+Duroc,main,191,0.10-0.20,±25 kb,25,300,0.41452,0.71882
+Duroc,main,191,0.10-0.20,±25 kb,25,1000,0.78064,0.86878
+Duroc,main,191,0.10-0.20,±25 kb,25,3000,0.80887,0.88296
+Duroc,main,191,0.10-0.20,±25 kb,25,10000,0.80912,0.88309
+Duroc,main,191,0.10-0.20,±50 kb,50,10,0,0.16901
+Duroc,main,191,0.10-0.20,±50 kb,50,30,0.013965,0.36248
+Duroc,main,191,0.10-0.20,±50 kb,50,100,0.21184,0.56974
+Duroc,main,191,0.10-0.20,±50 kb,50,300,0.49858,0.77592
+Duroc,main,191,0.10-0.20,±50 kb,50,1000,0.81656,0.89659
+Duroc,main,191,0.10-0.20,±50 kb,50,3000,0.83655,0.90757
+Duroc,main,191,0.10-0.20,±50 kb,50,10000,0.83664,0.90767
+Duroc,main,191,0.10-0.20,±100 kb,100,10,0,0.2566
+Duroc,main,191,0.10-0.20,±100 kb,100,30,0.043317,0.47912
+Duroc,main,191,0.10-0.20,±100 kb,100,100,0.3252,0.67614
+Duroc,main,191,0.10-0.20,±100 kb,100,300,0.60376,0.83875
+Duroc,main,191,0.10-0.20,±100 kb,100,1000,0.86088,0.92727
+Duroc,main,191,0.10-0.20,±100 kb,100,3000,0.87375,0.93497
+Duroc,main,191,0.10-0.20,±100 kb,100,10000,0.874,0.93504
+Duroc,main,191,0.20-0.50,itself,0,10,0,0.0022905
+Duroc,main,191,0.20-0.50,itself,0,30,0,0.025384
+Duroc,main,191,0.20-0.50,itself,0,100,0.00592,0.18904
+Duroc,main,191,0.20-0.50,itself,0,300,0.18204,0.56424
+Duroc,main,191,0.20-0.50,itself,0,1000,0.67584,0.83162
+Duroc,main,191,0.20-0.50,itself,0,3000,0.77806,0.86826
+Duroc,main,191,0.20-0.50,itself,0,10000,0.77816,0.86953
+Duroc,main,191,0.20-0.50,±5 kb,5,10,0,0.043309
+Duroc,main,191,0.20-0.50,±5 kb,5,30,0,0.15191
+Duroc,main,191,0.20-0.50,±5 kb,5,100,0.05552,0.38626
+Duroc,main,191,0.20-0.50,±5 kb,5,300,0.38793,0.73484
+Duroc,main,191,0.20-0.50,±5 kb,5,1000,0.8904,0.95001
+Duroc,main,191,0.20-0.50,±5 kb,5,3000,0.95922,0.97409
+Duroc,main,191,0.20-0.50,±5 kb,5,10000,0.95928,0.97479
+Duroc,main,191,0.20-0.50,±10 kb,10,10,0,0.06804
+Duroc,main,191,0.20-0.50,±10 kb,10,30,0.00039215,0.20972
+Duroc,main,191,0.20-0.50,±10 kb,10,100,0.09976,0.45099
+Duroc,main,191,0.20-0.50,±10 kb,10,300,0.44546,0.76584
+Duroc,main,191,0.20-0.50,±10 kb,10,1000,0.9024,0.95622
+Duroc,main,191,0.20-0.50,±10 kb,10,3000,0.96308,0.97733
+Duroc,main,191,0.20-0.50,±10 kb,10,10000,0.96312,0.97794
+Duroc,main,191,0.20-0.50,±25 kb,25,10,0,0.11898
+Duroc,main,191,0.20-0.50,±25 kb,25,30,0.0037254,0.30956
+Duroc,main,191,0.20-0.50,±25 kb,25,100,0.19592,0.5561
+Duroc,main,191,0.20-0.50,±25 kb,25,300,0.54084,0.81642
+Duroc,main,191,0.20-0.50,±25 kb,25,1000,0.92376,0.96608
+Duroc,main,191,0.20-0.50,±25 kb,25,3000,0.96992,0.98221
+Duroc,main,191,0.20-0.50,±25 kb,25,10000,0.96992,0.98268
+Duroc,main,191,0.20-0.50,±50 kb,50,10,0,0.17729
+Duroc,main,191,0.20-0.50,±50 kb,50,30,0.013333,0.40222
+Duroc,main,191,0.20-0.50,±50 kb,50,100,0.29056,0.64494
+Duroc,main,191,0.20-0.50,±50 kb,50,300,0.62801,0.85913
+Duroc,main,191,0.20-0.50,±50 kb,50,1000,0.94208,0.97493
+Duroc,main,191,0.20-0.50,±50 kb,50,3000,0.97623,0.98698
+Duroc,main,191,0.20-0.50,±50 kb,50,10000,0.97632,0.98731
+Duroc,main,191,0.20-0.50,±100 kb,100,10,0,0.26496
+Duroc,main,191,0.20-0.50,±100 kb,100,30,0.043546,0.51594
+Duroc,main,191,0.20-0.50,±100 kb,100,100,0.41632,0.74071
+Duroc,main,191,0.20-0.50,±100 kb,100,300,0.72644,0.90313
+Duroc,main,191,0.20-0.50,±100 kb,100,1000,0.96064,0.98372
+Duroc,main,191,0.20-0.50,±100 kb,100,3000,0.98375,0.99171
+Duroc,main,191,0.20-0.50,±100 kb,100,10000,0.98376,0.99192
+Holstein bulls,main,247,all,itself,0,10,0,0.0080838
+Holstein bulls,main,247,all,itself,0,30,1.3611e-05,0.056378
+Holstein bulls,main,247,all,itself,0,100,0.032416,0.12687
+Holstein bulls,main,247,all,itself,0,300,0.062608,0.17501
+Holstein bulls,main,247,all,itself,0,1000,0.10309,0.22598
+Holstein bulls,main,247,all,itself,0,3000,0.16179,0.24966
+Holstein bulls,main,247,all,itself,0,10000,0.16421,0.2519
+Holstein bulls,main,247,all,±5 kb,5,10,0,0.092831
+Holstein bulls,main,247,all,±5 kb,5,30,0.0027501,0.31569
+Holstein bulls,main,247,all,±5 kb,5,100,0.14312,0.47364
+Holstein bulls,main,247,all,±5 kb,5,300,0.2187,0.5369
+Holstein bulls,main,247,all,±5 kb,5,1000,0.29779,0.58161
+Holstein bulls,main,247,all,±5 kb,5,3000,0.35058,0.59775
+Holstein bulls,main,247,all,±5 kb,5,10000,0.35223,0.59917
+Holstein bulls,main,247,all,±10 kb,10,10,0,0.13729
+Holstein bulls,main,247,all,±10 kb,10,30,0.015377,0.42868
+Holstein bulls,main,247,all,±10 kb,10,100,0.27008,0.60833
+Holstein bulls,main,247,all,±10 kb,10,300,0.37046,0.66889
+Holstein bulls,main,247,all,±10 kb,10,1000,0.45295,0.70508
+Holstein bulls,main,247,all,±10 kb,10,3000,0.48891,0.71645
+Holstein bulls,main,247,all,±10 kb,10,10000,0.49001,0.71739
+Holstein bulls,main,247,all,±25 kb,25,10,0,0.20979
+Holstein bulls,main,247,all,±25 kb,25,30,0.080347,0.58206
+Holstein bulls,main,247,all,±25 kb,25,100,0.51747,0.7732
+Holstein bulls,main,247,all,±25 kb,25,300,0.62621,0.82227
+Holstein bulls,main,247,all,±25 kb,25,1000,0.68832,0.84501
+Holstein bulls,main,247,all,±25 kb,25,3000,0.70503,0.8506
+Holstein bulls,main,247,all,±25 kb,25,10000,0.70581,0.85102
+Holstein bulls,main,247,all,±50 kb,50,10,0,0.27331
+Holstein bulls,main,247,all,±50 kb,50,30,0.17315,0.68348
+Holstein bulls,main,247,all,±50 kb,50,100,0.69496,0.86592
+Holstein bulls,main,247,all,±50 kb,50,300,0.78628,0.9026
+Holstein bulls,main,247,all,±50 kb,50,1000,0.8246,0.91623
+Holstein bulls,main,247,all,±50 kb,50,3000,0.83061,0.91879
+Holstein bulls,main,247,all,±50 kb,50,10000,0.83089,0.91895
+Holstein bulls,main,247,all,±100 kb,100,10,0,0.34795
+Holstein bulls,main,247,all,±100 kb,100,30,0.29352,0.76398
+Holstein bulls,main,247,all,±100 kb,100,100,0.82056,0.9245
+Holstein bulls,main,247,all,±100 kb,100,300,0.8847,0.94949
+Holstein bulls,main,247,all,±100 kb,100,1000,0.90584,0.95695
+Holstein bulls,main,247,all,±100 kb,100,3000,0.90843,0.95796
+Holstein bulls,main,247,all,±100 kb,100,10000,0.90845,0.95801
+Holstein bulls,main,247,0.01-0.05,itself,0,10,0,0.01189
+Holstein bulls,main,247,0.01-0.05,itself,0,30,6.5358e-05,0.072688
+Holstein bulls,main,247,0.01-0.05,itself,0,100,0.04024,0.13586
+Holstein bulls,main,247,0.01-0.05,itself,0,300,0.074833,0.16096
+Holstein bulls,main,247,0.01-0.05,itself,0,1000,0.08616,0.16592
+Holstein bulls,main,247,0.01-0.05,itself,0,3000,0.08616,0.16598
+Holstein bulls,main,247,0.01-0.05,itself,0,10000,0.08616,0.16598
+Holstein bulls,main,247,0.01-0.05,±5 kb,5,10,0,0.085361
+Holstein bulls,main,247,0.01-0.05,±5 kb,5,30,0.0061583,0.2756
+Holstein bulls,main,247,0.01-0.05,±5 kb,5,100,0.11432,0.38916
+Holstein bulls,main,247,0.01-0.05,±5 kb,5,300,0.17025,0.423
+Holstein bulls,main,247,0.01-0.05,±5 kb,5,1000,0.18264,0.42872
+Holstein bulls,main,247,0.01-0.05,±5 kb,5,3000,0.18272,0.42878
+Holstein bulls,main,247,0.01-0.05,±5 kb,5,10000,0.18272,0.42878
+Holstein bulls,main,247,0.01-0.05,±10 kb,10,10,0,0.12411
+Holstein bulls,main,247,0.01-0.05,±10 kb,10,30,0.024366,0.36935
+Holstein bulls,main,247,0.01-0.05,±10 kb,10,100,0.19608,0.49922
+Holstein bulls,main,247,0.01-0.05,±10 kb,10,300,0.2641,0.53462
+Holstein bulls,main,247,0.01-0.05,±10 kb,10,1000,0.27504,0.54027
+Holstein bulls,main,247,0.01-0.05,±10 kb,10,3000,0.27527,0.54032
+Holstein bulls,main,247,0.01-0.05,±10 kb,10,10000,0.27536,0.54032
+Holstein bulls,main,247,0.01-0.05,±25 kb,25,10,0,0.18999
+Holstein bulls,main,247,0.01-0.05,±25 kb,25,30,0.085714,0.50921
+Holstein bulls,main,247,0.01-0.05,±25 kb,25,100,0.36616,0.65441
+Holstein bulls,main,247,0.01-0.05,±25 kb,25,300,0.44765,0.68861
+Holstein bulls,main,247,0.01-0.05,±25 kb,25,1000,0.4588,0.69361
+Holstein bulls,main,247,0.01-0.05,±25 kb,25,3000,0.45928,0.69365
+Holstein bulls,main,247,0.01-0.05,±25 kb,25,10000,0.4592,0.69365
+Holstein bulls,main,247,0.01-0.05,±50 kb,50,10,0,0.2512
+Holstein bulls,main,247,0.01-0.05,±50 kb,50,30,0.16849,0.61492
+Holstein bulls,main,247,0.01-0.05,±50 kb,50,100,0.52544,0.76252
+Holstein bulls,main,247,0.01-0.05,±50 kb,50,300,0.60505,0.79334
+Holstein bulls,main,247,0.01-0.05,±50 kb,50,1000,0.61464,0.79756
+Holstein bulls,main,247,0.01-0.05,±50 kb,50,3000,0.61488,0.79759
+Holstein bulls,main,247,0.01-0.05,±50 kb,50,10000,0.61488,0.79759
+Holstein bulls,main,247,0.01-0.05,±100 kb,100,10,0,0.32578
+Holstein bulls,main,247,0.01-0.05,±100 kb,100,30,0.27239,0.70829
+Holstein bulls,main,247,0.01-0.05,±100 kb,100,100,0.6688,0.84709
+Holstein bulls,main,247,0.01-0.05,±100 kb,100,300,0.73926,0.87262
+Holstein bulls,main,247,0.01-0.05,±100 kb,100,1000,0.7464,0.87587
+Holstein bulls,main,247,0.01-0.05,±100 kb,100,3000,0.74648,0.87589
+Holstein bulls,main,247,0.01-0.05,±100 kb,100,10000,0.74648,0.87589
+Holstein bulls,main,247,0.05-0.10,itself,0,10,0,0.0080522
+Holstein bulls,main,247,0.05-0.10,itself,0,30,0,0.054331
+Holstein bulls,main,247,0.05-0.10,itself,0,100,0.02688,0.12577
+Holstein bulls,main,247,0.05-0.10,itself,0,300,0.060134,0.17727
+Holstein bulls,main,247,0.05-0.10,itself,0,1000,0.12064,0.20594
+Holstein bulls,main,247,0.05-0.10,itself,0,3000,0.12224,0.20808
+Holstein bulls,main,247,0.05-0.10,itself,0,10000,0.12224,0.20808
+Holstein bulls,main,247,0.05-0.10,±5 kb,5,10,0,0.081329
+Holstein bulls,main,247,0.05-0.10,±5 kb,5,30,0.0025489,0.26882
+Holstein bulls,main,247,0.05-0.10,±5 kb,5,100,0.10064,0.4152
+Holstein bulls,main,247,0.05-0.10,±5 kb,5,300,0.18075,0.48529
+Holstein bulls,main,247,0.05-0.10,±5 kb,5,1000,0.25856,0.5166
+Holstein bulls,main,247,0.05-0.10,±5 kb,5,3000,0.26015,0.51864
+Holstein bulls,main,247,0.05-0.10,±5 kb,5,10000,0.26024,0.51865
+Holstein bulls,main,247,0.05-0.10,±10 kb,10,10,0,0.12137
+Holstein bulls,main,247,0.05-0.10,±10 kb,10,30,0.013297,0.36858
+Holstein bulls,main,247,0.05-0.10,±10 kb,10,100,0.18984,0.53722
+Holstein bulls,main,247,0.05-0.10,±10 kb,10,300,0.29674,0.60815
+Holstein bulls,main,247,0.05-0.10,±10 kb,10,1000,0.37328,0.63719
+Holstein bulls,main,247,0.05-0.10,±10 kb,10,3000,0.37508,0.63898
+Holstein bulls,main,247,0.05-0.10,±10 kb,10,10000,0.3752,0.63899
+Holstein bulls,main,247,0.05-0.10,±25 kb,25,10,0,0.18913
+Holstein bulls,main,247,0.05-0.10,±25 kb,25,30,0.065123,0.51414
+Holstein bulls,main,247,0.05-0.10,±25 kb,25,100,0.3988,0.70319
+Holstein bulls,main,247,0.05-0.10,±25 kb,25,300,0.53371,0.76874
+Holstein bulls,main,247,0.05-0.10,±25 kb,25,1000,0.5992,0.79233
+Holstein bulls,main,247,0.05-0.10,±25 kb,25,3000,0.60073,0.79366
+Holstein bulls,main,247,0.05-0.10,±25 kb,25,10000,0.6008,0.79367
+Holstein bulls,main,247,0.05-0.10,±50 kb,50,10,0,0.25118
+Holstein bulls,main,247,0.05-0.10,±50 kb,50,30,0.13407,0.61878
+Holstein bulls,main,247,0.05-0.10,±50 kb,50,100,0.57,0.80808
+Holstein bulls,main,247,0.05-0.10,±50 kb,50,300,0.70492,0.86409
+Holstein bulls,main,247,0.05-0.10,±50 kb,50,1000,0.75536,0.88217
+Holstein bulls,main,247,0.05-0.10,±50 kb,50,3000,0.75647,0.88312
+Holstein bulls,main,247,0.05-0.10,±50 kb,50,10000,0.75648,0.88312
+Holstein bulls,main,247,0.05-0.10,±100 kb,100,10,0,0.32673
+Holstein bulls,main,247,0.05-0.10,±100 kb,100,30,0.23074,0.70876
+Holstein bulls,main,247,0.05-0.10,±100 kb,100,100,0.71624,0.8828
+Holstein bulls,main,247,0.05-0.10,±100 kb,100,300,0.82997,0.92659
+Holstein bulls,main,247,0.05-0.10,±100 kb,100,1000,0.86568,0.93945
+Holstein bulls,main,247,0.05-0.10,±100 kb,100,3000,0.86655,0.94007
+Holstein bulls,main,247,0.05-0.10,±100 kb,100,10000,0.86656,0.94007
+Holstein bulls,main,247,0.10-0.20,itself,0,10,0,0.0072023
+Holstein bulls,main,247,0.10-0.20,itself,0,30,0,0.051952
+Holstein bulls,main,247,0.10-0.20,itself,0,100,0.02816,0.12542
+Holstein bulls,main,247,0.10-0.20,itself,0,300,0.057961,0.18278
+Holstein bulls,main,247,0.10-0.20,itself,0,1000,0.12152,0.23904
+Holstein bulls,main,247,0.10-0.20,itself,0,3000,0.16376,0.25321
+Holstein bulls,main,247,0.10-0.20,itself,0,10000,0.16376,0.25357
+Holstein bulls,main,247,0.10-0.20,±5 kb,5,10,0,0.089036
+Holstein bulls,main,247,0.10-0.20,±5 kb,5,30,0.0024182,0.30371
+Holstein bulls,main,247,0.10-0.20,±5 kb,5,100,0.13184,0.46898
+Holstein bulls,main,247,0.10-0.20,±5 kb,5,300,0.21569,0.54497
+Holstein bulls,main,247,0.10-0.20,±5 kb,5,1000,0.3244,0.59883
+Holstein bulls,main,247,0.10-0.20,±5 kb,5,3000,0.35775,0.61046
+Holstein bulls,main,247,0.10-0.20,±5 kb,5,10000,0.35864,0.61074
+Holstein bulls,main,247,0.10-0.20,±10 kb,10,10,0,0.13225
+Holstein bulls,main,247,0.10-0.20,±10 kb,10,30,0.012679,0.41484
+Holstein bulls,main,247,0.10-0.20,±10 kb,10,100,0.2524,0.6047
+Holstein bulls,main,247,0.10-0.20,±10 kb,10,300,0.36549,0.67841
+Holstein bulls,main,247,0.10-0.20,±10 kb,10,1000,0.47632,0.72408
+Holstein bulls,main,247,0.10-0.20,±10 kb,10,3000,0.5005,0.73313
+Holstein bulls,main,247,0.10-0.20,±10 kb,10,10000,0.50104,0.73335
+Holstein bulls,main,247,0.10-0.20,±25 kb,25,10,0,0.20385
+Holstein bulls,main,247,0.10-0.20,±25 kb,25,30,0.072609,0.5692
+Holstein bulls,main,247,0.10-0.20,±25 kb,25,100,0.50288,0.77501
+Holstein bulls,main,247,0.10-0.20,±25 kb,25,300,0.62851,0.83645
+Holstein bulls,main,247,0.10-0.20,±25 kb,25,1000,0.71712,0.86766
+Holstein bulls,main,247,0.10-0.20,±25 kb,25,3000,0.72956,0.87314
+Holstein bulls,main,247,0.10-0.20,±25 kb,25,10000,0.73016,0.87326
+Holstein bulls,main,247,0.10-0.20,±50 kb,50,10,0,0.2666
+Holstein bulls,main,247,0.10-0.20,±50 kb,50,30,0.15651,0.67116
+Holstein bulls,main,247,0.10-0.20,±50 kb,50,100,0.68736,0.87054
+Holstein bulls,main,247,0.10-0.20,±50 kb,50,300,0.8014,0.91772
+Holstein bulls,main,247,0.10-0.20,±50 kb,50,1000,0.85728,0.93791
+Holstein bulls,main,247,0.10-0.20,±50 kb,50,3000,0.86408,0.94104
+Holstein bulls,main,247,0.10-0.20,±50 kb,50,10000,0.86408,0.9411
+Holstein bulls,main,247,0.10-0.20,±100 kb,100,10,0,0.34128
+Holstein bulls,main,247,0.10-0.20,±100 kb,100,30,0.26288,0.75286
+Holstein bulls,main,247,0.10-0.20,±100 kb,100,100,0.81944,0.92952
+Holstein bulls,main,247,0.10-0.20,±100 kb,100,300,0.9036,0.96252
+Holstein bulls,main,247,0.10-0.20,±100 kb,100,1000,0.93704,0.97456
+Holstein bulls,main,247,0.10-0.20,±100 kb,100,3000,0.94096,0.97622
+Holstein bulls,main,247,0.10-0.20,±100 kb,100,10000,0.94112,0.97625
+Holstein bulls,main,247,0.20-0.50,itself,0,10,0,0.0067147
+Holstein bulls,main,247,0.20-0.50,itself,0,30,0,0.051423
+Holstein bulls,main,247,0.20-0.50,itself,0,100,0.03248,0.12369
+Holstein bulls,main,247,0.20-0.50,itself,0,300,0.059802,0.17731
+Holstein bulls,main,247,0.20-0.50,itself,0,1000,0.09696,0.25461
+Holstein bulls,main,247,0.20-0.50,itself,0,3000,0.20904,0.30063
+Holstein bulls,main,247,0.20-0.50,itself,0,10000,0.21448,0.30547
+Holstein bulls,main,247,0.20-0.50,±5 kb,5,10,0,0.10177
+Holstein bulls,main,247,0.20-0.50,±5 kb,5,30,0.0013725,0.35502
+Holstein bulls,main,247,0.20-0.50,±5 kb,5,100,0.17544,0.53416
+Holstein bulls,main,247,0.20-0.50,±5 kb,5,300,0.255,0.60317
+Holstein bulls,main,247,0.20-0.50,±5 kb,5,1000,0.35224,0.66631
+Holstein bulls,main,247,0.20-0.50,±5 kb,5,3000,0.45506,0.69656
+Holstein bulls,main,247,0.20-0.50,±5 kb,5,10000,0.45832,0.69961
+Holstein bulls,main,247,0.20-0.50,±10 kb,10,10,0,0.15089
+Holstein bulls,main,247,0.20-0.50,±10 kb,10,30,0.013072,0.48213
+Holstein bulls,main,247,0.20-0.50,±10 kb,10,100,0.33864,0.68399
+Holstein bulls,main,247,0.20-0.50,±10 kb,10,300,0.44628,0.74699
+Holstein bulls,main,247,0.20-0.50,±10 kb,10,1000,0.55128,0.79546
+Holstein bulls,main,247,0.20-0.50,±10 kb,10,3000,0.62035,0.81626
+Holstein bulls,main,247,0.20-0.50,±10 kb,10,10000,0.62248,0.81829
+Holstein bulls,main,247,0.20-0.50,±25 kb,25,10,0,0.22843
+Holstein bulls,main,247,0.20-0.50,±25 kb,25,30,0.086273,0.64392
+Holstein bulls,main,247,0.20-0.50,±25 kb,25,100,0.6332,0.85055
+Holstein bulls,main,247,0.20-0.50,±25 kb,25,300,0.73855,0.89563
+Holstein bulls,main,247,0.20-0.50,±25 kb,25,1000,0.81136,0.92253
+Holstein bulls,main,247,0.20-0.50,±25 kb,25,3000,0.84253,0.93216
+Holstein bulls,main,247,0.20-0.50,±25 kb,25,10000,0.844,0.93303
+Holstein bulls,main,247,0.20-0.50,±50 kb,50,10,0,0.29385
+Holstein bulls,main,247,0.20-0.50,±50 kb,50,30,0.19552,0.74205
+Holstein bulls,main,247,0.20-0.50,±50 kb,50,100,0.81808,0.93087
+Holstein bulls,main,247,0.20-0.50,±50 kb,50,300,0.89046,0.95927
+Holstein bulls,main,247,0.20-0.50,±50 kb,50,1000,0.93032,0.97288
+Holstein bulls,main,247,0.20-0.50,±50 kb,50,3000,0.94025,0.97689
+Holstein bulls,main,247,0.20-0.50,±50 kb,50,10000,0.94088,0.97722
+Holstein bulls,main,247,0.20-0.50,±100 kb,100,10,0,0.36822
+Holstein bulls,main,247,0.20-0.50,±100 kb,100,30,0.33762,0.81291
+Holstein bulls,main,247,0.20-0.50,±100 kb,100,100,0.92576,0.97189
+Holstein bulls,main,247,0.20-0.50,±100 kb,100,300,0.96181,0.98691
+Holstein bulls,main,247,0.20-0.50,±100 kb,100,1000,0.9792,0.99251
+Holstein bulls,main,247,0.20-0.50,±100 kb,100,3000,0.98292,0.99382
+Holstein bulls,main,247,0.20-0.50,±100 kb,100,10000,0.98288,0.99392
+Holstein cows,main,1257,all,itself,0,10,0,0.0093055
+Holstein cows,main,1257,all,itself,0,30,0,0.069419
+Holstein cows,main,1257,all,itself,0,100,0.036296,0.18551
+Holstein cows,main,1257,all,itself,0,300,0.097268,0.32565
+Holstein cows,main,1257,all,itself,0,1000,0.24138,0.52127
+Holstein cows,main,1257,all,itself,0,3000,0.45004,0.65535
+Holstein cows,main,1257,all,itself,0,10000,0.59417,0.70537
+Holstein cows,main,1257,all,±5 kb,5,10,0,0.10488
+Holstein cows,main,1257,all,±5 kb,5,30,0.0044101,0.35841
+Holstein cows,main,1257,all,±5 kb,5,100,0.17884,0.57209
+Holstein cows,main,1257,all,±5 kb,5,300,0.36508,0.71645
+Holstein cows,main,1257,all,±5 kb,5,1000,0.64227,0.84513
+Holstein cows,main,1257,all,±5 kb,5,3000,0.80519,0.90093
+Holstein cows,main,1257,all,±5 kb,5,10000,0.84848,0.91502
+Holstein cows,main,1257,all,±10 kb,10,10,0,0.15348
+Holstein cows,main,1257,all,±10 kb,10,30,0.02457,0.47603
+Holstein cows,main,1257,all,±10 kb,10,100,0.32993,0.69675
+Holstein cows,main,1257,all,±10 kb,10,300,0.53473,0.81263
+Holstein cows,main,1257,all,±10 kb,10,1000,0.76217,0.90251
+Holstein cows,main,1257,all,±10 kb,10,3000,0.87027,0.93777
+Holstein cows,main,1257,all,±10 kb,10,10000,0.8942,0.94594
+Holstein cows,main,1257,all,±25 kb,25,10,0,0.23146
+Holstein cows,main,1257,all,±25 kb,25,30,0.11213,0.63331
+Holstein cows,main,1257,all,±25 kb,25,100,0.60202,0.84387
+Holstein cows,main,1257,all,±25 kb,25,300,0.77374,0.91727
+Holstein cows,main,1257,all,±25 kb,25,1000,0.89991,0.961
+Holstein cows,main,1257,all,±25 kb,25,3000,0.94283,0.9748
+Holstein cows,main,1257,all,±25 kb,25,10000,0.9495,0.97747
+Holstein cows,main,1257,all,±50 kb,50,10,0,0.29717
+Holstein cows,main,1257,all,±50 kb,50,30,0.22932,0.73194
+Holstein cows,main,1257,all,±50 kb,50,100,0.77937,0.91906
+Holstein cows,main,1257,all,±50 kb,50,300,0.89842,0.96403
+Holstein cows,main,1257,all,±50 kb,50,1000,0.96112,0.9849
+Holstein cows,main,1257,all,±50 kb,50,3000,0.97665,0.99013
+Holstein cows,main,1257,all,±50 kb,50,10000,0.97845,0.99094
+Holstein cows,main,1257,all,±100 kb,100,10,0,0.37182
+Holstein cows,main,1257,all,±100 kb,100,30,0.36895,0.8058
+Holstein cows,main,1257,all,±100 kb,100,100,0.89128,0.9614
+Holstein cows,main,1257,all,±100 kb,100,300,0.96118,0.98641
+Holstein cows,main,1257,all,±100 kb,100,1000,0.98769,0.99517
+Holstein cows,main,1257,all,±100 kb,100,3000,0.99227,0.99689
+Holstein cows,main,1257,all,±100 kb,100,10000,0.9928,0.99711
+Holstein cows,main,1257,0.01-0.05,itself,0,10,0,0.013578
+Holstein cows,main,1257,0.01-0.05,itself,0,30,0,0.088666
+Holstein cows,main,1257,0.01-0.05,itself,0,100,0.04176,0.20206
+Holstein cows,main,1257,0.01-0.05,itself,0,300,0.11794,0.31276
+Holstein cows,main,1257,0.01-0.05,itself,0,1000,0.25,0.40299
+Holstein cows,main,1257,0.01-0.05,itself,0,3000,0.30431,0.42519
+Holstein cows,main,1257,0.01-0.05,itself,0,10000,0.3044,0.42632
+Holstein cows,main,1257,0.01-0.05,±5 kb,5,10,0,0.10253
+Holstein cows,main,1257,0.01-0.05,±5 kb,5,30,0.0094915,0.3336
+Holstein cows,main,1257,0.01-0.05,±5 kb,5,100,0.14776,0.51315
+Holstein cows,main,1257,0.01-0.05,±5 kb,5,300,0.30612,0.63837
+Holstein cows,main,1257,0.01-0.05,±5 kb,5,1000,0.50592,0.72089
+Holstein cows,main,1257,0.01-0.05,±5 kb,5,3000,0.55318,0.73825
+Holstein cows,main,1257,0.01-0.05,±5 kb,5,10000,0.55432,0.73906
+Holstein cows,main,1257,0.01-0.05,±10 kb,10,10,0,0.14839
+Holstein cows,main,1257,0.01-0.05,±10 kb,10,30,0.036442,0.44162
+Holstein cows,main,1257,0.01-0.05,±10 kb,10,100,0.25912,0.63089
+Holstein cows,main,1257,0.01-0.05,±10 kb,10,300,0.44422,0.74275
+Holstein cows,main,1257,0.01-0.05,±10 kb,10,1000,0.63072,0.80938
+Holstein cows,main,1257,0.01-0.05,±10 kb,10,3000,0.66433,0.82232
+Holstein cows,main,1257,0.01-0.05,±10 kb,10,10000,0.66488,0.82289
+Holstein cows,main,1257,0.01-0.05,±25 kb,25,10,0,0.22442
+Holstein cows,main,1257,0.01-0.05,±25 kb,25,30,0.13213,0.59715
+Holstein cows,main,1257,0.01-0.05,±25 kb,25,100,0.48696,0.78472
+Holstein cows,main,1257,0.01-0.05,±25 kb,25,300,0.67681,0.86884
+Holstein cows,main,1257,0.01-0.05,±25 kb,25,1000,0.80528,0.91098
+Holstein cows,main,1257,0.01-0.05,±25 kb,25,3000,0.82237,0.91816
+Holstein cows,main,1257,0.01-0.05,±25 kb,25,10000,0.82304,0.91846
+Holstein cows,main,1257,0.01-0.05,±50 kb,50,10,0,0.29057
+Holstein cows,main,1257,0.01-0.05,±50 kb,50,30,0.25169,0.70482
+Holstein cows,main,1257,0.01-0.05,±50 kb,50,100,0.67296,0.87641
+Holstein cows,main,1257,0.01-0.05,±50 kb,50,300,0.82716,0.93533
+Holstein cows,main,1257,0.01-0.05,±50 kb,50,1000,0.90792,0.96053
+Holstein cows,main,1257,0.01-0.05,±50 kb,50,3000,0.9173,0.96437
+Holstein cows,main,1257,0.01-0.05,±50 kb,50,10000,0.9176,0.96452
+Holstein cows,main,1257,0.01-0.05,±100 kb,100,10,0,0.36652
+Holstein cows,main,1257,0.01-0.05,±100 kb,100,30,0.39396,0.79156
+Holstein cows,main,1257,0.01-0.05,±100 kb,100,100,0.8204,0.93709
+Holstein cows,main,1257,0.01-0.05,±100 kb,100,300,0.92723,0.97355
+Holstein cows,main,1257,0.01-0.05,±100 kb,100,1000,0.96528,0.98603
+Holstein cows,main,1257,0.01-0.05,±100 kb,100,3000,0.96903,0.98768
+Holstein cows,main,1257,0.01-0.05,±100 kb,100,10000,0.96928,0.98774
+Holstein cows,main,1257,0.05-0.10,itself,0,10,0,0.0094078
+Holstein cows,main,1257,0.05-0.10,itself,0,30,0,0.06706
+Holstein cows,main,1257,0.05-0.10,itself,0,100,0.0308,0.17999
+Holstein cows,main,1257,0.05-0.10,itself,0,300,0.089698,0.31683
+Holstein cows,main,1257,0.05-0.10,itself,0,1000,0.2332,0.48658
+Holstein cows,main,1257,0.05-0.10,itself,0,3000,0.43005,0.57707
+Holstein cows,main,1257,0.05-0.10,itself,0,10000,0.45976,0.59335
+Holstein cows,main,1257,0.05-0.10,±5 kb,5,10,0,0.09642
+Holstein cows,main,1257,0.05-0.10,±5 kb,5,30,0.0044443,0.31963
+Holstein cows,main,1257,0.05-0.10,±5 kb,5,100,0.13632,0.52013
+Holstein cows,main,1257,0.05-0.10,±5 kb,5,300,0.30628,0.67192
+Holstein cows,main,1257,0.05-0.10,±5 kb,5,1000,0.56968,0.80863
+Holstein cows,main,1257,0.05-0.10,±5 kb,5,3000,0.75207,0.86525
+Holstein cows,main,1257,0.05-0.10,±5 kb,5,10000,0.76608,0.87429
+Holstein cows,main,1257,0.05-0.10,±10 kb,10,10,0,0.14182
+Holstein cows,main,1257,0.05-0.10,±10 kb,10,30,0.024372,0.42882
+Holstein cows,main,1257,0.05-0.10,±10 kb,10,100,0.25848,0.64125
+Holstein cows,main,1257,0.05-0.10,±10 kb,10,300,0.45754,0.77184
+Holstein cows,main,1257,0.05-0.10,±10 kb,10,1000,0.69792,0.87591
+Holstein cows,main,1257,0.05-0.10,±10 kb,10,3000,0.83053,0.91636
+Holstein cows,main,1257,0.05-0.10,±10 kb,10,10000,0.84056,0.92268
+Holstein cows,main,1257,0.05-0.10,±25 kb,25,10,0,0.21609
+Holstein cows,main,1257,0.05-0.10,±25 kb,25,30,0.10106,0.58175
+Holstein cows,main,1257,0.05-0.10,±25 kb,25,100,0.50096,0.79433
+Holstein cows,main,1257,0.05-0.10,±25 kb,25,300,0.70145,0.88862
+Holstein cows,main,1257,0.05-0.10,±25 kb,25,1000,0.86088,0.94777
+Holstein cows,main,1257,0.05-0.10,±25 kb,25,3000,0.92665,0.96736
+Holstein cows,main,1257,0.05-0.10,±25 kb,25,10000,0.93008,0.97024
+Holstein cows,main,1257,0.05-0.10,±50 kb,50,10,0,0.2801
+Holstein cows,main,1257,0.05-0.10,±50 kb,50,30,0.19508,0.68331
+Holstein cows,main,1257,0.05-0.10,±50 kb,50,100,0.68064,0.88022
+Holstein cows,main,1257,0.05-0.10,±50 kb,50,300,0.8463,0.94607
+Holstein cows,main,1257,0.05-0.10,±50 kb,50,1000,0.94184,0.97867
+Holstein cows,main,1257,0.05-0.10,±50 kb,50,3000,0.96926,0.98756
+Holstein cows,main,1257,0.05-0.10,±50 kb,50,10000,0.97112,0.98872
+Holstein cows,main,1257,0.05-0.10,±100 kb,100,10,0,0.35529
+Holstein cows,main,1257,0.05-0.10,±100 kb,100,30,0.31635,0.76633
+Holstein cows,main,1257,0.05-0.10,±100 kb,100,100,0.81664,0.93592
+Holstein cows,main,1257,0.05-0.10,±100 kb,100,300,0.93376,0.9774
+Holstein cows,main,1257,0.05-0.10,±100 kb,100,1000,0.98208,0.99309
+Holstein cows,main,1257,0.05-0.10,±100 kb,100,3000,0.99196,0.99639
+Holstein cows,main,1257,0.05-0.10,±100 kb,100,10000,0.99232,0.99675
+Holstein cows,main,1257,0.10-0.20,itself,0,10,0,0.008332
+Holstein cows,main,1257,0.10-0.20,itself,0,30,0,0.06336
+Holstein cows,main,1257,0.10-0.20,itself,0,100,0.02936,0.17767
+Holstein cows,main,1257,0.10-0.20,itself,0,300,0.087342,0.32271
+Holstein cows,main,1257,0.10-0.20,itself,0,1000,0.2332,0.53431
+Holstein cows,main,1257,0.10-0.20,itself,0,3000,0.46308,0.68378
+Holstein cows,main,1257,0.10-0.20,itself,0,10000,0.61328,0.73406
+Holstein cows,main,1257,0.10-0.20,±5 kb,5,10,0,0.099734
+Holstein cows,main,1257,0.10-0.20,±5 kb,5,30,0.0037254,0.34185
+Holstein cows,main,1257,0.10-0.20,±5 kb,5,100,0.1632,0.55701
+Holstein cows,main,1257,0.10-0.20,±5 kb,5,300,0.3478,0.70992
+Holstein cows,main,1257,0.10-0.20,±5 kb,5,1000,0.63656,0.85638
+Holstein cows,main,1257,0.10-0.20,±5 kb,5,3000,0.83731,0.92758
+Holstein cows,main,1257,0.10-0.20,±5 kb,5,10000,0.89728,0.9466
+Holstein cows,main,1257,0.10-0.20,±10 kb,10,10,0,0.14691
+Holstein cows,main,1257,0.10-0.20,±10 kb,10,30,0.021568,0.45736
+Holstein cows,main,1257,0.10-0.20,±10 kb,10,100,0.31136,0.68236
+Holstein cows,main,1257,0.10-0.20,±10 kb,10,300,0.51337,0.80719
+Holstein cows,main,1257,0.10-0.20,±10 kb,10,1000,0.75736,0.91155
+Holstein cows,main,1257,0.10-0.20,±10 kb,10,3000,0.90351,0.95806
+Holstein cows,main,1257,0.10-0.20,±10 kb,10,10000,0.93736,0.96983
+Holstein cows,main,1257,0.10-0.20,±25 kb,25,10,0,0.22302
+Holstein cows,main,1257,0.10-0.20,±25 kb,25,30,0.098129,0.61337
+Holstein cows,main,1257,0.10-0.20,±25 kb,25,100,0.58136,0.83316
+Holstein cows,main,1257,0.10-0.20,±25 kb,25,300,0.7605,0.91444
+Holstein cows,main,1257,0.10-0.20,±25 kb,25,1000,0.90512,0.96645
+Holstein cows,main,1257,0.10-0.20,±25 kb,25,3000,0.964,0.98555
+Holstein cows,main,1257,0.10-0.20,±25 kb,25,10000,0.97512,0.98984
+Holstein cows,main,1257,0.10-0.20,±50 kb,50,10,0,0.28743
+Holstein cows,main,1257,0.10-0.20,±50 kb,50,30,0.20027,0.71144
+Holstein cows,main,1257,0.10-0.20,±50 kb,50,100,0.75768,0.91072
+Holstein cows,main,1257,0.10-0.20,±50 kb,50,300,0.89161,0.96252
+Holstein cows,main,1257,0.10-0.20,±50 kb,50,1000,0.9652,0.98807
+Holstein cows,main,1257,0.10-0.20,±50 kb,50,3000,0.9891,0.99567
+Holstein cows,main,1257,0.10-0.20,±50 kb,50,10000,0.99272,0.99718
+Holstein cows,main,1257,0.10-0.20,±100 kb,100,10,0,0.36281
+Holstein cows,main,1257,0.10-0.20,±100 kb,100,30,0.32806,0.78778
+Holstein cows,main,1257,0.10-0.20,±100 kb,100,100,0.87696,0.95561
+Holstein cows,main,1257,0.10-0.20,±100 kb,100,300,0.95846,0.98555
+Holstein cows,main,1257,0.10-0.20,±100 kb,100,1000,0.99016,0.99656
+Holstein cows,main,1257,0.10-0.20,±100 kb,100,3000,0.99773,0.9991
+Holstein cows,main,1257,0.10-0.20,±100 kb,100,10000,0.99872,0.99954
+Holstein cows,main,1257,0.20-0.50,itself,0,10,0,0.0079602
+Holstein cows,main,1257,0.20-0.50,itself,0,30,0,0.065041
+Holstein cows,main,1257,0.20-0.50,itself,0,100,0.03904,0.18408
+Holstein cows,main,1257,0.20-0.50,itself,0,300,0.09577,0.33517
+Holstein cows,main,1257,0.20-0.50,itself,0,1000,0.24424,0.57514
+Holstein cows,main,1257,0.20-0.50,itself,0,3000,0.51065,0.76214
+Holstein cows,main,1257,0.20-0.50,itself,0,10000,0.74784,0.84299
+Holstein cows,main,1257,0.20-0.50,±5 kb,5,10,0,0.11095
+Holstein cows,main,1257,0.20-0.50,±5 kb,5,30,0.0026143,0.38878
+Holstein cows,main,1257,0.20-0.50,±5 kb,5,100,0.21256,0.62008
+Holstein cows,main,1257,0.20-0.50,±5 kb,5,300,0.41628,0.76601
+Holstein cows,main,1257,0.20-0.50,±5 kb,5,1000,0.72448,0.90288
+Holstein cows,main,1257,0.20-0.50,±5 kb,5,3000,0.91136,0.96711
+Holstein cows,main,1257,0.20-0.50,±5 kb,5,10000,0.97352,0.98598
+Holstein cows,main,1257,0.20-0.50,±10 kb,10,10,0,0.16237
+Holstein cows,main,1257,0.20-0.50,±10 kb,10,30,0.021125,0.51403
+Holstein cows,main,1257,0.20-0.50,±10 kb,10,100,0.39064,0.7484
+Holstein cows,main,1257,0.20-0.50,±10 kb,10,300,0.60676,0.85709
+Holstein cows,main,1257,0.20-0.50,±10 kb,10,1000,0.83928,0.94528
+Holstein cows,main,1257,0.20-0.50,±10 kb,10,3000,0.95257,0.98286
+Holstein cows,main,1257,0.20-0.50,±10 kb,10,10000,0.98592,0.99307
+Holstein cows,main,1257,0.20-0.50,±25 kb,25,10,0,0.24323
+Holstein cows,main,1257,0.20-0.50,±25 kb,25,30,0.11394,0.67402
+Holstein cows,main,1257,0.20-0.50,±25 kb,25,100,0.69144,0.88912
+Holstein cows,main,1257,0.20-0.50,±25 kb,25,300,0.84305,0.94776
+Holstein cows,main,1257,0.20-0.50,±25 kb,25,1000,0.94904,0.98335
+Holstein cows,main,1257,0.20-0.50,±25 kb,25,3000,0.98793,0.99557
+Holstein cows,main,1257,0.20-0.50,±25 kb,25,10000,0.996,0.99839
+Holstein cows,main,1257,0.20-0.50,±50 kb,50,10,0,0.30989
+Holstein cows,main,1257,0.20-0.50,±50 kb,50,30,0.24456,0.76823
+Holstein cows,main,1257,0.20-0.50,±50 kb,50,100,0.86496,0.95295
+Holstein cows,main,1257,0.20-0.50,±50 kb,50,300,0.94767,0.98232
+Holstein cows,main,1257,0.20-0.50,±50 kb,50,1000,0.98736,0.99549
+Holstein cows,main,1257,0.20-0.50,±50 kb,50,3000,0.99774,0.99902
+Holstein cows,main,1257,0.20-0.50,±50 kb,50,10000,0.99928,0.99967
+Holstein cows,main,1257,0.20-0.50,±100 kb,100,10,0,0.3835
+Holstein cows,main,1257,0.20-0.50,±100 kb,100,30,0.39451,0.83269
+Holstein cows,main,1257,0.20-0.50,±100 kb,100,100,0.95104,0.98226
+Holstein cows,main,1257,0.20-0.50,±100 kb,100,300,0.98522,0.99499
+Holstein cows,main,1257,0.20-0.50,±100 kb,100,1000,0.9976,0.99896
+Holstein cows,main,1257,0.20-0.50,±100 kb,100,3000,0.99943,0.99982
+Holstein cows,main,1257,0.20-0.50,±100 kb,100,10000,0.99992,0.99997
+Human EUR,main,525,all,itself,0,10,0,0.031619
+Human EUR,main,525,all,itself,0,30,0.0005352,0.23237
+Human EUR,main,525,all,itself,0,100,0.21478,0.39589
+Human EUR,main,525,all,itself,0,300,0.31178,0.48401
+Human EUR,main,525,all,itself,0,1000,0.40047,0.55333
+Human EUR,main,525,all,itself,0,3000,0.47067,0.58475
+Human EUR,main,525,all,itself,0,10000,0.48644,0.59163
+Human EUR,main,525,all,±5 kb,5,10,0,0.10031
+Human EUR,main,525,all,±5 kb,5,30,0.012241,0.44833
+Human EUR,main,525,all,±5 kb,5,100,0.36005,0.6488
+Human EUR,main,525,all,±5 kb,5,300,0.50338,0.73265
+Human EUR,main,525,all,±5 kb,5,1000,0.61458,0.78682
+Human EUR,main,525,all,±5 kb,5,3000,0.67218,0.8072
+Human EUR,main,525,all,±5 kb,5,10000,0.68066,0.81125
+Human EUR,main,525,all,±10 kb,10,10,0,0.14038
+Human EUR,main,525,all,±10 kb,10,30,0.041906,0.54838
+Human EUR,main,525,all,±10 kb,10,100,0.47678,0.74636
+Human EUR,main,525,all,±10 kb,10,300,0.62086,0.81634
+Human EUR,main,525,all,±10 kb,10,1000,0.71738,0.85712
+Human EUR,main,525,all,±10 kb,10,3000,0.75873,0.87107
+Human EUR,main,525,all,±10 kb,10,10000,0.76421,0.8737
+Human EUR,main,525,all,±25 kb,25,10,0,0.21347
+Human EUR,main,525,all,±25 kb,25,30,0.16839,0.69501
+Human EUR,main,525,all,±25 kb,25,100,0.68625,0.86909
+Human EUR,main,525,all,±25 kb,25,300,0.79737,0.91256
+Human EUR,main,525,all,±25 kb,25,1000,0.85517,0.93383
+Human EUR,main,525,all,±25 kb,25,3000,0.8739,0.94007
+Human EUR,main,525,all,±25 kb,25,10000,0.87618,0.94116
+Human EUR,main,525,all,±50 kb,50,10,0,0.28072
+Human EUR,main,525,all,±50 kb,50,30,0.33546,0.79145
+Human EUR,main,525,all,±50 kb,50,100,0.83104,0.93484
+Human EUR,main,525,all,±50 kb,50,300,0.89971,0.95916
+Human EUR,main,525,all,±50 kb,50,1000,0.92911,0.96947
+Human EUR,main,525,all,±50 kb,50,3000,0.93737,0.97218
+Human EUR,main,525,all,±50 kb,50,10000,0.93844,0.97263
+Human EUR,main,525,all,±100 kb,100,10,0,0.3587
+Human EUR,main,525,all,±100 kb,100,30,0.51744,0.86357
+Human EUR,main,525,all,±100 kb,100,100,0.92856,0.97391
+Human EUR,main,525,all,±100 kb,100,300,0.96049,0.98442
+Human EUR,main,525,all,±100 kb,100,1000,0.97121,0.98816
+Human EUR,main,525,all,±100 kb,100,3000,0.97369,0.989
+Human EUR,main,525,all,±100 kb,100,10000,0.97399,0.98913
+Human EUR,main,525,0.01-0.05,itself,0,10,0,0.049484
+Human EUR,main,525,0.01-0.05,itself,0,30,0.0015832,0.36298
+Human EUR,main,525,0.01-0.05,itself,0,100,0.36904,0.54355
+Human EUR,main,525,0.01-0.05,itself,0,300,0.47398,0.59621
+Human EUR,main,525,0.01-0.05,itself,0,1000,0.51408,0.61252
+Human EUR,main,525,0.01-0.05,itself,0,3000,0.51432,0.61336
+Human EUR,main,525,0.01-0.05,itself,0,10000,0.51432,0.61336
+Human EUR,main,525,0.01-0.05,±5 kb,5,10,0,0.090805
+Human EUR,main,525,0.01-0.05,±5 kb,5,30,0.011155,0.49075
+Human EUR,main,525,0.01-0.05,±5 kb,5,100,0.45968,0.69002
+Human EUR,main,525,0.01-0.05,±5 kb,5,300,0.57955,0.74276
+Human EUR,main,525,0.01-0.05,±5 kb,5,1000,0.61936,0.75826
+Human EUR,main,525,0.01-0.05,±5 kb,5,3000,0.61992,0.75904
+Human EUR,main,525,0.01-0.05,±5 kb,5,10000,0.61992,0.75904
+Human EUR,main,525,0.01-0.05,±10 kb,10,10,0,0.11628
+Human EUR,main,525,0.01-0.05,±10 kb,10,30,0.025744,0.55582
+Human EUR,main,525,0.01-0.05,±10 kb,10,100,0.5272,0.7568
+Human EUR,main,525,0.01-0.05,±10 kb,10,300,0.65122,0.80514
+Human EUR,main,525,0.01-0.05,±10 kb,10,1000,0.6856,0.81883
+Human EUR,main,525,0.01-0.05,±10 kb,10,3000,0.68684,0.81948
+Human EUR,main,525,0.01-0.05,±10 kb,10,10000,0.68704,0.81949
+Human EUR,main,525,0.01-0.05,±25 kb,25,10,0,0.16762
+Human EUR,main,525,0.01-0.05,±25 kb,25,30,0.088636,0.66342
+Human EUR,main,525,0.01-0.05,±25 kb,25,100,0.67392,0.85305
+Human EUR,main,525,0.01-0.05,±25 kb,25,300,0.77573,0.88871
+Human EUR,main,525,0.01-0.05,±25 kb,25,1000,0.79936,0.8977
+Human EUR,main,525,0.01-0.05,±25 kb,25,3000,0.80008,0.89809
+Human EUR,main,525,0.01-0.05,±25 kb,25,10000,0.8,0.89809
+Human EUR,main,525,0.01-0.05,±50 kb,50,10,0,0.22074
+Human EUR,main,525,0.01-0.05,±50 kb,50,30,0.18402,0.74487
+Human EUR,main,525,0.01-0.05,±50 kb,50,100,0.7912,0.91448
+Human EUR,main,525,0.01-0.05,±50 kb,50,300,0.8655,0.93865
+Human EUR,main,525,0.01-0.05,±50 kb,50,1000,0.88024,0.94428
+Human EUR,main,525,0.01-0.05,±50 kb,50,3000,0.88056,0.94451
+Human EUR,main,525,0.01-0.05,±50 kb,50,10000,0.88064,0.94451
+Human EUR,main,525,0.01-0.05,±100 kb,100,10,0,0.29186
+Human EUR,main,525,0.01-0.05,±100 kb,100,30,0.31456,0.81838
+Human EUR,main,525,0.01-0.05,±100 kb,100,100,0.8968,0.96019
+Human EUR,main,525,0.01-0.05,±100 kb,100,300,0.9367,0.97279
+Human EUR,main,525,0.01-0.05,±100 kb,100,1000,0.94216,0.97525
+Human EUR,main,525,0.01-0.05,±100 kb,100,3000,0.94224,0.97533
+Human EUR,main,525,0.01-0.05,±100 kb,100,10000,0.94224,0.97533
+Human EUR,main,525,0.05-0.10,itself,0,10,0,0.029149
+Human EUR,main,525,0.05-0.10,itself,0,30,6.5358e-05,0.21507
+Human EUR,main,525,0.05-0.10,itself,0,100,0.1996,0.37417
+Human EUR,main,525,0.05-0.10,itself,0,300,0.29278,0.46441
+Human EUR,main,525,0.05-0.10,itself,0,1000,0.40344,0.5262
+Human EUR,main,525,0.05-0.10,itself,0,3000,0.43839,0.53925
+Human EUR,main,525,0.05-0.10,itself,0,10000,0.4384,0.53966
+Human EUR,main,525,0.05-0.10,±5 kb,5,10,0,0.095078
+Human EUR,main,525,0.05-0.10,±5 kb,5,30,0.0084604,0.42213
+Human EUR,main,525,0.05-0.10,±5 kb,5,100,0.32104,0.61938
+Human EUR,main,525,0.05-0.10,±5 kb,5,300,0.46668,0.7091
+Human EUR,main,525,0.05-0.10,±5 kb,5,1000,0.59744,0.76332
+Human EUR,main,525,0.05-0.10,±5 kb,5,3000,0.62228,0.77399
+Human EUR,main,525,0.05-0.10,±5 kb,5,10000,0.6232,0.77429
+Human EUR,main,525,0.05-0.10,±10 kb,10,10,0,0.1352
+Human EUR,main,525,0.05-0.10,±10 kb,10,30,0.034255,0.52533
+Human EUR,main,525,0.05-0.10,±10 kb,10,100,0.43376,0.72243
+Human EUR,main,525,0.05-0.10,±10 kb,10,300,0.58806,0.79845
+Human EUR,main,525,0.05-0.10,±10 kb,10,1000,0.70216,0.84096
+Human EUR,main,525,0.05-0.10,±10 kb,10,3000,0.72108,0.8491
+Human EUR,main,525,0.05-0.10,±10 kb,10,10000,0.72176,0.84933
+Human EUR,main,525,0.05-0.10,±25 kb,25,10,0,0.20995
+Human EUR,main,525,0.05-0.10,±25 kb,25,30,0.15459,0.6811
+Human EUR,main,525,0.05-0.10,±25 kb,25,100,0.65512,0.8565
+Human EUR,main,525,0.05-0.10,±25 kb,25,300,0.77721,0.90517
+Human EUR,main,525,0.05-0.10,±25 kb,25,1000,0.84752,0.92911
+Human EUR,main,525,0.05-0.10,±25 kb,25,3000,0.85629,0.93339
+Human EUR,main,525,0.05-0.10,±25 kb,25,10000,0.85672,0.93351
+Human EUR,main,525,0.05-0.10,±50 kb,50,10,0,0.27974
+Human EUR,main,525,0.05-0.10,±50 kb,50,30,0.32446,0.78576
+Human EUR,main,525,0.05-0.10,±50 kb,50,100,0.8176,0.92946
+Human EUR,main,525,0.05-0.10,±50 kb,50,300,0.89143,0.95701
+Human EUR,main,525,0.05-0.10,±50 kb,50,1000,0.9304,0.96946
+Human EUR,main,525,0.05-0.10,±50 kb,50,3000,0.93456,0.9716
+Human EUR,main,525,0.05-0.10,±50 kb,50,10000,0.93472,0.97167
+Human EUR,main,525,0.05-0.10,±100 kb,100,10,0,0.35979
+Human EUR,main,525,0.05-0.10,±100 kb,100,30,0.52134,0.86298
+Human EUR,main,525,0.05-0.10,±100 kb,100,100,0.9244,0.97197
+Human EUR,main,525,0.05-0.10,±100 kb,100,300,0.95966,0.98437
+Human EUR,main,525,0.05-0.10,±100 kb,100,1000,0.97456,0.98944
+Human EUR,main,525,0.05-0.10,±100 kb,100,3000,0.97608,0.99028
+Human EUR,main,525,0.05-0.10,±100 kb,100,10000,0.97616,0.99031
+Human EUR,main,525,0.10-0.20,itself,0,10,0,0.023776
+Human EUR,main,525,0.10-0.20,itself,0,30,6.5358e-05,0.17396
+Human EUR,main,525,0.10-0.20,itself,0,100,0.14568,0.32938
+Human EUR,main,525,0.10-0.20,itself,0,300,0.23961,0.43394
+Human EUR,main,525,0.10-0.20,itself,0,1000,0.34736,0.52496
+Human EUR,main,525,0.10-0.20,itself,0,3000,0.45334,0.56156
+Human EUR,main,525,0.10-0.20,itself,0,10000,0.45648,0.56584
+Human EUR,main,525,0.10-0.20,±5 kb,5,10,0,0.10264
+Human EUR,main,525,0.10-0.20,±5 kb,5,30,0.011242,0.42374
+Human EUR,main,525,0.10-0.20,±5 kb,5,100,0.308,0.62306
+Human EUR,main,525,0.10-0.20,±5 kb,5,300,0.45493,0.72296
+Human EUR,main,525,0.10-0.20,±5 kb,5,1000,0.60432,0.79585
+Human EUR,main,525,0.10-0.20,±5 kb,5,3000,0.68463,0.82153
+Human EUR,main,525,0.10-0.20,±5 kb,5,10000,0.6868,0.82434
+Human EUR,main,525,0.10-0.20,±10 kb,10,10,0,0.14912
+Human EUR,main,525,0.10-0.20,±10 kb,10,30,0.047341,0.54125
+Human EUR,main,525,0.10-0.20,±10 kb,10,100,0.44368,0.73715
+Human EUR,main,525,0.10-0.20,±10 kb,10,300,0.59366,0.81921
+Human EUR,main,525,0.10-0.20,±10 kb,10,1000,0.72744,0.87365
+Human EUR,main,525,0.10-0.20,±10 kb,10,3000,0.78504,0.89165
+Human EUR,main,525,0.10-0.20,±10 kb,10,10000,0.78712,0.89358
+Human EUR,main,525,0.10-0.20,±25 kb,25,10,0,0.2314
+Human EUR,main,525,0.10-0.20,±25 kb,25,30,0.20043,0.70743
+Human EUR,main,525,0.10-0.20,±25 kb,25,100,0.68264,0.87495
+Human EUR,main,525,0.10-0.20,±25 kb,25,300,0.80412,0.92377
+Human EUR,main,525,0.10-0.20,±25 kb,25,1000,0.88224,0.95129
+Human EUR,main,525,0.10-0.20,±25 kb,25,3000,0.907,0.95935
+Human EUR,main,525,0.10-0.20,±25 kb,25,10000,0.90776,0.96017
+Human EUR,main,525,0.10-0.20,±50 kb,50,10,0,0.30433
+Human EUR,main,525,0.10-0.20,±50 kb,50,30,0.40035,0.81134
+Human EUR,main,525,0.10-0.20,±50 kb,50,100,0.84288,0.94361
+Human EUR,main,525,0.10-0.20,±50 kb,50,300,0.91221,0.96909
+Human EUR,main,525,0.10-0.20,±50 kb,50,1000,0.9532,0.98198
+Human EUR,main,525,0.10-0.20,±50 kb,50,3000,0.96382,0.98553
+Human EUR,main,525,0.10-0.20,±50 kb,50,10000,0.96456,0.9859
+Human EUR,main,525,0.10-0.20,±100 kb,100,10,0,0.38497
+Human EUR,main,525,0.10-0.20,±100 kb,100,30,0.6084,0.88377
+Human EUR,main,525,0.10-0.20,±100 kb,100,100,0.94224,0.98074
+Human EUR,main,525,0.10-0.20,±100 kb,100,300,0.97197,0.99046
+Human EUR,main,525,0.10-0.20,±100 kb,100,1000,0.98608,0.99487
+Human EUR,main,525,0.10-0.20,±100 kb,100,3000,0.98964,0.99599
+Human EUR,main,525,0.10-0.20,±100 kb,100,10000,0.98992,0.9961
+Human EUR,main,525,0.20-0.50,itself,0,10,0,0.020153
+Human EUR,main,525,0.20-0.50,itself,0,30,0,0.14879
+Human EUR,main,525,0.20-0.50,itself,0,100,0.114,0.30253
+Human EUR,main,525,0.20-0.50,itself,0,300,0.20678,0.41409
+Human EUR,main,525,0.20-0.50,itself,0,1000,0.3216,0.52428
+Human EUR,main,525,0.20-0.50,itself,0,3000,0.45242,0.58874
+Human EUR,main,525,0.20-0.50,itself,0,10000,0.4956,0.60594
+Human EUR,main,525,0.20-0.50,±5 kb,5,10,0,0.11002
+Human EUR,main,525,0.20-0.50,±5 kb,5,30,0.015294,0.43243
+Human EUR,main,525,0.20-0.50,±5 kb,5,100,0.31064,0.63593
+Human EUR,main,525,0.20-0.50,±5 kb,5,300,0.47282,0.73786
+Human EUR,main,525,0.20-0.50,±5 kb,5,1000,0.6224,0.81811
+Human EUR,main,525,0.20-0.50,±5 kb,5,3000,0.73434,0.85784
+Human EUR,main,525,0.20-0.50,±5 kb,5,10000,0.75696,0.86777
+Human EUR,main,525,0.20-0.50,±10 kb,10,10,0,0.16026
+Human EUR,main,525,0.20-0.50,±10 kb,10,30,0.057152,0.55455
+Human EUR,main,525,0.20-0.50,±10 kb,10,100,0.46472,0.75118
+Human EUR,main,525,0.20-0.50,±10 kb,10,300,0.62011,0.8325
+Human EUR,main,525,0.20-0.50,±10 kb,10,1000,0.74776,0.89058
+Human EUR,main,525,0.20-0.50,±10 kb,10,3000,0.82693,0.91709
+Human EUR,main,525,0.20-0.50,±10 kb,10,10000,0.84096,0.92347
+Human EUR,main,525,0.20-0.50,±25 kb,25,10,0,0.24803
+Human EUR,main,525,0.20-0.50,±25 kb,25,30,0.2312,0.72346
+Human EUR,main,525,0.20-0.50,±25 kb,25,100,0.71216,0.88603
+Human EUR,main,525,0.20-0.50,±25 kb,25,300,0.8221,0.93185
+Human EUR,main,525,0.20-0.50,±25 kb,25,1000,0.89592,0.96014
+Human EUR,main,525,0.20-0.50,±25 kb,25,3000,0.93225,0.97166
+Human EUR,main,525,0.20-0.50,±25 kb,25,10000,0.93824,0.97429
+Human EUR,main,525,0.20-0.50,±50 kb,50,10,0,0.32437
+Human EUR,main,525,0.20-0.50,±50 kb,50,30,0.44648,0.82656
+Human EUR,main,525,0.20-0.50,±50 kb,50,100,0.8672,0.95133
+Human EUR,main,525,0.20-0.50,±50 kb,50,300,0.92825,0.97387
+Human EUR,main,525,0.20-0.50,±50 kb,50,1000,0.96136,0.98631
+Human EUR,main,525,0.20-0.50,±50 kb,50,3000,0.9774,0.99111
+Human EUR,main,525,0.20-0.50,±50 kb,50,10000,0.97992,0.99219
+Human EUR,main,525,0.20-0.50,±100 kb,100,10,0,0.40648
+Human EUR,main,525,0.20-0.50,±100 kb,100,30,0.65649,0.89517
+Human EUR,main,525,0.20-0.50,±100 kb,100,100,0.95256,0.98387
+Human EUR,main,525,0.20-0.50,±100 kb,100,300,0.9769,0.99208
+Human EUR,main,525,0.20-0.50,±100 kb,100,1000,0.98904,0.99612
+Human EUR,main,525,0.20-0.50,±100 kb,100,3000,0.99358,0.99752
+Human EUR,main,525,0.20-0.50,±100 kb,100,10000,0.99424,0.99782
+Holstein cows,cows_n191_d1,191,all,itself,0,10,0,0.0088614
+Holstein cows,cows_n191_d1,191,all,itself,0,30,0,0.065706
+Holstein cows,cows_n191_d1,191,all,itself,0,100,0.036152,0.16941
+Holstein cows,cows_n191_d1,191,all,itself,0,300,0.093526,0.26455
+Holstein cows,cows_n191_d1,191,all,itself,0,1000,0.19335,0.3447
+Holstein cows,cows_n191_d1,191,all,itself,0,3000,0.2445,0.36456
+Holstein cows,cows_n191_d1,191,all,itself,0,10000,0.24455,0.36542
+Holstein cows,cows_n191_d1,191,all,±5 kb,5,10,0,0.10265
+Holstein cows,cows_n191_d1,191,all,±5 kb,5,30,0.0039002,0.34971
+Holstein cows,cows_n191_d1,191,all,±5 kb,5,100,0.18027,0.54931
+Holstein cows,cows_n191_d1,191,all,±5 kb,5,300,0.35011,0.65419
+Holstein cows,cows_n191_d1,191,all,±5 kb,5,1000,0.51583,0.71581
+Holstein cows,cows_n191_d1,191,all,±5 kb,5,3000,0.54579,0.72748
+Holstein cows,cows_n191_d1,191,all,±5 kb,5,10000,0.54666,0.72793
+Holstein cows,cows_n191_d1,191,all,±10 kb,10,10,0,0.15036
+Holstein cows,cows_n191_d1,191,all,±10 kb,10,30,0.021767,0.46529
+Holstein cows,cows_n191_d1,191,all,±10 kb,10,100,0.32559,0.67364
+Holstein cows,cows_n191_d1,191,all,±10 kb,10,300,0.50228,0.75882
+Holstein cows,cows_n191_d1,191,all,±10 kb,10,1000,0.63185,0.80292
+Holstein cows,cows_n191_d1,191,all,±10 kb,10,3000,0.65089,0.81071
+Holstein cows,cows_n191_d1,191,all,±10 kb,10,10000,0.65157,0.81099
+Holstein cows,cows_n191_d1,191,all,±25 kb,25,10,0,0.22738
+Holstein cows,cows_n191_d1,191,all,±25 kb,25,30,0.10348,0.62126
+Holstein cows,cows_n191_d1,191,all,±25 kb,25,100,0.5874,0.82377
+Holstein cows,cows_n191_d1,191,all,±25 kb,25,300,0.72864,0.87926
+Holstein cows,cows_n191_d1,191,all,±25 kb,25,1000,0.79643,0.90173
+Holstein cows,cows_n191_d1,191,all,±25 kb,25,3000,0.80457,0.90509
+Holstein cows,cows_n191_d1,191,all,±25 kb,25,10000,0.80489,0.90521
+Holstein cows,cows_n191_d1,191,all,±50 kb,50,10,0,0.29262
+Holstein cows,cows_n191_d1,191,all,±50 kb,50,30,0.21356,0.72006
+Holstein cows,cows_n191_d1,191,all,±50 kb,50,100,0.76012,0.90327
+Holstein cows,cows_n191_d1,191,all,±50 kb,50,300,0.85577,0.93842
+Holstein cows,cows_n191_d1,191,all,±50 kb,50,1000,0.88842,0.94949
+Holstein cows,cows_n191_d1,191,all,±50 kb,50,3000,0.89194,0.95083
+Holstein cows,cows_n191_d1,191,all,±50 kb,50,10000,0.89206,0.95088
+Holstein cows,cows_n191_d1,191,all,±100 kb,100,10,0,0.36729
+Holstein cows,cows_n191_d1,191,all,±100 kb,100,30,0.34771,0.79539
+Holstein cows,cows_n191_d1,191,all,±100 kb,100,100,0.87415,0.95066
+Holstein cows,cows_n191_d1,191,all,±100 kb,100,300,0.93205,0.97135
+Holstein cows,cows_n191_d1,191,all,±100 kb,100,1000,0.94594,0.9762
+Holstein cows,cows_n191_d1,191,all,±100 kb,100,3000,0.94662,0.97661
+Holstein cows,cows_n191_d1,191,all,±100 kb,100,10000,0.9467,0.97662
+Holstein cows,cows_n191_d1,191,0.01-0.05,itself,0,10,0,0.012223
+Holstein cows,cows_n191_d1,191,0.01-0.05,itself,0,30,0,0.076089
+Holstein cows,cows_n191_d1,191,0.01-0.05,itself,0,100,0.042233,0.14842
+Holstein cows,cows_n191_d1,191,0.01-0.05,itself,0,300,0.088584,0.1757
+Holstein cows,cows_n191_d1,191,0.01-0.05,itself,0,1000,0.094185,0.17955
+Holstein cows,cows_n191_d1,191,0.01-0.05,itself,0,3000,0.094185,0.17957
+Holstein cows,cows_n191_d1,191,0.01-0.05,itself,0,10000,0.094185,0.17957
+Holstein cows,cows_n191_d1,191,0.01-0.05,±5 kb,5,10,0,0.098132
+Holstein cows,cows_n191_d1,191,0.01-0.05,±5 kb,5,30,0.0083077,0.30984
+Holstein cows,cows_n191_d1,191,0.01-0.05,±5 kb,5,100,0.13977,0.43838
+Holstein cows,cows_n191_d1,191,0.01-0.05,±5 kb,5,300,0.2198,0.47599
+Holstein cows,cows_n191_d1,191,0.01-0.05,±5 kb,5,1000,0.22725,0.4809
+Holstein cows,cows_n191_d1,191,0.01-0.05,±5 kb,5,3000,0.22758,0.48093
+Holstein cows,cows_n191_d1,191,0.01-0.05,±5 kb,5,10000,0.22759,0.48093
+Holstein cows,cows_n191_d1,191,0.01-0.05,±10 kb,10,10,0,0.14283
+Holstein cows,cows_n191_d1,191,0.01-0.05,±10 kb,10,30,0.033287,0.4148
+Holstein cows,cows_n191_d1,191,0.01-0.05,±10 kb,10,100,0.23705,0.55641
+Holstein cows,cows_n191_d1,191,0.01-0.05,±10 kb,10,300,0.32325,0.59327
+Holstein cows,cows_n191_d1,191,0.01-0.05,±10 kb,10,1000,0.33038,0.59783
+Holstein cows,cows_n191_d1,191,0.01-0.05,±10 kb,10,3000,0.33079,0.59785
+Holstein cows,cows_n191_d1,191,0.01-0.05,±10 kb,10,10000,0.33072,0.59785
+Holstein cows,cows_n191_d1,191,0.01-0.05,±25 kb,25,10,0,0.21756
+Holstein cows,cows_n191_d1,191,0.01-0.05,±25 kb,25,30,0.12147,0.56898
+Holstein cows,cows_n191_d1,191,0.01-0.05,±25 kb,25,100,0.44194,0.71948
+Holstein cows,cows_n191_d1,191,0.01-0.05,±25 kb,25,300,0.52714,0.75165
+Holstein cows,cows_n191_d1,191,0.01-0.05,±25 kb,25,1000,0.53398,0.7553
+Holstein cows,cows_n191_d1,191,0.01-0.05,±25 kb,25,3000,0.53415,0.75531
+Holstein cows,cows_n191_d1,191,0.01-0.05,±25 kb,25,10000,0.53415,0.75531
+Holstein cows,cows_n191_d1,191,0.01-0.05,±50 kb,50,10,0,0.28319
+Holstein cows,cows_n191_d1,191,0.01-0.05,±50 kb,50,30,0.23121,0.67761
+Holstein cows,cows_n191_d1,191,0.01-0.05,±50 kb,50,100,0.61147,0.82302
+Holstein cows,cows_n191_d1,191,0.01-0.05,±50 kb,50,300,0.68575,0.84895
+Holstein cows,cows_n191_d1,191,0.01-0.05,±50 kb,50,1000,0.69095,0.85164
+Holstein cows,cows_n191_d1,191,0.01-0.05,±50 kb,50,3000,0.69121,0.85164
+Holstein cows,cows_n191_d1,191,0.01-0.05,±50 kb,50,10000,0.69121,0.85164
+Holstein cows,cows_n191_d1,191,0.01-0.05,±100 kb,100,10,0,0.3593
+Holstein cows,cows_n191_d1,191,0.01-0.05,±100 kb,100,30,0.36051,0.76839
+Holstein cows,cows_n191_d1,191,0.01-0.05,±100 kb,100,100,0.76312,0.8993
+Holstein cows,cows_n191_d1,191,0.01-0.05,±100 kb,100,300,0.81786,0.91836
+Holstein cows,cows_n191_d1,191,0.01-0.05,±100 kb,100,1000,0.82212,0.92015
+Holstein cows,cows_n191_d1,191,0.01-0.05,±100 kb,100,3000,0.82212,0.92015
+Holstein cows,cows_n191_d1,191,0.01-0.05,±100 kb,100,10000,0.82221,0.92015
+Holstein cows,cows_n191_d1,191,0.05-0.10,itself,0,10,0,0.009045
+Holstein cows,cows_n191_d1,191,0.05-0.10,itself,0,30,0,0.063755
+Holstein cows,cows_n191_d1,191,0.05-0.10,itself,0,100,0.03144,0.16124
+Holstein cows,cows_n191_d1,191,0.05-0.10,itself,0,300,0.093142,0.23422
+Holstein cows,cows_n191_d1,191,0.05-0.10,itself,0,1000,0.15704,0.26263
+Holstein cows,cows_n191_d1,191,0.05-0.10,itself,0,3000,0.15704,0.26366
+Holstein cows,cows_n191_d1,191,0.05-0.10,itself,0,10000,0.15704,0.26366
+Holstein cows,cows_n191_d1,191,0.05-0.10,±5 kb,5,10,0,0.094314
+Holstein cows,cows_n191_d1,191,0.05-0.10,±5 kb,5,30,0.0039215,0.31067
+Holstein cows,cows_n191_d1,191,0.05-0.10,±5 kb,5,100,0.13848,0.49224
+Holstein cows,cows_n191_d1,191,0.05-0.10,±5 kb,5,300,0.29301,0.58477
+Holstein cows,cows_n191_d1,191,0.05-0.10,±5 kb,5,1000,0.37816,0.61591
+Holstein cows,cows_n191_d1,191,0.05-0.10,±5 kb,5,3000,0.37919,0.61697
+Holstein cows,cows_n191_d1,191,0.05-0.10,±5 kb,5,10000,0.37912,0.61697
+Holstein cows,cows_n191_d1,191,0.05-0.10,±10 kb,10,10,0,0.1389
+Holstein cows,cows_n191_d1,191,0.05-0.10,±10 kb,10,30,0.021576,0.41795
+Holstein cows,cows_n191_d1,191,0.05-0.10,±10 kb,10,100,0.25664,0.61362
+Holstein cows,cows_n191_d1,191,0.05-0.10,±10 kb,10,300,0.42666,0.69744
+Holstein cows,cows_n191_d1,191,0.05-0.10,±10 kb,10,1000,0.49688,0.72368
+Holstein cows,cows_n191_d1,191,0.05-0.10,±10 kb,10,3000,0.49807,0.72455
+Holstein cows,cows_n191_d1,191,0.05-0.10,±10 kb,10,10000,0.49808,0.72455
+Holstein cows,cows_n191_d1,191,0.05-0.10,±25 kb,25,10,0,0.21228
+Holstein cows,cows_n191_d1,191,0.05-0.10,±25 kb,25,30,0.092361,0.56963
+Holstein cows,cows_n191_d1,191,0.05-0.10,±25 kb,25,100,0.48848,0.77106
+Holstein cows,cows_n191_d1,191,0.05-0.10,±25 kb,25,300,0.6534,0.83808
+Holstein cows,cows_n191_d1,191,0.05-0.10,±25 kb,25,1000,0.70288,0.8566
+Holstein cows,cows_n191_d1,191,0.05-0.10,±25 kb,25,3000,0.70439,0.85719
+Holstein cows,cows_n191_d1,191,0.05-0.10,±25 kb,25,10000,0.70432,0.85719
+Holstein cows,cows_n191_d1,191,0.05-0.10,±50 kb,50,10,0,0.27617
+Holstein cows,cows_n191_d1,191,0.05-0.10,±50 kb,50,30,0.18301,0.67195
+Holstein cows,cows_n191_d1,191,0.05-0.10,±50 kb,50,100,0.65952,0.86235
+Holstein cows,cows_n191_d1,191,0.05-0.10,±50 kb,50,300,0.79707,0.91308
+Holstein cows,cows_n191_d1,191,0.05-0.10,±50 kb,50,1000,0.83184,0.92554
+Holstein cows,cows_n191_d1,191,0.05-0.10,±50 kb,50,3000,0.83306,0.92591
+Holstein cows,cows_n191_d1,191,0.05-0.10,±50 kb,50,10000,0.83304,0.92592
+Holstein cows,cows_n191_d1,191,0.05-0.10,±100 kb,100,10,0,0.3512
+Holstein cows,cows_n191_d1,191,0.05-0.10,±100 kb,100,30,0.30259,0.75581
+Holstein cows,cows_n191_d1,191,0.05-0.10,±100 kb,100,100,0.79704,0.92271
+Holstein cows,cows_n191_d1,191,0.05-0.10,±100 kb,100,300,0.90014,0.95773
+Holstein cows,cows_n191_d1,191,0.05-0.10,±100 kb,100,1000,0.91976,0.96523
+Holstein cows,cows_n191_d1,191,0.05-0.10,±100 kb,100,3000,0.92021,0.96545
+Holstein cows,cows_n191_d1,191,0.05-0.10,±100 kb,100,10000,0.92024,0.96545
+Holstein cows,cows_n191_d1,191,0.10-0.20,itself,0,10,0,0.0081197
+Holstein cows,cows_n191_d1,191,0.10-0.20,itself,0,30,0,0.061261
+Holstein cows,cows_n191_d1,191,0.10-0.20,itself,0,100,0.0292,0.1681
+Holstein cows,cows_n191_d1,191,0.10-0.20,itself,0,300,0.089227,0.27077
+Holstein cows,cows_n191_d1,191,0.10-0.20,itself,0,1000,0.21616,0.34463
+Holstein cows,cows_n191_d1,191,0.10-0.20,itself,0,3000,0.2324,0.35477
+Holstein cows,cows_n191_d1,191,0.10-0.20,itself,0,10000,0.2324,0.35488
+Holstein cows,cows_n191_d1,191,0.10-0.20,±5 kb,5,10,0,0.09825
+Holstein cows,cows_n191_d1,191,0.10-0.20,±5 kb,5,30,0.0031518,0.33614
+Holstein cows,cows_n191_d1,191,0.10-0.20,±5 kb,5,100,0.16528,0.5431
+Holstein cows,cows_n191_d1,191,0.10-0.20,±5 kb,5,300,0.34124,0.66212
+Holstein cows,cows_n191_d1,191,0.10-0.20,±5 kb,5,1000,0.52944,0.72906
+Holstein cows,cows_n191_d1,191,0.10-0.20,±5 kb,5,3000,0.53895,0.73706
+Holstein cows,cows_n191_d1,191,0.10-0.20,±5 kb,5,10000,0.53984,0.73714
+Holstein cows,cows_n191_d1,191,0.10-0.20,±10 kb,10,10,0,0.14474
+Holstein cows,cows_n191_d1,191,0.10-0.20,±10 kb,10,30,0.018148,0.45023
+Holstein cows,cows_n191_d1,191,0.10-0.20,±10 kb,10,100,0.30584,0.66896
+Holstein cows,cows_n191_d1,191,0.10-0.20,±10 kb,10,300,0.49932,0.76982
+Holstein cows,cows_n191_d1,191,0.10-0.20,±10 kb,10,1000,0.65584,0.82171
+Holstein cows,cows_n191_d1,191,0.10-0.20,±10 kb,10,3000,0.6627,0.82765
+Holstein cows,cows_n191_d1,191,0.10-0.20,±10 kb,10,10000,0.66304,0.82771
+Holstein cows,cows_n191_d1,191,0.10-0.20,±25 kb,25,10,0,0.22002
+Holstein cows,cows_n191_d1,191,0.10-0.20,±25 kb,25,30,0.091723,0.60508
+Holstein cows,cows_n191_d1,191,0.10-0.20,±25 kb,25,100,0.57056,0.82198
+Holstein cows,cows_n191_d1,191,0.10-0.20,±25 kb,25,300,0.73534,0.89179
+Holstein cows,cows_n191_d1,191,0.10-0.20,±25 kb,25,1000,0.82728,0.92214
+Holstein cows,cows_n191_d1,191,0.10-0.20,±25 kb,25,3000,0.83153,0.92538
+Holstein cows,cows_n191_d1,191,0.10-0.20,±25 kb,25,10000,0.83208,0.92541
+Holstein cows,cows_n191_d1,191,0.10-0.20,±50 kb,50,10,0,0.28382
+Holstein cows,cows_n191_d1,191,0.10-0.20,±50 kb,50,30,0.1884,0.7029
+Holstein cows,cows_n191_d1,191,0.10-0.20,±50 kb,50,100,0.74584,0.90214
+Holstein cows,cows_n191_d1,191,0.10-0.20,±50 kb,50,300,0.86709,0.94891
+Holstein cows,cows_n191_d1,191,0.10-0.20,±50 kb,50,1000,0.91904,0.96584
+Holstein cows,cows_n191_d1,191,0.10-0.20,±50 kb,50,3000,0.92196,0.96752
+Holstein cows,cows_n191_d1,191,0.10-0.20,±50 kb,50,10000,0.92232,0.96754
+Holstein cows,cows_n191_d1,191,0.10-0.20,±100 kb,100,10,0,0.35905
+Holstein cows,cows_n191_d1,191,0.10-0.20,±100 kb,100,30,0.31301,0.78015
+Holstein cows,cows_n191_d1,191,0.10-0.20,±100 kb,100,100,0.86608,0.95054
+Holstein cows,cows_n191_d1,191,0.10-0.20,±100 kb,100,300,0.94542,0.97928
+Holstein cows,cows_n191_d1,191,0.10-0.20,±100 kb,100,1000,0.97064,0.98759
+Holstein cows,cows_n191_d1,191,0.10-0.20,±100 kb,100,3000,0.97167,0.98836
+Holstein cows,cows_n191_d1,191,0.10-0.20,±100 kb,100,10000,0.97192,0.98837
+Holstein cows,cows_n191_d1,191,0.20-0.50,itself,0,10,0,0.007759
+Holstein cows,cows_n191_d1,191,0.20-0.50,itself,0,30,0,0.064113
+Holstein cows,cows_n191_d1,191,0.20-0.50,itself,0,100,0.0384,0.18132
+Holstein cows,cows_n191_d1,191,0.20-0.50,itself,0,300,0.097728,0.30806
+Holstein cows,cows_n191_d1,191,0.20-0.50,itself,0,1000,0.2352,0.43919
+Holstein cows,cows_n191_d1,191,0.20-0.50,itself,0,3000,0.34022,0.4778
+Holstein cows,cows_n191_d1,191,0.20-0.50,itself,0,10000,0.34032,0.47964
+Holstein cows,cows_n191_d1,191,0.20-0.50,±5 kb,5,10,0,0.10924
+Holstein cows,cows_n191_d1,191,0.20-0.50,±5 kb,5,30,0.0024182,0.385
+Holstein cows,cows_n191_d1,191,0.20-0.50,±5 kb,5,100,0.21736,0.6163
+Holstein cows,cows_n191_d1,191,0.20-0.50,±5 kb,5,300,0.42639,0.74631
+Holstein cows,cows_n191_d1,191,0.20-0.50,±5 kb,5,1000,0.67264,0.83857
+Holstein cows,cows_n191_d1,191,0.20-0.50,±5 kb,5,3000,0.73367,0.86017
+Holstein cows,cows_n191_d1,191,0.20-0.50,±5 kb,5,10000,0.7352,0.86111
+Holstein cows,cows_n191_d1,191,0.20-0.50,±10 kb,10,10,0,0.15975
+Holstein cows,cows_n191_d1,191,0.20-0.50,±10 kb,10,30,0.018758,0.50831
+Holstein cows,cows_n191_d1,191,0.20-0.50,±10 kb,10,100,0.39344,0.74345
+Holstein cows,cows_n191_d1,191,0.20-0.50,±10 kb,10,300,0.60185,0.8417
+Holstein cows,cows_n191_d1,191,0.20-0.50,±10 kb,10,1000,0.78824,0.90418
+Holstein cows,cows_n191_d1,191,0.20-0.50,±10 kb,10,3000,0.82641,0.91823
+Holstein cows,cows_n191_d1,191,0.20-0.50,±10 kb,10,10000,0.82776,0.91884
+Holstein cows,cows_n191_d1,191,0.20-0.50,±25 kb,25,10,0,0.23969
+Holstein cows,cows_n191_d1,191,0.20-0.50,±25 kb,25,30,0.10508,0.66689
+Holstein cows,cows_n191_d1,191,0.20-0.50,±25 kb,25,100,0.68696,0.88455
+Holstein cows,cows_n191_d1,191,0.20-0.50,±25 kb,25,300,0.83284,0.93929
+Holstein cows,cows_n191_d1,191,0.20-0.50,±25 kb,25,1000,0.92032,0.96712
+Holstein cows,cows_n191_d1,191,0.20-0.50,±25 kb,25,3000,0.93569,0.97279
+Holstein cows,cows_n191_d1,191,0.20-0.50,±25 kb,25,10000,0.93616,0.97303
+Holstein cows,cows_n191_d1,191,0.20-0.50,±50 kb,50,10,0,0.30588
+Holstein cows,cows_n191_d1,191,0.20-0.50,±50 kb,50,30,0.22776,0.76098
+Holstein cows,cows_n191_d1,191,0.20-0.50,±50 kb,50,100,0.86032,0.95004
+Holstein cows,cows_n191_d1,191,0.20-0.50,±50 kb,50,300,0.93951,0.97859
+Holstein cows,cows_n191_d1,191,0.20-0.50,±50 kb,50,1000,0.97376,0.98994
+Holstein cows,cows_n191_d1,191,0.20-0.50,±50 kb,50,3000,0.97965,0.99198
+Holstein cows,cows_n191_d1,191,0.20-0.50,±50 kb,50,10000,0.97976,0.99206
+Holstein cows,cows_n191_d1,191,0.20-0.50,±100 kb,100,10,0,0.37959
+Holstein cows,cows_n191_d1,191,0.20-0.50,±100 kb,100,30,0.37304,0.8263
+Holstein cows,cows_n191_d1,191,0.20-0.50,±100 kb,100,100,0.9484,0.98085
+Holstein cows,cows_n191_d1,191,0.20-0.50,±100 kb,100,300,0.9832,0.9939
+Holstein cows,cows_n191_d1,191,0.20-0.50,±100 kb,100,1000,0.99392,0.99754
+Holstein cows,cows_n191_d1,191,0.20-0.50,±100 kb,100,3000,0.9948,0.99802
+Holstein cows,cows_n191_d1,191,0.20-0.50,±100 kb,100,10000,0.9948,0.99804
+Holstein cows,cows_n247_d1,247,all,itself,0,10,0,0.0090324
+Holstein cows,cows_n247_d1,247,all,itself,0,30,0,0.067275
+Holstein cows,cows_n247_d1,247,all,itself,0,100,0.036774,0.17456
+Holstein cows,cows_n247_d1,247,all,itself,0,300,0.094946,0.27921
+Holstein cows,cows_n247_d1,247,all,itself,0,1000,0.20424,0.37839
+Holstein cows,cows_n247_d1,247,all,itself,0,3000,0.28555,0.41051
+Holstein cows,cows_n247_d1,247,all,itself,0,10000,0.28645,0.41291
+Holstein cows,cows_n247_d1,247,all,±5 kb,5,10,0,0.10373
+Holstein cows,cows_n247_d1,247,all,±5 kb,5,30,0.0041354,0.3539
+Holstein cows,cows_n247_d1,247,all,±5 kb,5,100,0.18163,0.5576
+Holstein cows,cows_n247_d1,247,all,±5 kb,5,300,0.35763,0.67091
+Holstein cows,cows_n247_d1,247,all,±5 kb,5,1000,0.5453,0.74413
+Holstein cows,cows_n247_d1,247,all,±5 kb,5,3000,0.59691,0.76161
+Holstein cows,cows_n247_d1,247,all,±5 kb,5,10000,0.5979,0.76272
+Holstein cows,cows_n247_d1,247,all,±10 kb,10,10,0,0.15185
+Holstein cows,cows_n247_d1,247,all,±10 kb,10,30,0.022907,0.47047
+Holstein cows,cows_n247_d1,247,all,±10 kb,10,100,0.33013,0.68233
+Holstein cows,cows_n247_d1,247,all,±10 kb,10,300,0.51487,0.77399
+Holstein cows,cows_n247_d1,247,all,±10 kb,10,1000,0.66294,0.82574
+Holstein cows,cows_n247_d1,247,all,±10 kb,10,3000,0.69597,0.83715
+Holstein cows,cows_n247_d1,247,all,±10 kb,10,10000,0.69671,0.83784
+Holstein cows,cows_n247_d1,247,all,±25 kb,25,10,0,0.22927
+Holstein cows,cows_n247_d1,247,all,±25 kb,25,30,0.10679,0.62701
+Holstein cows,cows_n247_d1,247,all,±25 kb,25,100,0.59668,0.83155
+Holstein cows,cows_n247_d1,247,all,±25 kb,25,300,0.74492,0.89052
+Holstein cows,cows_n247_d1,247,all,±25 kb,25,1000,0.82256,0.91607
+Holstein cows,cows_n247_d1,247,all,±25 kb,25,3000,0.83438,0.92065
+Holstein cows,cows_n247_d1,247,all,±25 kb,25,10000,0.83484,0.9209
+Holstein cows,cows_n247_d1,247,all,±50 kb,50,10,0,0.2947
+Holstein cows,cows_n247_d1,247,all,±50 kb,50,30,0.2213,0.7256
+Holstein cows,cows_n247_d1,247,all,±50 kb,50,100,0.77049,0.90934
+Holstein cows,cows_n247_d1,247,all,±50 kb,50,300,0.87021,0.94622
+Holstein cows,cows_n247_d1,247,all,±50 kb,50,1000,0.90723,0.95857
+Holstein cows,cows_n247_d1,247,all,±50 kb,50,3000,0.91124,0.96029
+Holstein cows,cows_n247_d1,247,all,±50 kb,50,10000,0.9114,0.96036
+Holstein cows,cows_n247_d1,247,all,±100 kb,100,10,0,0.36933
+Holstein cows,cows_n247_d1,247,all,±100 kb,100,30,0.35676,0.80004
+Holstein cows,cows_n247_d1,247,all,±100 kb,100,100,0.88103,0.95457
+Holstein cows,cows_n247_d1,247,all,±100 kb,100,300,0.94148,0.97593
+Holstein cows,cows_n247_d1,247,all,±100 kb,100,1000,0.95679,0.9813
+Holstein cows,cows_n247_d1,247,all,±100 kb,100,3000,0.95804,0.98187
+Holstein cows,cows_n247_d1,247,all,±100 kb,100,10000,0.95813,0.98189
+Holstein cows,cows_n247_d1,247,0.01-0.05,itself,0,10,0,0.012571
+Holstein cows,cows_n247_d1,247,0.01-0.05,itself,0,30,0,0.079872
+Holstein cows,cows_n247_d1,247,0.01-0.05,itself,0,100,0.042492,0.16182
+Holstein cows,cows_n247_d1,247,0.01-0.05,itself,0,300,0.10101,0.20006
+Holstein cows,cows_n247_d1,247,0.01-0.05,itself,0,1000,0.11572,0.20778
+Holstein cows,cows_n247_d1,247,0.01-0.05,itself,0,3000,0.11572,0.20787
+Holstein cows,cows_n247_d1,247,0.01-0.05,itself,0,10000,0.11572,0.20787
+Holstein cows,cows_n247_d1,247,0.01-0.05,±5 kb,5,10,0,0.099681
+Holstein cows,cows_n247_d1,247,0.01-0.05,±5 kb,5,30,0.0092927,0.31773
+Holstein cows,cows_n247_d1,247,0.01-0.05,±5 kb,5,100,0.14385,0.4584
+Holstein cows,cows_n247_d1,247,0.01-0.05,±5 kb,5,300,0.24729,0.50862
+Holstein cows,cows_n247_d1,247,0.01-0.05,±5 kb,5,1000,0.26528,0.51771
+Holstein cows,cows_n247_d1,247,0.01-0.05,±5 kb,5,3000,0.26589,0.5178
+Holstein cows,cows_n247_d1,247,0.01-0.05,±5 kb,5,10000,0.26604,0.5178
+Holstein cows,cows_n247_d1,247,0.01-0.05,±10 kb,10,10,0,0.14486
+Holstein cows,cows_n247_d1,247,0.01-0.05,±10 kb,10,30,0.034968,0.42425
+Holstein cows,cows_n247_d1,247,0.01-0.05,±10 kb,10,100,0.24773,0.5773
+Holstein cows,cows_n247_d1,247,0.01-0.05,±10 kb,10,300,0.3588,0.62529
+Holstein cows,cows_n247_d1,247,0.01-0.05,±10 kb,10,1000,0.37571,0.63342
+Holstein cows,cows_n247_d1,247,0.01-0.05,±10 kb,10,3000,0.37622,0.6335
+Holstein cows,cows_n247_d1,247,0.01-0.05,±10 kb,10,10000,0.3763,0.6335
+Holstein cows,cows_n247_d1,247,0.01-0.05,±25 kb,25,10,0,0.22003
+Holstein cows,cows_n247_d1,247,0.01-0.05,±25 kb,25,30,0.12638,0.5792
+Holstein cows,cows_n247_d1,247,0.01-0.05,±25 kb,25,100,0.46355,0.73895
+Holstein cows,cows_n247_d1,247,0.01-0.05,±25 kb,25,300,0.57003,0.77953
+Holstein cows,cows_n247_d1,247,0.01-0.05,±25 kb,25,1000,0.58221,0.78569
+Holstein cows,cows_n247_d1,247,0.01-0.05,±25 kb,25,3000,0.58247,0.78575
+Holstein cows,cows_n247_d1,247,0.01-0.05,±25 kb,25,10000,0.58255,0.78575
+Holstein cows,cows_n247_d1,247,0.01-0.05,±50 kb,50,10,0,0.28583
+Holstein cows,cows_n247_d1,247,0.01-0.05,±50 kb,50,30,0.24269,0.68728
+Holstein cows,cows_n247_d1,247,0.01-0.05,±50 kb,50,100,0.63478,0.83926
+Holstein cows,cows_n247_d1,247,0.01-0.05,±50 kb,50,300,0.72577,0.87124
+Holstein cows,cows_n247_d1,247,0.01-0.05,±50 kb,50,1000,0.73556,0.87569
+Holstein cows,cows_n247_d1,247,0.01-0.05,±50 kb,50,3000,0.73581,0.87573
+Holstein cows,cows_n247_d1,247,0.01-0.05,±50 kb,50,10000,0.73581,0.87573
+Holstein cows,cows_n247_d1,247,0.01-0.05,±100 kb,100,10,0,0.36174
+Holstein cows,cows_n247_d1,247,0.01-0.05,±100 kb,100,30,0.3746,0.7763
+Holstein cows,cows_n247_d1,247,0.01-0.05,±100 kb,100,100,0.7825,0.91048
+Holstein cows,cows_n247_d1,247,0.01-0.05,±100 kb,100,300,0.85044,0.93335
+Holstein cows,cows_n247_d1,247,0.01-0.05,±100 kb,100,1000,0.85665,0.9363
+Holstein cows,cows_n247_d1,247,0.01-0.05,±100 kb,100,3000,0.85715,0.93632
+Holstein cows,cows_n247_d1,247,0.01-0.05,±100 kb,100,10000,0.85715,0.93632
+Holstein cows,cows_n247_d1,247,0.05-0.10,itself,0,10,0,0.0092306
+Holstein cows,cows_n247_d1,247,0.05-0.10,itself,0,30,0,0.06551
+Holstein cows,cows_n247_d1,247,0.05-0.10,itself,0,100,0.03232,0.16822
+Holstein cows,cows_n247_d1,247,0.05-0.10,itself,0,300,0.090724,0.25552
+Holstein cows,cows_n247_d1,247,0.05-0.10,itself,0,1000,0.18792,0.30015
+Holstein cows,cows_n247_d1,247,0.05-0.10,itself,0,3000,0.1892,0.3032
+Holstein cows,cows_n247_d1,247,0.05-0.10,itself,0,10000,0.1892,0.30321
+Holstein cows,cows_n247_d1,247,0.05-0.10,±5 kb,5,10,0,0.095278
+Holstein cows,cows_n247_d1,247,0.05-0.10,±5 kb,5,30,0.0041175,0.31509
+Holstein cows,cows_n247_d1,247,0.05-0.10,±5 kb,5,100,0.13928,0.50313
+Holstein cows,cows_n247_d1,247,0.05-0.10,±5 kb,5,300,0.29966,0.60984
+Holstein cows,cows_n247_d1,247,0.05-0.10,±5 kb,5,1000,0.43296,0.65572
+Holstein cows,cows_n247_d1,247,0.05-0.10,±5 kb,5,3000,0.43493,0.6586
+Holstein cows,cows_n247_d1,247,0.05-0.10,±5 kb,5,10000,0.43496,0.6586
+Holstein cows,cows_n247_d1,247,0.05-0.10,±10 kb,10,10,0,0.14022
+Holstein cows,cows_n247_d1,247,0.05-0.10,±10 kb,10,30,0.021597,0.42326
+Holstein cows,cows_n247_d1,247,0.05-0.10,±10 kb,10,100,0.25912,0.62464
+Holstein cows,cows_n247_d1,247,0.05-0.10,±10 kb,10,300,0.43783,0.71973
+Holstein cows,cows_n247_d1,247,0.05-0.10,±10 kb,10,1000,0.5492,0.7575
+Holstein cows,cows_n247_d1,247,0.05-0.10,±10 kb,10,3000,0.55072,0.7598
+Holstein cows,cows_n247_d1,247,0.05-0.10,±10 kb,10,10000,0.55088,0.75981
+Holstein cows,cows_n247_d1,247,0.05-0.10,±25 kb,25,10,0,0.21404
+Holstein cows,cows_n247_d1,247,0.05-0.10,±25 kb,25,30,0.095579,0.57568
+Holstein cows,cows_n247_d1,247,0.05-0.10,±25 kb,25,100,0.49704,0.78095
+Holstein cows,cows_n247_d1,247,0.05-0.10,±25 kb,25,300,0.67216,0.85474
+Holstein cows,cows_n247_d1,247,0.05-0.10,±25 kb,25,1000,0.74616,0.88008
+Holstein cows,cows_n247_d1,247,0.05-0.10,±25 kb,25,3000,0.74729,0.8815
+Holstein cows,cows_n247_d1,247,0.05-0.10,±25 kb,25,10000,0.74744,0.88151
+Holstein cows,cows_n247_d1,247,0.05-0.10,±50 kb,50,10,0,0.27793
+Holstein cows,cows_n247_d1,247,0.05-0.10,±50 kb,50,30,0.1907,0.67755
+Holstein cows,cows_n247_d1,247,0.05-0.10,±50 kb,50,100,0.67064,0.87012
+Holstein cows,cows_n247_d1,247,0.05-0.10,±50 kb,50,300,0.81778,0.92471
+Holstein cows,cows_n247_d1,247,0.05-0.10,±50 kb,50,1000,0.86552,0.94103
+Holstein cows,cows_n247_d1,247,0.05-0.10,±50 kb,50,3000,0.86644,0.94186
+Holstein cows,cows_n247_d1,247,0.05-0.10,±50 kb,50,10000,0.86648,0.94186
+Holstein cows,cows_n247_d1,247,0.05-0.10,±100 kb,100,10,0,0.35297
+Holstein cows,cows_n247_d1,247,0.05-0.10,±100 kb,100,30,0.30836,0.76092
+Holstein cows,cows_n247_d1,247,0.05-0.10,±100 kb,100,100,0.80384,0.92877
+Holstein cows,cows_n247_d1,247,0.05-0.10,±100 kb,100,300,0.91271,0.96519
+Holstein cows,cows_n247_d1,247,0.05-0.10,±100 kb,100,1000,0.93936,0.97426
+Holstein cows,cows_n247_d1,247,0.05-0.10,±100 kb,100,3000,0.94034,0.97468
+Holstein cows,cows_n247_d1,247,0.05-0.10,±100 kb,100,10000,0.9404,0.97468
+Holstein cows,cows_n247_d1,247,0.10-0.20,itself,0,10,0,0.0082033
+Holstein cows,cows_n247_d1,247,0.10-0.20,itself,0,30,0,0.062545
+Holstein cows,cows_n247_d1,247,0.10-0.20,itself,0,100,0.02976,0.17222
+Holstein cows,cows_n247_d1,247,0.10-0.20,itself,0,300,0.089409,0.28571
+Holstein cows,cows_n247_d1,247,0.10-0.20,itself,0,1000,0.22824,0.38325
+Holstein cows,cows_n247_d1,247,0.10-0.20,itself,0,3000,0.27479,0.40317
+Holstein cows,cows_n247_d1,247,0.10-0.20,itself,0,10000,0.2748,0.40366
+Holstein cows,cows_n247_d1,247,0.10-0.20,±5 kb,5,10,0,0.099209
+Holstein cows,cows_n247_d1,247,0.10-0.20,±5 kb,5,30,0.0035293,0.33981
+Holstein cows,cows_n247_d1,247,0.10-0.20,±5 kb,5,100,0.16544,0.54961
+Holstein cows,cows_n247_d1,247,0.10-0.20,±5 kb,5,300,0.34531,0.67709
+Holstein cows,cows_n247_d1,247,0.10-0.20,±5 kb,5,1000,0.5648,0.76009
+Holstein cows,cows_n247_d1,247,0.10-0.20,±5 kb,5,3000,0.5957,0.77465
+Holstein cows,cows_n247_d1,247,0.10-0.20,±5 kb,5,10000,0.59696,0.77499
+Holstein cows,cows_n247_d1,247,0.10-0.20,±10 kb,10,10,0,0.1461
+Holstein cows,cows_n247_d1,247,0.10-0.20,±10 kb,10,30,0.020864,0.45478
+Holstein cows,cows_n247_d1,247,0.10-0.20,±10 kb,10,100,0.3124,0.67565
+Holstein cows,cows_n247_d1,247,0.10-0.20,±10 kb,10,300,0.50905,0.78248
+Holstein cows,cows_n247_d1,247,0.10-0.20,±10 kb,10,1000,0.69336,0.845
+Holstein cows,cows_n247_d1,247,0.10-0.20,±10 kb,10,3000,0.71353,0.85535
+Holstein cows,cows_n247_d1,247,0.10-0.20,±10 kb,10,10000,0.71456,0.85558
+Holstein cows,cows_n247_d1,247,0.10-0.20,±25 kb,25,10,0,0.22176
+Holstein cows,cows_n247_d1,247,0.10-0.20,±25 kb,25,30,0.09526,0.60998
+Holstein cows,cows_n247_d1,247,0.10-0.20,±25 kb,25,100,0.57912,0.82733
+Holstein cows,cows_n247_d1,247,0.10-0.20,±25 kb,25,300,0.74695,0.89958
+Holstein cows,cows_n247_d1,247,0.10-0.20,±25 kb,25,1000,0.85392,0.93433
+Holstein cows,cows_n247_d1,247,0.10-0.20,±25 kb,25,3000,0.8622,0.93957
+Holstein cows,cows_n247_d1,247,0.10-0.20,±25 kb,25,10000,0.86296,0.93968
+Holstein cows,cows_n247_d1,247,0.10-0.20,±50 kb,50,10,0,0.28585
+Holstein cows,cows_n247_d1,247,0.10-0.20,±50 kb,50,30,0.19576,0.70778
+Holstein cows,cows_n247_d1,247,0.10-0.20,±50 kb,50,100,0.75408,0.90612
+Holstein cows,cows_n247_d1,247,0.10-0.20,±50 kb,50,300,0.87587,0.95351
+Holstein cows,cows_n247_d1,247,0.10-0.20,±50 kb,50,1000,0.93272,0.97228
+Holstein cows,cows_n247_d1,247,0.10-0.20,±50 kb,50,3000,0.93698,0.97486
+Holstein cows,cows_n247_d1,247,0.10-0.20,±50 kb,50,10000,0.9376,0.97491
+Holstein cows,cows_n247_d1,247,0.10-0.20,±100 kb,100,10,0,0.36106
+Holstein cows,cows_n247_d1,247,0.10-0.20,±100 kb,100,30,0.32173,0.78435
+Holstein cows,cows_n247_d1,247,0.10-0.20,±100 kb,100,100,0.87016,0.95285
+Holstein cows,cows_n247_d1,247,0.10-0.20,±100 kb,100,300,0.95006,0.98143
+Holstein cows,cows_n247_d1,247,0.10-0.20,±100 kb,100,1000,0.97576,0.99028
+Holstein cows,cows_n247_d1,247,0.10-0.20,±100 kb,100,3000,0.97778,0.99141
+Holstein cows,cows_n247_d1,247,0.10-0.20,±100 kb,100,10000,0.978,0.99144
+Holstein cows,cows_n247_d1,247,0.20-0.50,itself,0,10,0,0.0078931
+Holstein cows,cows_n247_d1,247,0.20-0.50,itself,0,30,0,0.064839
+Holstein cows,cows_n247_d1,247,0.20-0.50,itself,0,100,0.03912,0.18294
+Holstein cows,cows_n247_d1,247,0.20-0.50,itself,0,300,0.096377,0.31646
+Holstein cows,cows_n247_d1,247,0.20-0.50,itself,0,1000,0.2348,0.47159
+Holstein cows,cows_n247_d1,247,0.20-0.50,itself,0,3000,0.39155,0.53196
+Holstein cows,cows_n247_d1,247,0.20-0.50,itself,0,10000,0.39352,0.53701
+Holstein cows,cows_n247_d1,247,0.20-0.50,±5 kb,5,10,0,0.11022
+Holstein cows,cows_n247_d1,247,0.20-0.50,±5 kb,5,30,0.0022875,0.38782
+Holstein cows,cows_n247_d1,247,0.20-0.50,±5 kb,5,100,0.21832,0.61975
+Holstein cows,cows_n247_d1,247,0.20-0.50,±5 kb,5,300,0.42755,0.75462
+Holstein cows,cows_n247_d1,247,0.20-0.50,±5 kb,5,1000,0.68776,0.85846
+Holstein cows,cows_n247_d1,247,0.20-0.50,±5 kb,5,3000,0.786,0.88916
+Holstein cows,cows_n247_d1,247,0.20-0.50,±5 kb,5,10000,0.78752,0.89144
+Holstein cows,cows_n247_d1,247,0.20-0.50,±10 kb,10,10,0,0.16114
+Holstein cows,cows_n247_d1,247,0.20-0.50,±10 kb,10,30,0.01928,0.51197
+Holstein cows,cows_n247_d1,247,0.20-0.50,±10 kb,10,100,0.39512,0.74729
+Holstein cows,cows_n247_d1,247,0.20-0.50,±10 kb,10,300,0.6067,0.84882
+Holstein cows,cows_n247_d1,247,0.20-0.50,±10 kb,10,1000,0.80368,0.91799
+Holstein cows,cows_n247_d1,247,0.20-0.50,±10 kb,10,3000,0.86624,0.93749
+Holstein cows,cows_n247_d1,247,0.20-0.50,±10 kb,10,10000,0.86728,0.9389
+Holstein cows,cows_n247_d1,247,0.20-0.50,±25 kb,25,10,0,0.24146
+Holstein cows,cows_n247_d1,247,0.20-0.50,±25 kb,25,30,0.10766,0.6711
+Holstein cows,cows_n247_d1,247,0.20-0.50,±25 kb,25,100,0.69168,0.88796
+Holstein cows,cows_n247_d1,247,0.20-0.50,±25 kb,25,300,0.83952,0.9436
+Holstein cows,cows_n247_d1,247,0.20-0.50,±25 kb,25,1000,0.9316,0.9729
+Holstein cows,cows_n247_d1,247,0.20-0.50,±25 kb,25,3000,0.95327,0.98005
+Holstein cows,cows_n247_d1,247,0.20-0.50,±25 kb,25,10000,0.95384,0.98054
+Holstein cows,cows_n247_d1,247,0.20-0.50,±50 kb,50,10,0,0.30785
+Holstein cows,cows_n247_d1,247,0.20-0.50,±50 kb,50,30,0.23415,0.76509
+Holstein cows,cows_n247_d1,247,0.20-0.50,±50 kb,50,100,0.86608,0.95232
+Holstein cows,cows_n247_d1,247,0.20-0.50,±50 kb,50,300,0.94404,0.98068
+Holstein cows,cows_n247_d1,247,0.20-0.50,±50 kb,50,1000,0.9796,0.99201
+Holstein cows,cows_n247_d1,247,0.20-0.50,±50 kb,50,3000,0.98602,0.99431
+Holstein cows,cows_n247_d1,247,0.20-0.50,±50 kb,50,10000,0.98608,0.99446
+Holstein cows,cows_n247_d1,247,0.20-0.50,±100 kb,100,10,0,0.38155
+Holstein cows,cows_n247_d1,247,0.20-0.50,±100 kb,100,30,0.38119,0.82965
+Holstein cows,cows_n247_d1,247,0.20-0.50,±100 kb,100,100,0.95144,0.98183
+Holstein cows,cows_n247_d1,247,0.20-0.50,±100 kb,100,300,0.98428,0.9944
+Holstein cows,cows_n247_d1,247,0.20-0.50,±100 kb,100,1000,0.99488,0.99795
+Holstein cows,cows_n247_d1,247,0.20-0.50,±100 kb,100,3000,0.99616,0.99854
+Holstein cows,cows_n247_d1,247,0.20-0.50,±100 kb,100,10000,0.99624,0.99857
+Holstein cows,cows_n525_d1,525,all,itself,0,10,0,0.009218
+Holstein cows,cows_n525_d1,525,all,itself,0,30,0,0.068614
+Holstein cows,cows_n525_d1,525,all,itself,0,100,0.03614,0.1808
+Holstein cows,cows_n525_d1,525,all,itself,0,300,0.09628,0.30466
+Holstein cows,cows_n525_d1,525,all,itself,0,1000,0.22466,0.45353
+Holstein cows,cows_n525_d1,525,all,itself,0,3000,0.37841,0.53207
+Holstein cows,cows_n525_d1,525,all,itself,0,10000,0.41971,0.54877
+Holstein cows,cows_n525_d1,525,all,±5 kb,5,10,0,0.10471
+Holstein cows,cows_n525_d1,525,all,±5 kb,5,30,0.0043804,0.35729
+Holstein cows,cows_n525_d1,525,all,±5 kb,5,100,0.17976,0.56609
+Holstein cows,cows_n525_d1,525,all,±5 kb,5,300,0.36201,0.69647
+Holstein cows,cows_n525_d1,525,all,±5 kb,5,1000,0.59953,0.7992
+Holstein cows,cows_n525_d1,525,all,±5 kb,5,3000,0.71201,0.83564
+Holstein cows,cows_n525_d1,525,all,±5 kb,5,10000,0.72444,0.84148
+Holstein cows,cows_n525_d1,525,all,±10 kb,10,10,0,0.15319
+Holstein cows,cows_n525_d1,525,all,±10 kb,10,30,0.024552,0.47468
+Holstein cows,cows_n525_d1,525,all,±10 kb,10,100,0.32956,0.69101
+Holstein cows,cows_n525_d1,525,all,±10 kb,10,300,0.52714,0.79615
+Holstein cows,cows_n525_d1,525,all,±10 kb,10,1000,0.71684,0.86833
+Holstein cows,cows_n525_d1,525,all,±10 kb,10,3000,0.79115,0.89162
+Holstein cows,cows_n525_d1,525,all,±10 kb,10,10000,0.79788,0.89513
+Holstein cows,cows_n525_d1,525,all,±25 kb,25,10,0,0.23114
+Holstein cows,cows_n525_d1,525,all,±25 kb,25,30,0.11249,0.63206
+Holstein cows,cows_n525_d1,525,all,±25 kb,25,100,0.6011,0.83947
+Holstein cows,cows_n525_d1,525,all,±25 kb,25,300,0.76295,0.9068
+Holstein cows,cows_n525_d1,525,all,±25 kb,25,1000,0.86659,0.94226
+Holstein cows,cows_n525_d1,525,all,±25 kb,25,3000,0.89484,0.95147
+Holstein cows,cows_n525_d1,525,all,±25 kb,25,10000,0.89677,0.95268
+Holstein cows,cows_n525_d1,525,all,±50 kb,50,10,0,0.29687
+Holstein cows,cows_n525_d1,525,all,±50 kb,50,30,0.2282,0.73083
+Holstein cows,cows_n525_d1,525,all,±50 kb,50,100,0.7771,0.91601
+Holstein cows,cows_n525_d1,525,all,±50 kb,50,300,0.88806,0.95774
+Holstein cows,cows_n525_d1,525,all,±50 kb,50,1000,0.93915,0.97495
+Holstein cows,cows_n525_d1,525,all,±50 kb,50,3000,0.94993,0.97848
+Holstein cows,cows_n525_d1,525,all,±50 kb,50,10000,0.95058,0.97887
+Holstein cows,cows_n525_d1,525,all,±100 kb,100,10,0,0.37162
+Holstein cows,cows_n525_d1,525,all,±100 kb,100,30,0.36822,0.80491
+Holstein cows,cows_n525_d1,525,all,±100 kb,100,100,0.88886,0.95949
+Holstein cows,cows_n525_d1,525,all,±100 kb,100,300,0.9557,0.9831
+Holstein cows,cows_n525_d1,525,all,±100 kb,100,1000,0.97687,0.99045
+Holstein cows,cows_n525_d1,525,all,±100 kb,100,3000,0.97999,0.99162
+Holstein cows,cows_n525_d1,525,all,±100 kb,100,10000,0.98022,0.99173
+Holstein cows,cows_n525_d1,525,0.01-0.05,itself,0,10,0,0.013104
+Holstein cows,cows_n525_d1,525,0.01-0.05,itself,0,30,0,0.08423
+Holstein cows,cows_n525_d1,525,0.01-0.05,itself,0,100,0.039572,0.18394
+Holstein cows,cows_n525_d1,525,0.01-0.05,itself,0,300,0.10948,0.25827
+Holstein cows,cows_n525_d1,525,0.01-0.05,itself,0,1000,0.18459,0.29253
+Holstein cows,cows_n525_d1,525,0.01-0.05,itself,0,3000,0.18616,0.29503
+Holstein cows,cows_n525_d1,525,0.01-0.05,itself,0,10000,0.18616,0.29504
+Holstein cows,cows_n525_d1,525,0.01-0.05,±5 kb,5,10,0,0.10148
+Holstein cows,cows_n525_d1,525,0.01-0.05,±5 kb,5,30,0.0096394,0.32719
+Holstein cows,cows_n525_d1,525,0.01-0.05,±5 kb,5,100,0.1436,0.49073
+Holstein cows,cows_n525_d1,525,0.01-0.05,±5 kb,5,300,0.28803,0.5797
+Holstein cows,cows_n525_d1,525,0.01-0.05,±5 kb,5,1000,0.38128,0.61473
+Holstein cows,cows_n525_d1,525,0.01-0.05,±5 kb,5,3000,0.38328,0.61702
+Holstein cows,cows_n525_d1,525,0.01-0.05,±5 kb,5,10000,0.38344,0.61703
+Holstein cows,cows_n525_d1,525,0.01-0.05,±10 kb,10,10,0,0.14698
+Holstein cows,cows_n525_d1,525,0.01-0.05,±10 kb,10,30,0.035073,0.43471
+Holstein cows,cows_n525_d1,525,0.01-0.05,±10 kb,10,100,0.25386,0.60944
+Holstein cows,cows_n525_d1,525,0.01-0.05,±10 kb,10,300,0.41209,0.69139
+Holstein cows,cows_n525_d1,525,0.01-0.05,±10 kb,10,1000,0.49585,0.72116
+Holstein cows,cows_n525_d1,525,0.01-0.05,±10 kb,10,3000,0.49763,0.72299
+Holstein cows,cows_n525_d1,525,0.01-0.05,±10 kb,10,10000,0.49776,0.723
+Holstein cows,cows_n525_d1,525,0.01-0.05,±25 kb,25,10,0,0.22259
+Holstein cows,cows_n525_d1,525,0.01-0.05,±25 kb,25,30,0.13328,0.59035
+Holstein cows,cows_n525_d1,525,0.01-0.05,±25 kb,25,100,0.4771,0.76744
+Holstein cows,cows_n525_d1,525,0.01-0.05,±25 kb,25,300,0.64007,0.83279
+Holstein cows,cows_n525_d1,525,0.01-0.05,±25 kb,25,1000,0.69753,0.85362
+Holstein cows,cows_n525_d1,525,0.01-0.05,±25 kb,25,3000,0.69941,0.85475
+Holstein cows,cows_n525_d1,525,0.01-0.05,±25 kb,25,10000,0.69944,0.85476
+Holstein cows,cows_n525_d1,525,0.01-0.05,±50 kb,50,10,0,0.28856
+Holstein cows,cows_n525_d1,525,0.01-0.05,±50 kb,50,30,0.24808,0.69861
+Holstein cows,cows_n525_d1,525,0.01-0.05,±50 kb,50,100,0.66061,0.86368
+Holstein cows,cows_n525_d1,525,0.01-0.05,±50 kb,50,300,0.7923,0.91216
+Holstein cows,cows_n525_d1,525,0.01-0.05,±50 kb,50,1000,0.83167,0.9261
+Holstein cows,cows_n525_d1,525,0.01-0.05,±50 kb,50,3000,0.83359,0.9268
+Holstein cows,cows_n525_d1,525,0.01-0.05,±50 kb,50,10000,0.83375,0.92681
+Holstein cows,cows_n525_d1,525,0.01-0.05,±100 kb,100,10,0,0.36446
+Holstein cows,cows_n525_d1,525,0.01-0.05,±100 kb,100,30,0.38409,0.78636
+Holstein cows,cows_n525_d1,525,0.01-0.05,±100 kb,100,100,0.80786,0.92911
+Holstein cows,cows_n525_d1,525,0.01-0.05,±100 kb,100,300,0.90458,0.96117
+Holstein cows,cows_n525_d1,525,0.01-0.05,±100 kb,100,1000,0.92716,0.96911
+Holstein cows,cows_n525_d1,525,0.01-0.05,±100 kb,100,3000,0.92764,0.96946
+Holstein cows,cows_n525_d1,525,0.01-0.05,±100 kb,100,10000,0.92766,0.96946
+Holstein cows,cows_n525_d1,525,0.05-0.10,itself,0,10,0,0.0094287
+Holstein cows,cows_n525_d1,525,0.05-0.10,itself,0,30,0,0.066867
+Holstein cows,cows_n525_d1,525,0.05-0.10,itself,0,100,0.03232,0.17551
+Holstein cows,cows_n525_d1,525,0.05-0.10,itself,0,300,0.090077,0.2912
+Holstein cows,cows_n525_d1,525,0.05-0.10,itself,0,1000,0.23192,0.39355
+Holstein cows,cows_n525_d1,525,0.05-0.10,itself,0,3000,0.29168,0.4179
+Holstein cows,cows_n525_d1,525,0.05-0.10,itself,0,10000,0.29168,0.41876
+Holstein cows,cows_n525_d1,525,0.05-0.10,±5 kb,5,10,0,0.096421
+Holstein cows,cows_n525_d1,525,0.05-0.10,±5 kb,5,30,0.0041175,0.31871
+Holstein cows,cows_n525_d1,525,0.05-0.10,±5 kb,5,100,0.138,0.51363
+Holstein cows,cows_n525_d1,525,0.05-0.10,±5 kb,5,300,0.302,0.64696
+Holstein cows,cows_n525_d1,525,0.05-0.10,±5 kb,5,1000,0.53168,0.74016
+Holstein cows,cows_n525_d1,525,0.05-0.10,±5 kb,5,3000,0.58029,0.75951
+Holstein cows,cows_n525_d1,525,0.05-0.10,±5 kb,5,10000,0.58096,0.76015
+Holstein cows,cows_n525_d1,525,0.05-0.10,±10 kb,10,10,0,0.1418
+Holstein cows,cows_n525_d1,525,0.05-0.10,±10 kb,10,30,0.024488,0.42767
+Holstein cows,cows_n525_d1,525,0.05-0.10,±10 kb,10,100,0.25936,0.63508
+Holstein cows,cows_n525_d1,525,0.05-0.10,±10 kb,10,300,0.45097,0.75143
+Holstein cows,cows_n525_d1,525,0.05-0.10,±10 kb,10,1000,0.64936,0.82488
+Holstein cows,cows_n525_d1,525,0.05-0.10,±10 kb,10,3000,0.68546,0.83949
+Holstein cows,cows_n525_d1,525,0.05-0.10,±10 kb,10,10000,0.68592,0.83996
+Holstein cows,cows_n525_d1,525,0.05-0.10,±25 kb,25,10,0,0.21609
+Holstein cows,cows_n525_d1,525,0.05-0.10,±25 kb,25,30,0.099993,0.58076
+Holstein cows,cows_n525_d1,525,0.05-0.10,±25 kb,25,100,0.5004,0.78992
+Holstein cows,cows_n525_d1,525,0.05-0.10,±25 kb,25,300,0.68961,0.87656
+Holstein cows,cows_n525_d1,525,0.05-0.10,±25 kb,25,1000,0.82312,0.92147
+Holstein cows,cows_n525_d1,525,0.05-0.10,±25 kb,25,3000,0.84047,0.92937
+Holstein cows,cows_n525_d1,525,0.05-0.10,±25 kb,25,10000,0.84128,0.92961
+Holstein cows,cows_n525_d1,525,0.05-0.10,±50 kb,50,10,0,0.28026
+Holstein cows,cows_n525_d1,525,0.05-0.10,±50 kb,50,30,0.19605,0.68267
+Holstein cows,cows_n525_d1,525,0.05-0.10,±50 kb,50,100,0.67816,0.87722
+Holstein cows,cows_n525_d1,525,0.05-0.10,±50 kb,50,300,0.8333,0.93906
+Holstein cows,cows_n525_d1,525,0.05-0.10,±50 kb,50,1000,0.91856,0.96569
+Holstein cows,cows_n525_d1,525,0.05-0.10,±50 kb,50,3000,0.92744,0.96985
+Holstein cows,cows_n525_d1,525,0.05-0.10,±50 kb,50,10000,0.92784,0.96997
+Holstein cows,cows_n525_d1,525,0.05-0.10,±100 kb,100,10,0,0.35542
+Holstein cows,cows_n525_d1,525,0.05-0.10,±100 kb,100,30,0.31755,0.76574
+Holstein cows,cows_n525_d1,525,0.05-0.10,±100 kb,100,100,0.8144,0.93381
+Holstein cows,cows_n525_d1,525,0.05-0.10,±100 kb,100,300,0.92808,0.97354
+Holstein cows,cows_n525_d1,525,0.05-0.10,±100 kb,100,1000,0.97048,0.98718
+Holstein cows,cows_n525_d1,525,0.05-0.10,±100 kb,100,3000,0.97368,0.98898
+Holstein cows,cows_n525_d1,525,0.05-0.10,±100 kb,100,10000,0.97392,0.98903
+Holstein cows,cows_n525_d1,525,0.10-0.20,itself,0,10,0,0.0083495
+Holstein cows,cows_n525_d1,525,0.10-0.20,itself,0,30,0,0.063283
+Holstein cows,cows_n525_d1,525,0.10-0.20,itself,0,100,0.0292,0.17525
+Holstein cows,cows_n525_d1,525,0.10-0.20,itself,0,300,0.087984,0.30635
+Holstein cows,cows_n525_d1,525,0.10-0.20,itself,0,1000,0.222,0.46671
+Holstein cows,cows_n525_d1,525,0.10-0.20,itself,0,3000,0.40211,0.53972
+Holstein cows,cows_n525_d1,525,0.10-0.20,itself,0,10000,0.41008,0.5486
+Holstein cows,cows_n525_d1,525,0.10-0.20,±5 kb,5,10,0,0.10005
+Holstein cows,cows_n525_d1,525,0.10-0.20,±5 kb,5,30,0.0033986,0.34206
+Holstein cows,cows_n525_d1,525,0.10-0.20,±5 kb,5,100,0.1656,0.55386
+Holstein cows,cows_n525_d1,525,0.10-0.20,±5 kb,5,300,0.34481,0.69589
+Holstein cows,cows_n525_d1,525,0.10-0.20,±5 kb,5,1000,0.60376,0.81743
+Holstein cows,cows_n525_d1,525,0.10-0.20,±5 kb,5,3000,0.74829,0.86067
+Holstein cows,cows_n525_d1,525,0.10-0.20,±5 kb,5,10000,0.75232,0.86535
+Holstein cows,cows_n525_d1,525,0.10-0.20,±10 kb,10,10,0,0.14725
+Holstein cows,cows_n525_d1,525,0.10-0.20,±10 kb,10,30,0.02098,0.45763
+Holstein cows,cows_n525_d1,525,0.10-0.20,±10 kb,10,100,0.3088,0.67963
+Holstein cows,cows_n525_d1,525,0.10-0.20,±10 kb,10,300,0.51292,0.7968
+Holstein cows,cows_n525_d1,525,0.10-0.20,±10 kb,10,1000,0.72992,0.88565
+Holstein cows,cows_n525_d1,525,0.10-0.20,±10 kb,10,3000,0.82978,0.91519
+Holstein cows,cows_n525_d1,525,0.10-0.20,±10 kb,10,10000,0.83248,0.91825
+Holstein cows,cows_n525_d1,525,0.10-0.20,±25 kb,25,10,0,0.2235
+Holstein cows,cows_n525_d1,525,0.10-0.20,±25 kb,25,30,0.098557,0.61398
+Holstein cows,cows_n525_d1,525,0.10-0.20,±25 kb,25,100,0.58424,0.83155
+Holstein cows,cows_n525_d1,525,0.10-0.20,±25 kb,25,300,0.75323,0.90905
+Holstein cows,cows_n525_d1,525,0.10-0.20,±25 kb,25,1000,0.88552,0.95534
+Holstein cows,cows_n525_d1,525,0.10-0.20,±25 kb,25,3000,0.9289,0.96885
+Holstein cows,cows_n525_d1,525,0.10-0.20,±25 kb,25,10000,0.93,0.97024
+Holstein cows,cows_n525_d1,525,0.10-0.20,±50 kb,50,10,0,0.28785
+Holstein cows,cows_n525_d1,525,0.10-0.20,±50 kb,50,30,0.20435,0.71203
+Holstein cows,cows_n525_d1,525,0.10-0.20,±50 kb,50,100,0.75872,0.90975
+Holstein cows,cows_n525_d1,525,0.10-0.20,±50 kb,50,300,0.88442,0.95961
+Holstein cows,cows_n525_d1,525,0.10-0.20,±50 kb,50,1000,0.95576,0.98307
+Holstein cows,cows_n525_d1,525,0.10-0.20,±50 kb,50,3000,0.97264,0.98898
+Holstein cows,cows_n525_d1,525,0.10-0.20,±50 kb,50,10000,0.9736,0.98957
+Holstein cows,cows_n525_d1,525,0.10-0.20,±100 kb,100,10,0,0.36308
+Holstein cows,cows_n525_d1,525,0.10-0.20,±100 kb,100,30,0.33255,0.7881
+Holstein cows,cows_n525_d1,525,0.10-0.20,±100 kb,100,100,0.87496,0.95511
+Holstein cows,cows_n525_d1,525,0.10-0.20,±100 kb,100,300,0.95682,0.98406
+Holstein cows,cows_n525_d1,525,0.10-0.20,±100 kb,100,1000,0.9848,0.99433
+Holstein cows,cows_n525_d1,525,0.10-0.20,±100 kb,100,3000,0.99133,0.99653
+Holstein cows,cows_n525_d1,525,0.10-0.20,±100 kb,100,10000,0.99176,0.99676
+Holstein cows,cows_n525_d1,525,0.20-0.50,itself,0,10,0,0.0079495
+Holstein cows,cows_n525_d1,525,0.20-0.50,itself,0,30,0,0.065205
+Holstein cows,cows_n525_d1,525,0.20-0.50,itself,0,100,0.0392,0.18379
+Holstein cows,cows_n525_d1,525,0.20-0.50,itself,0,300,0.09668,0.32736
+Holstein cows,cows_n525_d1,525,0.20-0.50,itself,0,1000,0.24024,0.53305
+Holstein cows,cows_n525_d1,525,0.20-0.50,itself,0,3000,0.47438,0.66286
+Holstein cows,cows_n525_d1,525,0.20-0.50,itself,0,10000,0.5616,0.69518
+Holstein cows,cows_n525_d1,525,0.20-0.50,±5 kb,5,10,0,0.11088
+Holstein cows,cows_n525_d1,525,0.20-0.50,±5 kb,5,30,0.002745,0.38916
+Holstein cows,cows_n525_d1,525,0.20-0.50,±5 kb,5,100,0.21464,0.6197
+Holstein cows,cows_n525_d1,525,0.20-0.50,±5 kb,5,300,0.41978,0.76083
+Holstein cows,cows_n525_d1,525,0.20-0.50,±5 kb,5,1000,0.70952,0.88577
+Holstein cows,cows_n525_d1,525,0.20-0.50,±5 kb,5,3000,0.87289,0.93857
+Holstein cows,cows_n525_d1,525,0.20-0.50,±5 kb,5,10000,0.89808,0.94902
+Holstein cows,cows_n525_d1,525,0.20-0.50,±10 kb,10,10,0,0.16216
+Holstein cows,cows_n525_d1,525,0.20-0.50,±10 kb,10,30,0.021895,0.51415
+Holstein cows,cows_n525_d1,525,0.20-0.50,±10 kb,10,100,0.39296,0.7479
+Holstein cows,cows_n525_d1,525,0.20-0.50,±10 kb,10,300,0.60566,0.85343
+Holstein cows,cows_n525_d1,525,0.20-0.50,±10 kb,10,1000,0.82368,0.93493
+Holstein cows,cows_n525_d1,525,0.20-0.50,±10 kb,10,3000,0.92807,0.96692
+Holstein cows,cows_n525_d1,525,0.20-0.50,±10 kb,10,10000,0.94144,0.97306
+Holstein cows,cows_n525_d1,525,0.20-0.50,±25 kb,25,10,0,0.24306
+Holstein cows,cows_n525_d1,525,0.20-0.50,±25 kb,25,30,0.1144,0.67411
+Holstein cows,cows_n525_d1,525,0.20-0.50,±25 kb,25,100,0.69232,0.88874
+Holstein cows,cows_n525_d1,525,0.20-0.50,±25 kb,25,300,0.84168,0.94599
+Holstein cows,cows_n525_d1,525,0.20-0.50,±25 kb,25,1000,0.94152,0.97944
+Holstein cows,cows_n525_d1,525,0.20-0.50,±25 kb,25,3000,0.97701,0.99037
+Holstein cows,cows_n525_d1,525,0.20-0.50,±25 kb,25,10000,0.98048,0.9923
+Holstein cows,cows_n525_d1,525,0.20-0.50,±50 kb,50,10,0,0.30981
+Holstein cows,cows_n525_d1,525,0.20-0.50,±50 kb,50,30,0.24136,0.7683
+Holstein cows,cows_n525_d1,525,0.20-0.50,±50 kb,50,100,0.86536,0.95292
+Holstein cows,cows_n525_d1,525,0.20-0.50,±50 kb,50,300,0.94682,0.98168
+Holstein cows,cows_n525_d1,525,0.20-0.50,±50 kb,50,1000,0.9824,0.9943
+Holstein cows,cows_n525_d1,525,0.20-0.50,±50 kb,50,3000,0.99458,0.9977
+Holstein cows,cows_n525_d1,525,0.20-0.50,±50 kb,50,10000,0.99536,0.99823
+Holstein cows,cows_n525_d1,525,0.20-0.50,±100 kb,100,10,0,0.38374
+Holstein cows,cows_n525_d1,525,0.20-0.50,±100 kb,100,30,0.39448,0.83291
+Holstein cows,cows_n525_d1,525,0.20-0.50,±100 kb,100,100,0.95256,0.98228
+Holstein cows,cows_n525_d1,525,0.20-0.50,±100 kb,100,300,0.98511,0.99477
+Holstein cows,cows_n525_d1,525,0.20-0.50,±100 kb,100,1000,0.99576,0.99851
+Holstein cows,cows_n525_d1,525,0.20-0.50,±100 kb,100,3000,0.99834,0.99932
+Holstein cows,cows_n525_d1,525,0.20-0.50,±100 kb,100,10000,0.99856,0.99944
+Holstein bulls,bulls_n191_d1,191,all,itself,0,10,0,0.0081065
+Holstein bulls,bulls_n191_d1,191,all,itself,0,30,1.406e-05,0.056714
+Holstein bulls,bulls_n191_d1,191,all,itself,0,100,0.032992,0.12671
+Holstein bulls,bulls_n191_d1,191,all,itself,0,300,0.063497,0.17173
+Holstein bulls,bulls_n191_d1,191,all,itself,0,1000,0.10449,0.21373
+Holstein bulls,bulls_n191_d1,191,all,itself,0,3000,0.14372,0.22816
+Holstein bulls,bulls_n191_d1,191,all,itself,0,10000,0.14394,0.22892
+Holstein bulls,bulls_n191_d1,191,all,±5 kb,5,10,0,0.093276
+Holstein bulls,bulls_n191_d1,191,all,±5 kb,5,30,0.0029319,0.31695
+Holstein bulls,bulls_n191_d1,191,all,±5 kb,5,100,0.14525,0.47343
+Holstein bulls,bulls_n191_d1,191,all,±5 kb,5,300,0.21957,0.53259
+Holstein bulls,bulls_n191_d1,191,all,±5 kb,5,1000,0.29367,0.56994
+Holstein bulls,bulls_n191_d1,191,all,±5 kb,5,3000,0.32608,0.58012
+Holstein bulls,bulls_n191_d1,191,all,±5 kb,5,10000,0.32672,0.58062
+Holstein bulls,bulls_n191_d1,191,all,±10 kb,10,10,0,0.13786
+Holstein bulls,bulls_n191_d1,191,all,±10 kb,10,30,0.015874,0.43017
+Holstein bulls,bulls_n191_d1,191,all,±10 kb,10,100,0.27363,0.60795
+Holstein bulls,bulls_n191_d1,191,all,±10 kb,10,300,0.37117,0.66438
+Holstein bulls,bulls_n191_d1,191,all,±10 kb,10,1000,0.44388,0.69473
+Holstein bulls,bulls_n191_d1,191,all,±10 kb,10,3000,0.46623,0.70203
+Holstein bulls,bulls_n191_d1,191,all,±10 kb,10,10000,0.46674,0.70238
+Holstein bulls,bulls_n191_d1,191,all,±25 kb,25,10,0,0.2105
+Holstein bulls,bulls_n191_d1,191,all,±25 kb,25,30,0.082317,0.58379
+Holstein bulls,bulls_n191_d1,191,all,±25 kb,25,100,0.52058,0.77266
+Holstein bulls,bulls_n191_d1,191,all,±25 kb,25,300,0.62503,0.81814
+Holstein bulls,bulls_n191_d1,191,all,±25 kb,25,1000,0.67829,0.83715
+Holstein bulls,bulls_n191_d1,191,all,±25 kb,25,3000,0.68795,0.84078
+Holstein bulls,bulls_n191_d1,191,all,±25 kb,25,10000,0.68828,0.84093
+Holstein bulls,bulls_n191_d1,191,all,±50 kb,50,10,0,0.27401
+Holstein bulls,bulls_n191_d1,191,all,±50 kb,50,30,0.17625,0.68515
+Holstein bulls,bulls_n191_d1,191,all,±50 kb,50,100,0.69709,0.86536
+Holstein bulls,bulls_n191_d1,191,all,±50 kb,50,300,0.78281,0.89914
+Holstein bulls,bulls_n191_d1,191,all,±50 kb,50,1000,0.81458,0.91044
+Holstein bulls,bulls_n191_d1,191,all,±50 kb,50,3000,0.81792,0.91208
+Holstein bulls,bulls_n191_d1,191,all,±50 kb,50,10000,0.818,0.91214
+Holstein bulls,bulls_n191_d1,191,all,±100 kb,100,10,0,0.34859
+Holstein bulls,bulls_n191_d1,191,all,±100 kb,100,30,0.29634,0.76538
+Holstein bulls,bulls_n191_d1,191,all,±100 kb,100,100,0.82167,0.92383
+Holstein bulls,bulls_n191_d1,191,all,±100 kb,100,300,0.88063,0.9466
+Holstein bulls,bulls_n191_d1,191,all,±100 kb,100,1000,0.89849,0.95274
+Holstein bulls,bulls_n191_d1,191,all,±100 kb,100,3000,0.90008,0.95341
+Holstein bulls,bulls_n191_d1,191,all,±100 kb,100,10000,0.90022,0.95343
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,itself,0,10,0,0.011788
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,itself,0,30,6.7513e-05,0.072123
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,itself,0,100,0.040245,0.13232
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,itself,0,300,0.072638,0.15234
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,itself,0,1000,0.078506,0.15517
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,itself,0,3000,0.078506,0.15518
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,itself,0,10000,0.078506,0.15518
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±5 kb,5,10,0,0.085391
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±5 kb,5,30,0.0058363,0.27509
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±5 kb,5,100,0.11503,0.38423
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±5 kb,5,300,0.16418,0.41159
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±5 kb,5,1000,0.17007,0.41496
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±5 kb,5,3000,0.17015,0.41497
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±5 kb,5,10000,0.17015,0.41497
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±10 kb,10,10,0,0.12421
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±10 kb,10,30,0.023917,0.36878
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±10 kb,10,100,0.19767,0.4937
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±10 kb,10,300,0.25401,0.52255
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±10 kb,10,1000,0.2599,0.52595
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±10 kb,10,3000,0.26006,0.52596
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±10 kb,10,10000,0.26014,0.52596
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±25 kb,25,10,0,0.19014
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±25 kb,25,30,0.085644,0.50888
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±25 kb,25,100,0.36592,0.64922
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±25 kb,25,300,0.43505,0.67739
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±25 kb,25,1000,0.44162,0.68043
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±25 kb,25,3000,0.44195,0.68044
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±25 kb,25,10000,0.44203,0.68044
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±50 kb,50,10,0,0.25137
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±50 kb,50,30,0.17252,0.61481
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±50 kb,50,100,0.52392,0.7579
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±50 kb,50,300,0.59127,0.78341
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±50 kb,50,1000,0.59664,0.786
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±50 kb,50,3000,0.59699,0.78601
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±50 kb,50,10000,0.59689,0.78601
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±100 kb,100,10,0,0.32575
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±100 kb,100,30,0.2771,0.7081
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±100 kb,100,100,0.66523,0.84304
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±100 kb,100,300,0.72507,0.86429
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±100 kb,100,1000,0.72953,0.86631
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±100 kb,100,3000,0.72979,0.86632
+Holstein bulls,bulls_n191_d1,191,0.01-0.05,±100 kb,100,10000,0.72977,0.86631
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,itself,0,10,0,0.008116
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,itself,0,30,0,0.054915
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,itself,0,100,0.02696,0.12519
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,itself,0,300,0.064036,0.17022
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,itself,0,1000,0.1068,0.18891
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,itself,0,3000,0.10704,0.18966
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,itself,0,10000,0.10704,0.18966
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±5 kb,5,10,0,0.081868
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±5 kb,5,30,0.0025489,0.27041
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±5 kb,5,100,0.10184,0.41419
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±5 kb,5,300,0.1829,0.4762
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±5 kb,5,1000,0.23648,0.49751
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±5 kb,5,3000,0.23712,0.49826
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±5 kb,5,10000,0.23712,0.49826
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±10 kb,10,10,0,0.12201
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±10 kb,10,30,0.013609,0.37041
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±10 kb,10,100,0.1932,0.53611
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±10 kb,10,300,0.29837,0.59907
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±10 kb,10,1000,0.3492,0.61905
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±10 kb,10,3000,0.35024,0.61971
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±10 kb,10,10000,0.35024,0.61971
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±25 kb,25,10,0,0.19005
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±25 kb,25,30,0.065719,0.51637
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±25 kb,25,100,0.40184,0.70213
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±25 kb,25,300,0.53188,0.76048
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±25 kb,25,1000,0.57336,0.77681
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±25 kb,25,3000,0.57448,0.77731
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±25 kb,25,10000,0.5744,0.77731
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±50 kb,50,10,0,0.25215
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±50 kb,50,30,0.13547,0.62105
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±50 kb,50,100,0.57072,0.80732
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±50 kb,50,300,0.69962,0.85751
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±50 kb,50,1000,0.7336,0.87015
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±50 kb,50,3000,0.7348,0.87051
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±50 kb,50,10000,0.7348,0.87051
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±100 kb,100,10,0,0.32778
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±100 kb,100,30,0.23365,0.71095
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±100 kb,100,100,0.71952,0.88218
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±100 kb,100,300,0.82504,0.92142
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±100 kb,100,1000,0.84896,0.93047
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±100 kb,100,3000,0.84976,0.93072
+Holstein bulls,bulls_n191_d1,191,0.05-0.10,±100 kb,100,10000,0.84976,0.93072
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,itself,0,10,0,0.007273
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,itself,0,30,0,0.052729
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,itself,0,100,0.02848,0.12646
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,itself,0,300,0.059772,0.1803
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,itself,0,1000,0.12504,0.22394
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,itself,0,3000,0.14408,0.2311
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,itself,0,10000,0.14408,0.23119
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±5 kb,5,10,0,0.089433
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±5 kb,5,30,0.0023529,0.30571
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±5 kb,5,100,0.13584,0.47023
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±5 kb,5,300,0.21896,0.54158
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±5 kb,5,1000,0.3184,0.58447
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±5 kb,5,3000,0.3313,0.59065
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±5 kb,5,10000,0.33184,0.59072
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±10 kb,10,10,0,0.13284
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±10 kb,10,30,0.012353,0.41719
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±10 kb,10,100,0.25624,0.60593
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±10 kb,10,300,0.36864,0.67519
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±10 kb,10,1000,0.46336,0.71205
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±10 kb,10,3000,0.47351,0.71702
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±10 kb,10,10000,0.47352,0.71708
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±25 kb,25,10,0,0.20466
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±25 kb,25,30,0.073488,0.57187
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±25 kb,25,100,0.50648,0.77609
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±25 kb,25,300,0.62933,0.83388
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±25 kb,25,1000,0.70488,0.85965
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±25 kb,25,3000,0.70946,0.86275
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±25 kb,25,10000,0.70976,0.86278
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±50 kb,50,10,0,0.26739
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±50 kb,50,30,0.15599,0.67356
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±50 kb,50,100,0.69168,0.87125
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±50 kb,50,300,0.79985,0.91563
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±50 kb,50,1000,0.84688,0.93239
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±50 kb,50,3000,0.85007,0.93418
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±50 kb,50,10000,0.85,0.9342
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±100 kb,100,10,0,0.34207
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±100 kb,100,30,0.26583,0.75488
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±100 kb,100,100,0.82432,0.92984
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±100 kb,100,300,0.90178,0.96093
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±100 kb,100,1000,0.93104,0.97117
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±100 kb,100,3000,0.93312,0.97218
+Holstein bulls,bulls_n191_d1,191,0.10-0.20,±100 kb,100,10000,0.93312,0.97219
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,itself,0,10,0,0.0067607
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,itself,0,30,0,0.051901
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,itself,0,100,0.0336,0.1247
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,itself,0,300,0.060741,0.17738
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,itself,0,1000,0.10656,0.24451
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,itself,0,3000,0.18591,0.27339
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,itself,0,10000,0.1864,0.27507
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±5 kb,5,10,0,0.1024
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±5 kb,5,30,0.0019607,0.35667
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±5 kb,5,100,0.17768,0.53574
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±5 kb,5,300,0.25761,0.60333
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±5 kb,5,1000,0.35872,0.65923
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±5 kb,5,3000,0.42537,0.67902
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±5 kb,5,10000,0.42656,0.68011
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±10 kb,10,10,0,0.15165
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±10 kb,10,30,0.014444,0.4841
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±10 kb,10,100,0.34304,0.68551
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±10 kb,10,300,0.45062,0.74691
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±10 kb,10,1000,0.55168,0.79024
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±10 kb,10,3000,0.59683,0.80417
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±10 kb,10,10000,0.59792,0.80491
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±25 kb,25,10,0,0.22929
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±25 kb,25,30,0.090137,0.64602
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±25 kb,25,100,0.63768,0.85162
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±25 kb,25,300,0.74202,0.89545
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±25 kb,25,1000,0.8108,0.91972
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±25 kb,25,3000,0.8299,0.92629
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±25 kb,25,10000,0.83048,0.92661
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±50 kb,50,10,0,0.29466
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±50 kb,50,30,0.20038,0.74402
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±50 kb,50,100,0.82136,0.93171
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±50 kb,50,300,0.89153,0.95922
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±50 kb,50,1000,0.928,0.97168
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±50 kb,50,3000,0.93351,0.97444
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±50 kb,50,10000,0.93376,0.97456
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±100 kb,100,10,0,0.36896
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±100 kb,100,30,0.33945,0.81453
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±100 kb,100,100,0.92664,0.97234
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±100 kb,100,300,0.96172,0.98673
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±100 kb,100,1000,0.97872,0.99198
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±100 kb,100,3000,0.98096,0.99295
+Holstein bulls,bulls_n191_d1,191,0.20-0.50,±100 kb,100,10000,0.98128,0.99299
+Human EUR,eur_n191_d1,191,all,itself,0,10,0,0.029666
+Human EUR,eur_n191_d1,191,all,itself,0,30,0.00028967,0.21939
+Human EUR,eur_n191_d1,191,all,itself,0,100,0.20556,0.36995
+Human EUR,eur_n191_d1,191,all,itself,0,300,0.28462,0.43574
+Human EUR,eur_n191_d1,191,all,itself,0,1000,0.35259,0.4725
+Human EUR,eur_n191_d1,191,all,itself,0,3000,0.37053,0.47985
+Human EUR,eur_n191_d1,191,all,itself,0,10000,0.37054,0.48014
+Human EUR,eur_n191_d1,191,all,±5 kb,5,10,0,0.097384
+Human EUR,eur_n191_d1,191,all,±5 kb,5,30,0.010092,0.43383
+Human EUR,eur_n191_d1,191,all,±5 kb,5,100,0.34767,0.62296
+Human EUR,eur_n191_d1,191,all,±5 kb,5,300,0.46694,0.6878
+Human EUR,eur_n191_d1,191,all,±5 kb,5,1000,0.54332,0.7187
+Human EUR,eur_n191_d1,191,all,±5 kb,5,3000,0.55616,0.72424
+Human EUR,eur_n191_d1,191,all,±5 kb,5,10000,0.55646,0.72445
+Human EUR,eur_n191_d1,191,all,±10 kb,10,10,0,0.13715
+Human EUR,eur_n191_d1,191,all,±10 kb,10,30,0.036804,0.534
+Human EUR,eur_n191_d1,191,all,±10 kb,10,100,0.45996,0.72241
+Human EUR,eur_n191_d1,191,all,±10 kb,10,300,0.57893,0.77689
+Human EUR,eur_n191_d1,191,all,±10 kb,10,1000,0.64339,0.80073
+Human EUR,eur_n191_d1,191,all,±10 kb,10,3000,0.65267,0.8048
+Human EUR,eur_n191_d1,191,all,±10 kb,10,10000,0.65292,0.80495
+Human EUR,eur_n191_d1,191,all,±25 kb,25,10,0,0.21001
+Human EUR,eur_n191_d1,191,all,±25 kb,25,30,0.15566,0.68238
+Human EUR,eur_n191_d1,191,all,±25 kb,25,100,0.66835,0.85117
+Human EUR,eur_n191_d1,191,all,±25 kb,25,300,0.75764,0.8853
+Human EUR,eur_n191_d1,191,all,±25 kb,25,1000,0.79461,0.89807
+Human EUR,eur_n191_d1,191,all,±25 kb,25,3000,0.79956,0.90006
+Human EUR,eur_n191_d1,191,all,±25 kb,25,10000,0.79988,0.90014
+Human EUR,eur_n191_d1,191,all,±50 kb,50,10,0,0.27741
+Human EUR,eur_n191_d1,191,all,±50 kb,50,30,0.31791,0.78122
+Human EUR,eur_n191_d1,191,all,±50 kb,50,100,0.81581,0.92256
+Human EUR,eur_n191_d1,191,all,±50 kb,50,300,0.86962,0.94157
+Human EUR,eur_n191_d1,191,all,±50 kb,50,1000,0.8874,0.9478
+Human EUR,eur_n191_d1,191,all,±50 kb,50,3000,0.88959,0.94873
+Human EUR,eur_n191_d1,191,all,±50 kb,50,10000,0.88966,0.94877
+Human EUR,eur_n191_d1,191,all,±100 kb,100,10,0,0.35584
+Human EUR,eur_n191_d1,191,all,±100 kb,100,30,0.49906,0.85627
+Human EUR,eur_n191_d1,191,all,±100 kb,100,100,0.91883,0.96707
+Human EUR,eur_n191_d1,191,all,±100 kb,100,300,0.94143,0.97525
+Human EUR,eur_n191_d1,191,all,±100 kb,100,1000,0.94854,0.97753
+Human EUR,eur_n191_d1,191,all,±100 kb,100,3000,0.94915,0.97784
+Human EUR,eur_n191_d1,191,all,±100 kb,100,10000,0.94918,0.97785
+Human EUR,eur_n191_d1,191,0.01-0.05,itself,0,10,0,0.045134
+Human EUR,eur_n191_d1,191,0.01-0.05,itself,0,30,0.0007982,0.33197
+Human EUR,eur_n191_d1,191,0.01-0.05,itself,0,100,0.34375,0.48574
+Human EUR,eur_n191_d1,191,0.01-0.05,itself,0,300,0.40121,0.5093
+Human EUR,eur_n191_d1,191,0.01-0.05,itself,0,1000,0.4046,0.51178
+Human EUR,eur_n191_d1,191,0.01-0.05,itself,0,3000,0.4046,0.51179
+Human EUR,eur_n191_d1,191,0.01-0.05,itself,0,10000,0.4046,0.51179
+Human EUR,eur_n191_d1,191,0.01-0.05,±5 kb,5,10,0,0.086118
+Human EUR,eur_n191_d1,191,0.01-0.05,±5 kb,5,30,0.0078545,0.46012
+Human EUR,eur_n191_d1,191,0.01-0.05,±5 kb,5,100,0.42949,0.63417
+Human EUR,eur_n191_d1,191,0.01-0.05,±5 kb,5,300,0.49367,0.65908
+Human EUR,eur_n191_d1,191,0.01-0.05,±5 kb,5,1000,0.49713,0.66165
+Human EUR,eur_n191_d1,191,0.01-0.05,±5 kb,5,3000,0.49721,0.66165
+Human EUR,eur_n191_d1,191,0.01-0.05,±5 kb,5,10000,0.49721,0.66165
+Human EUR,eur_n191_d1,191,0.01-0.05,±10 kb,10,10,0,0.11164
+Human EUR,eur_n191_d1,191,0.01-0.05,±10 kb,10,30,0.021043,0.52575
+Human EUR,eur_n191_d1,191,0.01-0.05,±10 kb,10,100,0.49095,0.70337
+Human EUR,eur_n191_d1,191,0.01-0.05,±10 kb,10,300,0.55301,0.72688
+Human EUR,eur_n191_d1,191,0.01-0.05,±10 kb,10,1000,0.55693,0.72925
+Human EUR,eur_n191_d1,191,0.01-0.05,±10 kb,10,3000,0.55702,0.72925
+Human EUR,eur_n191_d1,191,0.01-0.05,±10 kb,10,10000,0.55702,0.72925
+Human EUR,eur_n191_d1,191,0.01-0.05,±25 kb,25,10,0,0.16374
+Human EUR,eur_n191_d1,191,0.01-0.05,±25 kb,25,30,0.078649,0.63797
+Human EUR,eur_n191_d1,191,0.01-0.05,±25 kb,25,100,0.63327,0.81082
+Human EUR,eur_n191_d1,191,0.01-0.05,±25 kb,25,300,0.6836,0.82908
+Human EUR,eur_n191_d1,191,0.01-0.05,±25 kb,25,1000,0.68611,0.83081
+Human EUR,eur_n191_d1,191,0.01-0.05,±25 kb,25,3000,0.68619,0.83081
+Human EUR,eur_n191_d1,191,0.01-0.05,±25 kb,25,10000,0.68619,0.83081
+Human EUR,eur_n191_d1,191,0.01-0.05,±50 kb,50,10,0,0.21768
+Human EUR,eur_n191_d1,191,0.01-0.05,±50 kb,50,30,0.17027,0.72461
+Human EUR,eur_n191_d1,191,0.01-0.05,±50 kb,50,100,0.75453,0.88383
+Human EUR,eur_n191_d1,191,0.01-0.05,±50 kb,50,300,0.79073,0.89655
+Human EUR,eur_n191_d1,191,0.01-0.05,±50 kb,50,1000,0.79257,0.89767
+Human EUR,eur_n191_d1,191,0.01-0.05,±50 kb,50,3000,0.79246,0.89767
+Human EUR,eur_n191_d1,191,0.01-0.05,±50 kb,50,10000,0.79248,0.89767
+Human EUR,eur_n191_d1,191,0.01-0.05,±100 kb,100,10,0,0.29012
+Human EUR,eur_n191_d1,191,0.01-0.05,±100 kb,100,30,0.29786,0.80466
+Human EUR,eur_n191_d1,191,0.01-0.05,±100 kb,100,100,0.86873,0.94218
+Human EUR,eur_n191_d1,191,0.01-0.05,±100 kb,100,300,0.88823,0.94927
+Human EUR,eur_n191_d1,191,0.01-0.05,±100 kb,100,1000,0.88875,0.94983
+Human EUR,eur_n191_d1,191,0.01-0.05,±100 kb,100,3000,0.88884,0.94983
+Human EUR,eur_n191_d1,191,0.01-0.05,±100 kb,100,10000,0.88884,0.94983
+Human EUR,eur_n191_d1,191,0.05-0.10,itself,0,10,0,0.028011
+Human EUR,eur_n191_d1,191,0.05-0.10,itself,0,30,0.00013072,0.20751
+Human EUR,eur_n191_d1,191,0.05-0.10,itself,0,100,0.19464,0.35541
+Human EUR,eur_n191_d1,191,0.05-0.10,itself,0,300,0.28537,0.41653
+Human EUR,eur_n191_d1,191,0.05-0.10,itself,0,1000,0.3364,0.43603
+Human EUR,eur_n191_d1,191,0.05-0.10,itself,0,3000,0.33648,0.43666
+Human EUR,eur_n191_d1,191,0.05-0.10,itself,0,10000,0.33648,0.43666
+Human EUR,eur_n191_d1,191,0.05-0.10,±5 kb,5,10,0,0.092707
+Human EUR,eur_n191_d1,191,0.05-0.10,±5 kb,5,30,0.0089979,0.41148
+Human EUR,eur_n191_d1,191,0.05-0.10,±5 kb,5,100,0.312,0.59817
+Human EUR,eur_n191_d1,191,0.05-0.10,±5 kb,5,300,0.44568,0.66209
+Human EUR,eur_n191_d1,191,0.05-0.10,±5 kb,5,1000,0.49272,0.6809
+Human EUR,eur_n191_d1,191,0.05-0.10,±5 kb,5,3000,0.49404,0.68149
+Human EUR,eur_n191_d1,191,0.05-0.10,±5 kb,5,10000,0.49408,0.68149
+Human EUR,eur_n191_d1,191,0.05-0.10,±10 kb,10,10,0,0.1323
+Human EUR,eur_n191_d1,191,0.05-0.10,±10 kb,10,30,0.030922,0.51447
+Human EUR,eur_n191_d1,191,0.05-0.10,±10 kb,10,100,0.42256,0.70382
+Human EUR,eur_n191_d1,191,0.05-0.10,±10 kb,10,300,0.56162,0.75983
+Human EUR,eur_n191_d1,191,0.05-0.10,±10 kb,10,1000,0.60176,0.77548
+Human EUR,eur_n191_d1,191,0.05-0.10,±10 kb,10,3000,0.60295,0.77595
+Human EUR,eur_n191_d1,191,0.05-0.10,±10 kb,10,10000,0.60296,0.77595
+Human EUR,eur_n191_d1,191,0.05-0.10,±25 kb,25,10,0,0.20637
+Human EUR,eur_n191_d1,191,0.05-0.10,±25 kb,25,30,0.14037,0.67084
+Human EUR,eur_n191_d1,191,0.05-0.10,±25 kb,25,100,0.64256,0.84318
+Human EUR,eur_n191_d1,191,0.05-0.10,±25 kb,25,300,0.74997,0.88081
+Human EUR,eur_n191_d1,191,0.05-0.10,±25 kb,25,1000,0.77512,0.8905
+Human EUR,eur_n191_d1,191,0.05-0.10,±25 kb,25,3000,0.77583,0.89079
+Human EUR,eur_n191_d1,191,0.05-0.10,±25 kb,25,10000,0.77568,0.89078
+Human EUR,eur_n191_d1,191,0.05-0.10,±50 kb,50,10,0,0.27603
+Human EUR,eur_n191_d1,191,0.05-0.10,±50 kb,50,30,0.30571,0.77732
+Human EUR,eur_n191_d1,191,0.05-0.10,±50 kb,50,100,0.80472,0.92118
+Human EUR,eur_n191_d1,191,0.05-0.10,±50 kb,50,300,0.87148,0.94316
+Human EUR,eur_n191_d1,191,0.05-0.10,±50 kb,50,1000,0.88512,0.9485
+Human EUR,eur_n191_d1,191,0.05-0.10,±50 kb,50,3000,0.88536,0.94866
+Human EUR,eur_n191_d1,191,0.05-0.10,±50 kb,50,10000,0.88536,0.94866
+Human EUR,eur_n191_d1,191,0.05-0.10,±100 kb,100,10,0,0.35626
+Human EUR,eur_n191_d1,191,0.05-0.10,±100 kb,100,30,0.49921,0.85669
+Human EUR,eur_n191_d1,191,0.05-0.10,±100 kb,100,100,0.91952,0.96771
+Human EUR,eur_n191_d1,191,0.05-0.10,±100 kb,100,300,0.94817,0.97785
+Human EUR,eur_n191_d1,191,0.05-0.10,±100 kb,100,1000,0.95376,0.98022
+Human EUR,eur_n191_d1,191,0.05-0.10,±100 kb,100,3000,0.954,0.98029
+Human EUR,eur_n191_d1,191,0.05-0.10,±100 kb,100,10000,0.954,0.98029
+Human EUR,eur_n191_d1,191,0.10-0.20,itself,0,10,0,0.022907
+Human EUR,eur_n191_d1,191,0.10-0.20,itself,0,30,6.5358e-05,0.16927
+Human EUR,eur_n191_d1,191,0.10-0.20,itself,0,100,0.14432,0.31809
+Human EUR,eur_n191_d1,191,0.10-0.20,itself,0,300,0.23382,0.40087
+Human EUR,eur_n191_d1,191,0.10-0.20,itself,0,1000,0.33496,0.44531
+Human EUR,eur_n191_d1,191,0.10-0.20,itself,0,3000,0.34088,0.45042
+Human EUR,eur_n191_d1,191,0.10-0.20,itself,0,10000,0.34088,0.45047
+Human EUR,eur_n191_d1,191,0.10-0.20,±5 kb,5,10,0,0.10056
+Human EUR,eur_n191_d1,191,0.10-0.20,±5 kb,5,30,0.010196,0.41668
+Human EUR,eur_n191_d1,191,0.10-0.20,±5 kb,5,100,0.30416,0.61102
+Human EUR,eur_n191_d1,191,0.10-0.20,±5 kb,5,300,0.44696,0.69418
+Human EUR,eur_n191_d1,191,0.10-0.20,±5 kb,5,1000,0.55456,0.73407
+Human EUR,eur_n191_d1,191,0.10-0.20,±5 kb,5,3000,0.55887,0.73834
+Human EUR,eur_n191_d1,191,0.10-0.20,±5 kb,5,10000,0.5592,0.73838
+Human EUR,eur_n191_d1,191,0.10-0.20,±10 kb,10,10,0,0.14651
+Human EUR,eur_n191_d1,191,0.10-0.20,±10 kb,10,30,0.041887,0.53386
+Human EUR,eur_n191_d1,191,0.10-0.20,±10 kb,10,100,0.43672,0.72633
+Human EUR,eur_n191_d1,191,0.10-0.20,±10 kb,10,300,0.58107,0.79593
+Human EUR,eur_n191_d1,191,0.10-0.20,±10 kb,10,1000,0.67224,0.82755
+Human EUR,eur_n191_d1,191,0.10-0.20,±10 kb,10,3000,0.67589,0.83084
+Human EUR,eur_n191_d1,191,0.10-0.20,±10 kb,10,10000,0.67616,0.83087
+Human EUR,eur_n191_d1,191,0.10-0.20,±25 kb,25,10,0,0.2282
+Human EUR,eur_n191_d1,191,0.10-0.20,±25 kb,25,30,0.18742,0.70061
+Human EUR,eur_n191_d1,191,0.10-0.20,±25 kb,25,100,0.6768,0.8681
+Human EUR,eur_n191_d1,191,0.10-0.20,±25 kb,25,300,0.78789,0.91094
+Human EUR,eur_n191_d1,191,0.10-0.20,±25 kb,25,1000,0.84376,0.9283
+Human EUR,eur_n191_d1,191,0.10-0.20,±25 kb,25,3000,0.84586,0.93001
+Human EUR,eur_n191_d1,191,0.10-0.20,±25 kb,25,10000,0.846,0.93002
+Human EUR,eur_n191_d1,191,0.10-0.20,±50 kb,50,10,0,0.30107
+Human EUR,eur_n191_d1,191,0.10-0.20,±50 kb,50,30,0.38123,0.80568
+Human EUR,eur_n191_d1,191,0.10-0.20,±50 kb,50,100,0.83832,0.93962
+Human EUR,eur_n191_d1,191,0.10-0.20,±50 kb,50,300,0.90322,0.96248
+Human EUR,eur_n191_d1,191,0.10-0.20,±50 kb,50,1000,0.9288,0.97105
+Human EUR,eur_n191_d1,191,0.10-0.20,±50 kb,50,3000,0.92997,0.97188
+Human EUR,eur_n191_d1,191,0.10-0.20,±50 kb,50,10000,0.93008,0.97189
+Human EUR,eur_n191_d1,191,0.10-0.20,±100 kb,100,10,0,0.3817
+Human EUR,eur_n191_d1,191,0.10-0.20,±100 kb,100,30,0.58977,0.87945
+Human EUR,eur_n191_d1,191,0.10-0.20,±100 kb,100,100,0.94096,0.97914
+Human EUR,eur_n191_d1,191,0.10-0.20,±100 kb,100,300,0.96662,0.98809
+Human EUR,eur_n191_d1,191,0.10-0.20,±100 kb,100,1000,0.97744,0.99133
+Human EUR,eur_n191_d1,191,0.10-0.20,±100 kb,100,3000,0.97784,0.99165
+Human EUR,eur_n191_d1,191,0.10-0.20,±100 kb,100,10000,0.97784,0.99166
+Human EUR,eur_n191_d1,191,0.20-0.50,itself,0,10,0,0.019528
+Human EUR,eur_n191_d1,191,0.20-0.50,itself,0,30,0,0.146
+Human EUR,eur_n191_d1,191,0.20-0.50,itself,0,100,0.11384,0.29558
+Human EUR,eur_n191_d1,191,0.20-0.50,itself,0,300,0.20273,0.39355
+Human EUR,eur_n191_d1,191,0.20-0.50,itself,0,1000,0.32024,0.465
+Human EUR,eur_n191_d1,191,0.20-0.50,itself,0,3000,0.36813,0.48301
+Human EUR,eur_n191_d1,191,0.20-0.50,itself,0,10000,0.36816,0.48381
+Human EUR,eur_n191_d1,191,0.20-0.50,±5 kb,5,10,0,0.10806
+Human EUR,eur_n191_d1,191,0.20-0.50,±5 kb,5,30,0.012549,0.42746
+Human EUR,eur_n191_d1,191,0.20-0.50,±5 kb,5,100,0.30896,0.62881
+Human EUR,eur_n191_d1,191,0.20-0.50,±5 kb,5,300,0.46116,0.7215
+Human EUR,eur_n191_d1,191,0.20-0.50,±5 kb,5,1000,0.6008,0.77887
+Human EUR,eur_n191_d1,191,0.20-0.50,±5 kb,5,3000,0.63446,0.79218
+Human EUR,eur_n191_d1,191,0.20-0.50,±5 kb,5,10000,0.63512,0.79275
+Human EUR,eur_n191_d1,191,0.20-0.50,±10 kb,10,10,0,0.15787
+Human EUR,eur_n191_d1,191,0.20-0.50,±10 kb,10,30,0.051139,0.54963
+Human EUR,eur_n191_d1,191,0.20-0.50,±10 kb,10,100,0.45848,0.74555
+Human EUR,eur_n191_d1,191,0.20-0.50,±10 kb,10,300,0.60879,0.82022
+Human EUR,eur_n191_d1,191,0.20-0.50,±10 kb,10,1000,0.72536,0.86325
+Human EUR,eur_n191_d1,191,0.20-0.50,±10 kb,10,3000,0.74927,0.87292
+Human EUR,eur_n191_d1,191,0.20-0.50,±10 kb,10,10000,0.74984,0.87334
+Human EUR,eur_n191_d1,191,0.20-0.50,±25 kb,25,10,0,0.24488
+Human EUR,eur_n191_d1,191,0.20-0.50,±25 kb,25,30,0.21668,0.71872
+Human EUR,eur_n191_d1,191,0.20-0.50,±25 kb,25,100,0.70688,0.883
+Human EUR,eur_n191_d1,191,0.20-0.50,±25 kb,25,300,0.81361,0.92588
+Human EUR,eur_n191_d1,191,0.20-0.50,±25 kb,25,1000,0.87752,0.94774
+Human EUR,eur_n191_d1,191,0.20-0.50,±25 kb,25,3000,0.89013,0.95242
+Human EUR,eur_n191_d1,191,0.20-0.50,±25 kb,25,10000,0.89104,0.95263
+Human EUR,eur_n191_d1,191,0.20-0.50,±50 kb,50,10,0,0.32097
+Human EUR,eur_n191_d1,191,0.20-0.50,±50 kb,50,30,0.4267,0.82253
+Human EUR,eur_n191_d1,191,0.20-0.50,±50 kb,50,100,0.86536,0.95014
+Human EUR,eur_n191_d1,191,0.20-0.50,±50 kb,50,300,0.92447,0.97176
+Human EUR,eur_n191_d1,191,0.20-0.50,±50 kb,50,1000,0.95464,0.98188
+Human EUR,eur_n191_d1,191,0.20-0.50,±50 kb,50,3000,0.96028,0.98402
+Human EUR,eur_n191_d1,191,0.20-0.50,±50 kb,50,10000,0.9604,0.98412
+Human EUR,eur_n191_d1,191,0.20-0.50,±100 kb,100,10,0,0.40308
+Human EUR,eur_n191_d1,191,0.20-0.50,±100 kb,100,30,0.63823,0.89185
+Human EUR,eur_n191_d1,191,0.20-0.50,±100 kb,100,100,0.95344,0.9836
+Human EUR,eur_n191_d1,191,0.20-0.50,±100 kb,100,300,0.97487,0.99159
+Human EUR,eur_n191_d1,191,0.20-0.50,±100 kb,100,1000,0.9868,0.99492
+Human EUR,eur_n191_d1,191,0.20-0.50,±100 kb,100,3000,0.98813,0.99562
+Human EUR,eur_n191_d1,191,0.20-0.50,±100 kb,100,10000,0.98824,0.99565
+Duroc,pm2mb,191,all,itself,0,10,0,0.002116
+Duroc,pm2mb,191,all,itself,0,30,5.8998e-05,0.024685
+Duroc,pm2mb,191,all,itself,0,100,0.011203,0.15778
+Duroc,pm2mb,191,all,itself,0,300,0.15125,0.43791
+Duroc,pm2mb,191,all,itself,0,1000,0.49932,0.62432
+Duroc,pm2mb,191,all,itself,0,3000,0.55673,0.6463
+Duroc,pm2mb,191,all,itself,0,10000,0.55678,0.64693
+Duroc,pm2mb,191,all,±5 kb,5,10,0,0.031183
+Duroc,pm2mb,191,all,±5 kb,5,30,0.00013274,0.12498
+Duroc,pm2mb,191,all,±5 kb,5,100,0.047395,0.31862
+Duroc,pm2mb,191,all,±5 kb,5,300,0.29689,0.59037
+Duroc,pm2mb,191,all,±5 kb,5,1000,0.6634,0.74901
+Duroc,pm2mb,191,all,±5 kb,5,3000,0.70327,0.76456
+Duroc,pm2mb,191,all,±5 kb,5,10000,0.70337,0.76491
+Duroc,pm2mb,191,all,±10 kb,10,10,0,0.048744
+Duroc,pm2mb,191,all,±10 kb,10,30,0.00025866,0.17178
+Duroc,pm2mb,191,all,±10 kb,10,100,0.078865,0.37395
+Duroc,pm2mb,191,all,±10 kb,10,300,0.33937,0.62388
+Duroc,pm2mb,191,all,±10 kb,10,1000,0.67805,0.7666
+Duroc,pm2mb,191,all,±10 kb,10,3000,0.71296,0.78042
+Duroc,pm2mb,191,all,±10 kb,10,10000,0.71304,0.78073
+Duroc,pm2mb,191,all,±25 kb,25,10,0,0.085581
+Duroc,pm2mb,191,all,±25 kb,25,30,0.0022161,0.25573
+Duroc,pm2mb,191,all,±25 kb,25,100,0.14715,0.46818
+Duroc,pm2mb,191,all,±25 kb,25,300,0.41617,0.68247
+Duroc,pm2mb,191,all,±25 kb,25,1000,0.70743,0.79851
+Duroc,pm2mb,191,all,±25 kb,25,3000,0.73428,0.80938
+Duroc,pm2mb,191,all,±25 kb,25,10000,0.73434,0.80962
+Duroc,pm2mb,191,all,±50 kb,50,10,0,0.12858
+Duroc,pm2mb,191,all,±50 kb,50,30,0.0073985,0.33778
+Duroc,pm2mb,191,all,±50 kb,50,100,0.21988,0.55386
+Duroc,pm2mb,191,all,±50 kb,50,300,0.49108,0.73629
+Duroc,pm2mb,191,all,±50 kb,50,1000,0.73665,0.82905
+Duroc,pm2mb,191,all,±50 kb,50,3000,0.75684,0.83735
+Duroc,pm2mb,191,all,±50 kb,50,10000,0.75688,0.83753
+Duroc,pm2mb,191,all,±100 kb,100,10,0,0.19283
+Duroc,pm2mb,191,all,±100 kb,100,30,0.025383,0.44092
+Duroc,pm2mb,191,all,±100 kb,100,100,0.32412,0.65178
+Duroc,pm2mb,191,all,±100 kb,100,300,0.58228,0.79756
+Duroc,pm2mb,191,all,±100 kb,100,1000,0.77546,0.86565
+Duroc,pm2mb,191,all,±100 kb,100,3000,0.78912,0.87137
+Duroc,pm2mb,191,all,±100 kb,100,10000,0.78918,0.87149
+Duroc,pm2mb,191,0.01-0.05,itself,0,10,0,0.0032977
+Duroc,pm2mb,191,0.01-0.05,itself,0,30,0.00026797,0.031425
+Duroc,pm2mb,191,0.01-0.05,itself,0,100,0.028044,0.10088
+Duroc,pm2mb,191,0.01-0.05,itself,0,300,0.095175,0.16428
+Duroc,pm2mb,191,0.01-0.05,itself,0,1000,0.12284,0.17688
+Duroc,pm2mb,191,0.01-0.05,itself,0,3000,0.12284,0.17694
+Duroc,pm2mb,191,0.01-0.05,itself,0,10000,0.12284,0.17694
+Duroc,pm2mb,191,0.01-0.05,±5 kb,5,10,0,0.027709
+Duroc,pm2mb,191,0.01-0.05,±5 kb,5,30,0.00066992,0.099306
+Duroc,pm2mb,191,0.01-0.05,±5 kb,5,100,0.04551,0.19874
+Duroc,pm2mb,191,0.01-0.05,±5 kb,5,300,0.13736,0.27099
+Duroc,pm2mb,191,0.01-0.05,±5 kb,5,1000,0.16728,0.28447
+Duroc,pm2mb,191,0.01-0.05,±5 kb,5,3000,0.16736,0.28454
+Duroc,pm2mb,191,0.01-0.05,±5 kb,5,10000,0.16736,0.28454
+Duroc,pm2mb,191,0.01-0.05,±10 kb,10,10,0,0.042736
+Duroc,pm2mb,191,0.01-0.05,±10 kb,10,30,0.0010049,0.13324
+Duroc,pm2mb,191,0.01-0.05,±10 kb,10,100,0.057975,0.23832
+Duroc,pm2mb,191,0.01-0.05,±10 kb,10,300,0.15284,0.30837
+Duroc,pm2mb,191,0.01-0.05,±10 kb,10,1000,0.18089,0.3212
+Duroc,pm2mb,191,0.01-0.05,±10 kb,10,3000,0.18114,0.32126
+Duroc,pm2mb,191,0.01-0.05,±10 kb,10,10000,0.18114,0.32126
+Duroc,pm2mb,191,0.01-0.05,±25 kb,25,10,0,0.076009
+Duroc,pm2mb,191,0.01-0.05,±25 kb,25,30,0.0047715,0.20045
+Duroc,pm2mb,191,0.01-0.05,±25 kb,25,100,0.086265,0.31457
+Duroc,pm2mb,191,0.01-0.05,±25 kb,25,300,0.18818,0.38098
+Duroc,pm2mb,191,0.01-0.05,±25 kb,25,1000,0.21468,0.39271
+Duroc,pm2mb,191,0.01-0.05,±25 kb,25,3000,0.21484,0.39277
+Duroc,pm2mb,191,0.01-0.05,±25 kb,25,10000,0.21484,0.39277
+Duroc,pm2mb,191,0.01-0.05,±50 kb,50,10,0,0.11632
+Duroc,pm2mb,191,0.01-0.05,±50 kb,50,30,0.011591,0.27187
+Duroc,pm2mb,191,0.01-0.05,±50 kb,50,100,0.12522,0.39253
+Duroc,pm2mb,191,0.01-0.05,±50 kb,50,300,0.23051,0.4545
+Duroc,pm2mb,191,0.01-0.05,±50 kb,50,1000,0.25461,0.46502
+Duroc,pm2mb,191,0.01-0.05,±50 kb,50,3000,0.25494,0.46507
+Duroc,pm2mb,191,0.01-0.05,±50 kb,50,10000,0.25494,0.46507
+Duroc,pm2mb,191,0.01-0.05,±100 kb,100,10,0,0.17833
+Duroc,pm2mb,191,0.01-0.05,±100 kb,100,30,0.030145,0.36918
+Duroc,pm2mb,191,0.01-0.05,±100 kb,100,100,0.19073,0.49413
+Duroc,pm2mb,191,0.01-0.05,±100 kb,100,300,0.29789,0.54968
+Duroc,pm2mb,191,0.01-0.05,±100 kb,100,1000,0.31841,0.55855
+Duroc,pm2mb,191,0.01-0.05,±100 kb,100,3000,0.31882,0.55859
+Duroc,pm2mb,191,0.01-0.05,±100 kb,100,10000,0.31882,0.55859
+Duroc,pm2mb,191,0.05-0.10,itself,0,10,0,0.0020788
+Duroc,pm2mb,191,0.05-0.10,itself,0,30,6.6615e-05,0.023248
+Duroc,pm2mb,191,0.05-0.10,itself,0,100,0.013046,0.13745
+Duroc,pm2mb,191,0.05-0.10,itself,0,300,0.13169,0.34914
+Duroc,pm2mb,191,0.05-0.10,itself,0,1000,0.35184,0.4522
+Duroc,pm2mb,191,0.05-0.10,itself,0,3000,0.35217,0.45598
+Duroc,pm2mb,191,0.05-0.10,itself,0,10000,0.35217,0.45598
+Duroc,pm2mb,191,0.05-0.10,±5 kb,5,10,0,0.027671
+Duroc,pm2mb,191,0.05-0.10,±5 kb,5,30,6.6615e-05,0.10365
+Duroc,pm2mb,191,0.05-0.10,±5 kb,5,100,0.037019,0.26661
+Duroc,pm2mb,191,0.05-0.10,±5 kb,5,300,0.2299,0.49299
+Duroc,pm2mb,191,0.05-0.10,±5 kb,5,1000,0.47798,0.59676
+Duroc,pm2mb,191,0.05-0.10,±5 kb,5,3000,0.47856,0.60047
+Duroc,pm2mb,191,0.05-0.10,±5 kb,5,10000,0.47856,0.60048
+Duroc,pm2mb,191,0.05-0.10,±10 kb,10,10,0,0.043363
+Duroc,pm2mb,191,0.05-0.10,±10 kb,10,30,0.00019985,0.14225
+Duroc,pm2mb,191,0.05-0.10,±10 kb,10,100,0.054387,0.31317
+Duroc,pm2mb,191,0.05-0.10,±10 kb,10,300,0.25589,0.52934
+Duroc,pm2mb,191,0.05-0.10,±10 kb,10,1000,0.49617,0.6269
+Duroc,pm2mb,191,0.05-0.10,±10 kb,10,3000,0.49666,0.63037
+Duroc,pm2mb,191,0.05-0.10,±10 kb,10,10000,0.49666,0.63037
+Duroc,pm2mb,191,0.05-0.10,±25 kb,25,10,0,0.077323
+Duroc,pm2mb,191,0.05-0.10,±25 kb,25,30,0.0020651,0.2159
+Duroc,pm2mb,191,0.05-0.10,±25 kb,25,100,0.098255,0.39814
+Duroc,pm2mb,191,0.05-0.10,±25 kb,25,300,0.31708,0.59547
+Duroc,pm2mb,191,0.05-0.10,±25 kb,25,1000,0.53751,0.68134
+Duroc,pm2mb,191,0.05-0.10,±25 kb,25,3000,0.53841,0.68435
+Duroc,pm2mb,191,0.05-0.10,±25 kb,25,10000,0.53841,0.68436
+Duroc,pm2mb,191,0.05-0.10,±50 kb,50,10,0,0.1183
+Duroc,pm2mb,191,0.05-0.10,±50 kb,50,30,0.0074609,0.29249
+Duroc,pm2mb,191,0.05-0.10,±50 kb,50,100,0.15183,0.48125
+Duroc,pm2mb,191,0.05-0.10,±50 kb,50,300,0.38353,0.65841
+Duroc,pm2mb,191,0.05-0.10,±50 kb,50,1000,0.58195,0.73239
+Duroc,pm2mb,191,0.05-0.10,±50 kb,50,3000,0.58284,0.73493
+Duroc,pm2mb,191,0.05-0.10,±50 kb,50,10000,0.58284,0.73494
+Duroc,pm2mb,191,0.05-0.10,±100 kb,100,10,0,0.1807
+Duroc,pm2mb,191,0.05-0.10,±100 kb,100,30,0.022569,0.39279
+Duroc,pm2mb,191,0.05-0.10,±100 kb,100,100,0.23695,0.58283
+Duroc,pm2mb,191,0.05-0.10,±100 kb,100,300,0.47591,0.73471
+Duroc,pm2mb,191,0.05-0.10,±100 kb,100,1000,0.64644,0.79475
+Duroc,pm2mb,191,0.05-0.10,±100 kb,100,3000,0.64702,0.79676
+Duroc,pm2mb,191,0.05-0.10,±100 kb,100,10000,0.6471,0.79676
+Duroc,pm2mb,191,0.10-0.20,itself,0,10,0,0.001804
+Duroc,pm2mb,191,0.10-0.20,itself,0,30,0,0.021768
+Duroc,pm2mb,191,0.10-0.20,itself,0,100,0.0073125,0.15688
+Duroc,pm2mb,191,0.10-0.20,itself,0,300,0.14941,0.46361
+Duroc,pm2mb,191,0.10-0.20,itself,0,1000,0.54802,0.68178
+Duroc,pm2mb,191,0.10-0.20,itself,0,3000,0.59371,0.70391
+Duroc,pm2mb,191,0.10-0.20,itself,0,10000,0.59371,0.70413
+Duroc,pm2mb,191,0.10-0.20,±5 kb,5,10,0,0.03075
+Duroc,pm2mb,191,0.10-0.20,±5 kb,5,30,0,0.12113
+Duroc,pm2mb,191,0.10-0.20,±5 kb,5,100,0.039767,0.31774
+Duroc,pm2mb,191,0.10-0.20,±5 kb,5,300,0.28962,0.6231
+Duroc,pm2mb,191,0.10-0.20,±5 kb,5,1000,0.72895,0.82214
+Duroc,pm2mb,191,0.10-0.20,±5 kb,5,3000,0.7695,0.8413
+Duroc,pm2mb,191,0.10-0.20,±5 kb,5,10000,0.76962,0.84148
+Duroc,pm2mb,191,0.10-0.20,±10 kb,10,10,0,0.048332
+Duroc,pm2mb,191,0.10-0.20,±10 kb,10,30,6.7124e-05,0.16801
+Duroc,pm2mb,191,0.10-0.20,±10 kb,10,100,0.068934,0.37375
+Duroc,pm2mb,191,0.10-0.20,±10 kb,10,300,0.33144,0.65722
+Duroc,pm2mb,191,0.10-0.20,±10 kb,10,1000,0.74571,0.83939
+Duroc,pm2mb,191,0.10-0.20,±10 kb,10,3000,0.78243,0.85687
+Duroc,pm2mb,191,0.10-0.20,±10 kb,10,10000,0.7826,0.85704
+Duroc,pm2mb,191,0.10-0.20,±25 kb,25,10,0,0.085312
+Duroc,pm2mb,191,0.10-0.20,±25 kb,25,30,0.002148,0.2523
+Duroc,pm2mb,191,0.10-0.20,±25 kb,25,100,0.13368,0.46978
+Duroc,pm2mb,191,0.10-0.20,±25 kb,25,300,0.41271,0.71708
+Duroc,pm2mb,191,0.10-0.20,±25 kb,25,1000,0.78005,0.86938
+Duroc,pm2mb,191,0.10-0.20,±25 kb,25,3000,0.81003,0.88368
+Duroc,pm2mb,191,0.10-0.20,±25 kb,25,10000,0.8102,0.88381
+Duroc,pm2mb,191,0.10-0.20,±50 kb,50,10,0,0.12966
+Duroc,pm2mb,191,0.10-0.20,±50 kb,50,30,0.0071302,0.33843
+Duroc,pm2mb,191,0.10-0.20,±50 kb,50,100,0.2059,0.56128
+Duroc,pm2mb,191,0.10-0.20,±50 kb,50,300,0.49537,0.77338
+Duroc,pm2mb,191,0.10-0.20,±50 kb,50,1000,0.81555,0.89668
+Duroc,pm2mb,191,0.10-0.20,±50 kb,50,3000,0.83739,0.90777
+Duroc,pm2mb,191,0.10-0.20,±50 kb,50,10000,0.83748,0.90787
+Duroc,pm2mb,191,0.10-0.20,±100 kb,100,10,0,0.19507
+Duroc,pm2mb,191,0.10-0.20,±100 kb,100,30,0.024688,0.44557
+Duroc,pm2mb,191,0.10-0.20,±100 kb,100,100,0.31403,0.66454
+Duroc,pm2mb,191,0.10-0.20,±100 kb,100,300,0.60027,0.83482
+Duroc,pm2mb,191,0.10-0.20,±100 kb,100,1000,0.86024,0.92666
+Duroc,pm2mb,191,0.10-0.20,±100 kb,100,3000,0.87467,0.93455
+Duroc,pm2mb,191,0.10-0.20,±100 kb,100,10000,0.87487,0.93462
+Duroc,pm2mb,191,0.20-0.50,itself,0,10,0,0.0017982
+Duroc,pm2mb,191,0.20-0.50,itself,0,30,0,0.023794
+Duroc,pm2mb,191,0.20-0.50,itself,0,100,0.0056506,0.18759
+Duroc,pm2mb,191,0.20-0.50,itself,0,300,0.18092,0.56446
+Duroc,pm2mb,191,0.20-0.50,itself,0,1000,0.67546,0.83282
+Duroc,pm2mb,191,0.20-0.50,itself,0,3000,0.77975,0.8694
+Duroc,pm2mb,191,0.20-0.50,itself,0,10000,0.77987,0.87067
+Duroc,pm2mb,191,0.20-0.50,±5 kb,5,10,0,0.03391
+Duroc,pm2mb,191,0.20-0.50,±5 kb,5,30,0,0.14395
+Duroc,pm2mb,191,0.20-0.50,±5 kb,5,100,0.055032,0.38392
+Duroc,pm2mb,191,0.20-0.50,±5 kb,5,300,0.3859,0.7348
+Duroc,pm2mb,191,0.20-0.50,±5 kb,5,1000,0.89198,0.9507
+Duroc,pm2mb,191,0.20-0.50,±5 kb,5,3000,0.96019,0.97462
+Duroc,pm2mb,191,0.20-0.50,±5 kb,5,10000,0.96036,0.97529
+Duroc,pm2mb,191,0.20-0.50,±10 kb,10,10,0,0.053083
+Duroc,pm2mb,191,0.20-0.50,±10 kb,10,30,6.6904e-05,0.19852
+Duroc,pm2mb,191,0.20-0.50,±10 kb,10,100,0.099746,0.44809
+Duroc,pm2mb,191,0.20-0.50,±10 kb,10,300,0.44482,0.76557
+Duroc,pm2mb,191,0.20-0.50,±10 kb,10,1000,0.90492,0.95672
+Duroc,pm2mb,191,0.20-0.50,±10 kb,10,3000,0.96403,0.97772
+Duroc,pm2mb,191,0.20-0.50,±10 kb,10,10000,0.96413,0.97831
+Duroc,pm2mb,191,0.20-0.50,±25 kb,25,10,0,0.092213
+Duroc,pm2mb,191,0.20-0.50,±25 kb,25,30,0.0012712,0.29235
+Duroc,pm2mb,191,0.20-0.50,±25 kb,25,100,0.1936,0.55168
+Duroc,pm2mb,191,0.20-0.50,±25 kb,25,300,0.54124,0.81551
+Duroc,pm2mb,191,0.20-0.50,±25 kb,25,1000,0.92638,0.96636
+Duroc,pm2mb,191,0.20-0.50,±25 kb,25,3000,0.97088,0.98251
+Duroc,pm2mb,191,0.20-0.50,±25 kb,25,10000,0.97093,0.98298
+Duroc,pm2mb,191,0.20-0.50,±50 kb,50,10,0,0.13632
+Duroc,pm2mb,191,0.20-0.50,±50 kb,50,30,0.0058207,0.37855
+Duroc,pm2mb,191,0.20-0.50,±50 kb,50,100,0.2863,0.63859
+Duroc,pm2mb,191,0.20-0.50,±50 kb,50,300,0.62837,0.85732
+Duroc,pm2mb,191,0.20-0.50,±50 kb,50,1000,0.94349,0.97502
+Duroc,pm2mb,191,0.20-0.50,±50 kb,50,3000,0.97711,0.98719
+Duroc,pm2mb,191,0.20-0.50,±50 kb,50,10000,0.97715,0.98754
+Duroc,pm2mb,191,0.20-0.50,±100 kb,100,10,0,0.20152
+Duroc,pm2mb,191,0.20-0.50,±100 kb,100,30,0.024703,0.48308
+Duroc,pm2mb,191,0.20-0.50,±100 kb,100,100,0.41045,0.73139
+Duroc,pm2mb,191,0.20-0.50,±100 kb,100,300,0.72239,0.90006
+Duroc,pm2mb,191,0.20-0.50,±100 kb,100,1000,0.96126,0.98353
+Duroc,pm2mb,191,0.20-0.50,±100 kb,100,3000,0.98411,0.99171
+Duroc,pm2mb,191,0.20-0.50,±100 kb,100,10000,0.98411,0.99194
+Duroc,pm1mb_same,191,all,itself,0,10,0,0.0027916
+Duroc,pm1mb_same,191,all,itself,0,30,0.00026523,0.026735
+Duroc,pm1mb_same,191,all,itself,0,100,0.011544,0.16068
+Duroc,pm1mb_same,191,all,itself,0,300,0.15352,0.44092
+Duroc,pm1mb_same,191,all,itself,0,1000,0.50273,0.62621
+Duroc,pm1mb_same,191,all,itself,0,3000,0.55802,0.64797
+Duroc,pm1mb_same,191,all,itself,0,10000,0.55806,0.64859
+Duroc,pm1mb_same,191,all,±5 kb,5,10,0,0.040342
+Duroc,pm1mb_same,191,all,±5 kb,5,30,0.00047038,0.13375
+Duroc,pm1mb_same,191,all,±5 kb,5,100,0.048286,0.32391
+Duroc,pm1mb_same,191,all,±5 kb,5,300,0.30149,0.59459
+Duroc,pm1mb_same,191,all,±5 kb,5,1000,0.66613,0.75176
+Duroc,pm1mb_same,191,all,±5 kb,5,3000,0.70506,0.76709
+Duroc,pm1mb_same,191,all,±5 kb,5,10000,0.7051,0.76744
+Duroc,pm1mb_same,191,all,±10 kb,10,10,0,0.063213
+Duroc,pm1mb_same,191,all,±10 kb,10,30,0.00093257,0.18392
+Duroc,pm1mb_same,191,all,±10 kb,10,100,0.079975,0.38025
+Duroc,pm1mb_same,191,all,±10 kb,10,300,0.34329,0.62857
+Duroc,pm1mb_same,191,all,±10 kb,10,1000,0.68025,0.76972
+Duroc,pm1mb_same,191,all,±10 kb,10,3000,0.71486,0.78332
+Duroc,pm1mb_same,191,all,±10 kb,10,10000,0.71488,0.78363
+Duroc,pm1mb_same,191,all,±25 kb,25,10,0,0.11151
+Duroc,pm1mb_same,191,all,±25 kb,25,30,0.004852,0.27424
+Duroc,pm1mb_same,191,all,±25 kb,25,100,0.15052,0.47666
+Duroc,pm1mb_same,191,all,±25 kb,25,300,0.42025,0.68816
+Duroc,pm1mb_same,191,all,±25 kb,25,1000,0.70962,0.80236
+Duroc,pm1mb_same,191,all,±25 kb,25,3000,0.73636,0.81299
+Duroc,pm1mb_same,191,all,±25 kb,25,10000,0.73643,0.81322
+Duroc,pm1mb_same,191,all,±50 kb,50,10,0,0.16854
+Duroc,pm1mb_same,191,all,±50 kb,50,30,0.014627,0.36314
+Duroc,pm1mb_same,191,all,±50 kb,50,100,0.22574,0.56479
+Duroc,pm1mb_same,191,all,±50 kb,50,300,0.49607,0.7432
+Duroc,pm1mb_same,191,all,±50 kb,50,1000,0.73972,0.83378
+Duroc,pm1mb_same,191,all,±50 kb,50,3000,0.75938,0.84183
+Duroc,pm1mb_same,191,all,±50 kb,50,10000,0.75946,0.842
+Duroc,pm1mb_same,191,all,±100 kb,100,10,0,0.25506
+Duroc,pm1mb_same,191,all,±100 kb,100,30,0.043308,0.47602
+Duroc,pm1mb_same,191,all,±100 kb,100,100,0.33318,0.66633
+Duroc,pm1mb_same,191,all,±100 kb,100,300,0.59002,0.80624
+Duroc,pm1mb_same,191,all,±100 kb,100,1000,0.77919,0.87162
+Duroc,pm1mb_same,191,all,±100 kb,100,3000,0.79222,0.87709
+Duroc,pm1mb_same,191,all,±100 kb,100,10000,0.79228,0.8772
+Duroc,pm1mb_same,191,0.01-0.05,itself,0,10,0,0.0045407
+Duroc,pm1mb_same,191,0.01-0.05,itself,0,30,0.0012729,0.034653
+Duroc,pm1mb_same,191,0.01-0.05,itself,0,100,0.0287,0.1047
+Duroc,pm1mb_same,191,0.01-0.05,itself,0,300,0.098729,0.16888
+Duroc,pm1mb_same,191,0.01-0.05,itself,0,1000,0.1262,0.18146
+Duroc,pm1mb_same,191,0.01-0.05,itself,0,3000,0.1262,0.18152
+Duroc,pm1mb_same,191,0.01-0.05,itself,0,10000,0.1262,0.18152
+Duroc,pm1mb_same,191,0.01-0.05,±5 kb,5,10,0,0.036771
+Duroc,pm1mb_same,191,0.01-0.05,±5 kb,5,30,0.0020098,0.10909
+Duroc,pm1mb_same,191,0.01-0.05,±5 kb,5,100,0.046166,0.20657
+Duroc,pm1mb_same,191,0.01-0.05,±5 kb,5,300,0.14199,0.27895
+Duroc,pm1mb_same,191,0.01-0.05,±5 kb,5,1000,0.17204,0.29237
+Duroc,pm1mb_same,191,0.01-0.05,±5 kb,5,3000,0.17204,0.29243
+Duroc,pm1mb_same,191,0.01-0.05,±5 kb,5,10000,0.17204,0.29243
+Duroc,pm1mb_same,191,0.01-0.05,±10 kb,10,10,0,0.056665
+Duroc,pm1mb_same,191,0.01-0.05,±10 kb,10,30,0.0026947,0.14641
+Duroc,pm1mb_same,191,0.01-0.05,±10 kb,10,100,0.059123,0.24808
+Duroc,pm1mb_same,191,0.01-0.05,±10 kb,10,300,0.1574,0.31791
+Duroc,pm1mb_same,191,0.01-0.05,±10 kb,10,1000,0.18606,0.33062
+Duroc,pm1mb_same,191,0.01-0.05,±10 kb,10,3000,0.18614,0.33068
+Duroc,pm1mb_same,191,0.01-0.05,±10 kb,10,10000,0.18614,0.33068
+Duroc,pm1mb_same,191,0.01-0.05,±25 kb,25,10,0,0.10078
+Duroc,pm1mb_same,191,0.01-0.05,±25 kb,25,30,0.0079062,0.22032
+Duroc,pm1mb_same,191,0.01-0.05,±25 kb,25,100,0.089217,0.32815
+Duroc,pm1mb_same,191,0.01-0.05,±25 kb,25,300,0.19415,0.39359
+Duroc,pm1mb_same,191,0.01-0.05,±25 kb,25,1000,0.22042,0.40511
+Duroc,pm1mb_same,191,0.01-0.05,±25 kb,25,3000,0.22058,0.40517
+Duroc,pm1mb_same,191,0.01-0.05,±25 kb,25,10000,0.22058,0.40517
+Duroc,pm1mb_same,191,0.01-0.05,±50 kb,50,10,0,0.15479
+Duroc,pm1mb_same,191,0.01-0.05,±50 kb,50,30,0.018218,0.29953
+Duroc,pm1mb_same,191,0.01-0.05,±50 kb,50,100,0.13079,0.41065
+Duroc,pm1mb_same,191,0.01-0.05,±50 kb,50,300,0.23847,0.47087
+Duroc,pm1mb_same,191,0.01-0.05,±50 kb,50,1000,0.26207,0.48107
+Duroc,pm1mb_same,191,0.01-0.05,±50 kb,50,3000,0.2624,0.48112
+Duroc,pm1mb_same,191,0.01-0.05,±50 kb,50,10000,0.2624,0.48112
+Duroc,pm1mb_same,191,0.01-0.05,±100 kb,100,10,0,0.23908
+Duroc,pm1mb_same,191,0.01-0.05,±100 kb,100,30,0.046615,0.40834
+Duroc,pm1mb_same,191,0.01-0.05,±100 kb,100,100,0.20156,0.51894
+Duroc,pm1mb_same,191,0.01-0.05,±100 kb,100,300,0.30878,0.57137
+Duroc,pm1mb_same,191,0.01-0.05,±100 kb,100,1000,0.32841,0.57975
+Duroc,pm1mb_same,191,0.01-0.05,±100 kb,100,3000,0.32867,0.57978
+Duroc,pm1mb_same,191,0.01-0.05,±100 kb,100,10000,0.32866,0.57978
+Duroc,pm1mb_same,191,0.05-0.10,itself,0,10,0,0.0028106
+Duroc,pm1mb_same,191,0.05-0.10,itself,0,30,0.00021477,0.025667
+Duroc,pm1mb_same,191,0.05-0.10,itself,0,100,0.01378,0.14199
+Duroc,pm1mb_same,191,0.05-0.10,itself,0,300,0.13575,0.35353
+Duroc,pm1mb_same,191,0.05-0.10,itself,0,1000,0.35445,0.45588
+Duroc,pm1mb_same,191,0.05-0.10,itself,0,3000,0.3547,0.45959
+Duroc,pm1mb_same,191,0.05-0.10,itself,0,10000,0.3547,0.4596
+Duroc,pm1mb_same,191,0.05-0.10,±5 kb,5,10,0,0.036253
+Duroc,pm1mb_same,191,0.05-0.10,±5 kb,5,30,0.00049616,0.11263
+Duroc,pm1mb_same,191,0.05-0.10,±5 kb,5,100,0.038324,0.27407
+Duroc,pm1mb_same,191,0.05-0.10,±5 kb,5,300,0.23568,0.49906
+Duroc,pm1mb_same,191,0.05-0.10,±5 kb,5,1000,0.48141,0.60172
+Duroc,pm1mb_same,191,0.05-0.10,±5 kb,5,3000,0.48182,0.60535
+Duroc,pm1mb_same,191,0.05-0.10,±5 kb,5,10000,0.48182,0.60535
+Duroc,pm1mb_same,191,0.05-0.10,±10 kb,10,10,0,0.056995
+Duroc,pm1mb_same,191,0.05-0.10,±10 kb,10,30,0.00076262,0.15464
+Duroc,pm1mb_same,191,0.05-0.10,±10 kb,10,100,0.056262,0.32194
+Duroc,pm1mb_same,191,0.05-0.10,±10 kb,10,300,0.26193,0.53598
+Duroc,pm1mb_same,191,0.05-0.10,±10 kb,10,1000,0.49959,0.63228
+Duroc,pm1mb_same,191,0.05-0.10,±10 kb,10,3000,0.50024,0.63566
+Duroc,pm1mb_same,191,0.05-0.10,±10 kb,10,10000,0.50024,0.63566
+Duroc,pm1mb_same,191,0.05-0.10,±25 kb,25,10,0,0.10212
+Duroc,pm1mb_same,191,0.05-0.10,±25 kb,25,30,0.004508,0.23505
+Duroc,pm1mb_same,191,0.05-0.10,±25 kb,25,100,0.10209,0.40956
+Duroc,pm1mb_same,191,0.05-0.10,±25 kb,25,300,0.32506,0.60339
+Duroc,pm1mb_same,191,0.05-0.10,±25 kb,25,1000,0.54183,0.68755
+Duroc,pm1mb_same,191,0.05-0.10,±25 kb,25,3000,0.54256,0.69046
+Duroc,pm1mb_same,191,0.05-0.10,±25 kb,25,10000,0.54265,0.69046
+Duroc,pm1mb_same,191,0.05-0.10,±50 kb,50,10,0,0.15695
+Duroc,pm1mb_same,191,0.05-0.10,±50 kb,50,30,0.014294,0.3191
+Duroc,pm1mb_same,191,0.05-0.10,±50 kb,50,100,0.159,0.49584
+Duroc,pm1mb_same,191,0.05-0.10,±50 kb,50,300,0.39222,0.66784
+Duroc,pm1mb_same,191,0.05-0.10,±50 kb,50,1000,0.58717,0.73964
+Duroc,pm1mb_same,191,0.05-0.10,±50 kb,50,3000,0.58783,0.74211
+Duroc,pm1mb_same,191,0.05-0.10,±50 kb,50,10000,0.5879,0.74211
+Duroc,pm1mb_same,191,0.05-0.10,±100 kb,100,10,0,0.24174
+Duroc,pm1mb_same,191,0.05-0.10,±100 kb,100,30,0.037325,0.43038
+Duroc,pm1mb_same,191,0.05-0.10,±100 kb,100,100,0.24527,0.60212
+Duroc,pm1mb_same,191,0.05-0.10,±100 kb,100,300,0.48659,0.74643
+Duroc,pm1mb_same,191,0.05-0.10,±100 kb,100,1000,0.65215,0.80363
+Duroc,pm1mb_same,191,0.05-0.10,±100 kb,100,3000,0.65264,0.80555
+Duroc,pm1mb_same,191,0.05-0.10,±100 kb,100,10000,0.65264,0.80555
+Duroc,pm1mb_same,191,0.10-0.20,itself,0,10,0,0.0023295
+Duroc,pm1mb_same,191,0.10-0.20,itself,0,30,0,0.023487
+Duroc,pm1mb_same,191,0.10-0.20,itself,0,100,0.0073125,0.1597
+Duroc,pm1mb_same,191,0.10-0.20,itself,0,300,0.15003,0.4664
+Duroc,pm1mb_same,191,0.10-0.20,itself,0,1000,0.55197,0.68293
+Duroc,pm1mb_same,191,0.10-0.20,itself,0,3000,0.59453,0.70481
+Duroc,pm1mb_same,191,0.10-0.20,itself,0,10000,0.59453,0.70503
+Duroc,pm1mb_same,191,0.10-0.20,±5 kb,5,10,0,0.039578
+Duroc,pm1mb_same,191,0.10-0.20,±5 kb,5,30,0.00013425,0.12944
+Duroc,pm1mb_same,191,0.10-0.20,±5 kb,5,100,0.041081,0.32273
+Duroc,pm1mb_same,191,0.10-0.20,±5 kb,5,300,0.29367,0.62656
+Duroc,pm1mb_same,191,0.10-0.20,±5 kb,5,1000,0.73231,0.82363
+Duroc,pm1mb_same,191,0.10-0.20,±5 kb,5,3000,0.77083,0.84248
+Duroc,pm1mb_same,191,0.10-0.20,±5 kb,5,10000,0.77093,0.84266
+Duroc,pm1mb_same,191,0.10-0.20,±10 kb,10,10,0,0.06237
+Duroc,pm1mb_same,191,0.10-0.20,±10 kb,10,30,0.00067124,0.17956
+Duroc,pm1mb_same,191,0.10-0.20,±10 kb,10,100,0.070988,0.37956
+Duroc,pm1mb_same,191,0.10-0.20,±10 kb,10,300,0.33551,0.66092
+Duroc,pm1mb_same,191,0.10-0.20,±10 kb,10,1000,0.74891,0.84095
+Duroc,pm1mb_same,191,0.10-0.20,±10 kb,10,3000,0.7839,0.85814
+Duroc,pm1mb_same,191,0.10-0.20,±10 kb,10,10000,0.78391,0.8583
+Duroc,pm1mb_same,191,0.10-0.20,±25 kb,25,10,0,0.1107
+Duroc,pm1mb_same,191,0.10-0.20,±25 kb,25,30,0.004833,0.2701
+Duroc,pm1mb_same,191,0.10-0.20,±25 kb,25,100,0.13746,0.47755
+Duroc,pm1mb_same,191,0.10-0.20,±25 kb,25,300,0.41637,0.72129
+Duroc,pm1mb_same,191,0.10-0.20,±25 kb,25,1000,0.7835,0.87103
+Duroc,pm1mb_same,191,0.10-0.20,±25 kb,25,3000,0.81134,0.88508
+Duroc,pm1mb_same,191,0.10-0.20,±25 kb,25,10000,0.8116,0.88521
+Duroc,pm1mb_same,191,0.10-0.20,±50 kb,50,10,0,0.1692
+Duroc,pm1mb_same,191,0.10-0.20,±50 kb,50,30,0.014007,0.36293
+Duroc,pm1mb_same,191,0.10-0.20,±50 kb,50,100,0.21173,0.57096
+Duroc,pm1mb_same,191,0.10-0.20,±50 kb,50,300,0.50054,0.77812
+Duroc,pm1mb_same,191,0.10-0.20,±50 kb,50,1000,0.81924,0.8985
+Duroc,pm1mb_same,191,0.10-0.20,±50 kb,50,3000,0.83886,0.90934
+Duroc,pm1mb_same,191,0.10-0.20,±50 kb,50,10000,0.83896,0.90944
+Duroc,pm1mb_same,191,0.10-0.20,±100 kb,100,10,0,0.2568
+Duroc,pm1mb_same,191,0.10-0.20,±100 kb,100,30,0.043063,0.47966
+Duroc,pm1mb_same,191,0.10-0.20,±100 kb,100,100,0.32536,0.67726
+Duroc,pm1mb_same,191,0.10-0.20,±100 kb,100,300,0.6065,0.84047
+Duroc,pm1mb_same,191,0.10-0.20,±100 kb,100,1000,0.86361,0.92877
+Duroc,pm1mb_same,191,0.10-0.20,±100 kb,100,3000,0.87617,0.93635
+Duroc,pm1mb_same,191,0.10-0.20,±100 kb,100,10000,0.87643,0.93642
+Duroc,pm1mb_same,191,0.20-0.50,itself,0,10,0,0.0022976
+Duroc,pm1mb_same,191,0.20-0.50,itself,0,30,0,0.025406
+Duroc,pm1mb_same,191,0.20-0.50,itself,0,100,0.0058963,0.18962
+Duroc,pm1mb_same,191,0.20-0.50,itself,0,300,0.18284,0.5665
+Duroc,pm1mb_same,191,0.20-0.50,itself,0,1000,0.6789,0.8334
+Duroc,pm1mb_same,191,0.20-0.50,itself,0,3000,0.78003,0.86964
+Duroc,pm1mb_same,191,0.20-0.50,itself,0,10000,0.78012,0.8709
+Duroc,pm1mb_same,191,0.20-0.50,±5 kb,5,10,0,0.043448
+Duroc,pm1mb_same,191,0.20-0.50,±5 kb,5,30,0,0.15246
+Duroc,pm1mb_same,191,0.20-0.50,±5 kb,5,100,0.055687,0.38762
+Duroc,pm1mb_same,191,0.20-0.50,±5 kb,5,300,0.39034,0.73727
+Duroc,pm1mb_same,191,0.20-0.50,±5 kb,5,1000,0.89337,0.95126
+Duroc,pm1mb_same,191,0.20-0.50,±5 kb,5,3000,0.96055,0.97488
+Duroc,pm1mb_same,191,0.20-0.50,±5 kb,5,10000,0.96061,0.97556
+Duroc,pm1mb_same,191,0.20-0.50,±10 kb,10,10,0,0.068239
+Duroc,pm1mb_same,191,0.20-0.50,±10 kb,10,30,0.00040143,0.21044
+Duroc,pm1mb_same,191,0.20-0.50,±10 kb,10,100,0.10016,0.45243
+Duroc,pm1mb_same,191,0.20-0.50,±10 kb,10,300,0.44774,0.76813
+Duroc,pm1mb_same,191,0.20-0.50,±10 kb,10,1000,0.90509,0.95731
+Duroc,pm1mb_same,191,0.20-0.50,±10 kb,10,3000,0.96433,0.97799
+Duroc,pm1mb_same,191,0.20-0.50,±10 kb,10,10000,0.96438,0.97858
+Duroc,pm1mb_same,191,0.20-0.50,±25 kb,25,10,0,0.11924
+Duroc,pm1mb_same,191,0.20-0.50,±25 kb,25,30,0.0037466,0.31044
+Duroc,pm1mb_same,191,0.20-0.50,±25 kb,25,100,0.19679,0.5575
+Duroc,pm1mb_same,191,0.20-0.50,±25 kb,25,300,0.54349,0.81839
+Duroc,pm1mb_same,191,0.20-0.50,±25 kb,25,1000,0.92589,0.96704
+Duroc,pm1mb_same,191,0.20-0.50,±25 kb,25,3000,0.97117,0.98281
+Duroc,pm1mb_same,191,0.20-0.50,±25 kb,25,10000,0.97117,0.98326
+Duroc,pm1mb_same,191,0.20-0.50,±50 kb,50,10,0,0.17749
+Duroc,pm1mb_same,191,0.20-0.50,±50 kb,50,30,0.013582,0.40298
+Duroc,pm1mb_same,191,0.20-0.50,±50 kb,50,100,0.29187,0.64604
+Duroc,pm1mb_same,191,0.20-0.50,±50 kb,50,300,0.63088,0.86063
+Duroc,pm1mb_same,191,0.20-0.50,±50 kb,50,1000,0.94382,0.97573
+Duroc,pm1mb_same,191,0.20-0.50,±50 kb,50,3000,0.97738,0.98751
+Duroc,pm1mb_same,191,0.20-0.50,±50 kb,50,10000,0.97748,0.98784
+Duroc,pm1mb_same,191,0.20-0.50,±100 kb,100,10,0,0.26496
+Duroc,pm1mb_same,191,0.20-0.50,±100 kb,100,30,0.044026,0.51623
+Duroc,pm1mb_same,191,0.20-0.50,±100 kb,100,100,0.41798,0.74114
+Duroc,pm1mb_same,191,0.20-0.50,±100 kb,100,300,0.72862,0.90393
+Duroc,pm1mb_same,191,0.20-0.50,±100 kb,100,1000,0.962,0.98423
+Duroc,pm1mb_same,191,0.20-0.50,±100 kb,100,3000,0.98443,0.99205
+Duroc,pm1mb_same,191,0.20-0.50,±100 kb,100,10000,0.98444,0.99226
+Holstein bulls,pm2mb,247,all,itself,0,10,0,0.0060626
+Holstein bulls,pm2mb,247,all,itself,0,30,0,0.051916
+Holstein bulls,pm2mb,247,all,itself,0,100,0.031181,0.12541
+Holstein bulls,pm2mb,247,all,itself,0,300,0.061884,0.17384
+Holstein bulls,pm2mb,247,all,itself,0,1000,0.10201,0.22485
+Holstein bulls,pm2mb,247,all,itself,0,3000,0.16095,0.24853
+Holstein bulls,pm2mb,247,all,itself,0,10000,0.16349,0.25077
+Holstein bulls,pm2mb,247,all,±5 kb,5,10,0,0.072708
+Holstein bulls,pm2mb,247,all,±5 kb,5,30,0.0010347,0.29961
+Holstein bulls,pm2mb,247,all,±5 kb,5,100,0.14046,0.47115
+Holstein bulls,pm2mb,247,all,±5 kb,5,300,0.21676,0.53525
+Holstein bulls,pm2mb,247,all,±5 kb,5,1000,0.29642,0.58009
+Holstein bulls,pm2mb,247,all,±5 kb,5,3000,0.34904,0.59633
+Holstein bulls,pm2mb,247,all,±5 kb,5,10000,0.35039,0.59775
+Holstein bulls,pm2mb,247,all,±10 kb,10,10,0,0.10734
+Holstein bulls,pm2mb,247,all,±10 kb,10,30,0.0073472,0.40757
+Holstein bulls,pm2mb,247,all,±10 kb,10,100,0.26739,0.60574
+Holstein bulls,pm2mb,247,all,±10 kb,10,300,0.36843,0.66743
+Holstein bulls,pm2mb,247,all,±10 kb,10,1000,0.45078,0.70381
+Holstein bulls,pm2mb,247,all,±10 kb,10,3000,0.48758,0.71526
+Holstein bulls,pm2mb,247,all,±10 kb,10,10000,0.48839,0.71622
+Holstein bulls,pm2mb,247,all,±25 kb,25,10,0,0.16261
+Holstein bulls,pm2mb,247,all,±25 kb,25,30,0.046728,0.55348
+Holstein bulls,pm2mb,247,all,±25 kb,25,100,0.51451,0.77057
+Holstein bulls,pm2mb,247,all,±25 kb,25,300,0.62509,0.82117
+Holstein bulls,pm2mb,247,all,±25 kb,25,1000,0.68713,0.84409
+Holstein bulls,pm2mb,247,all,±25 kb,25,3000,0.70412,0.84974
+Holstein bulls,pm2mb,247,all,±25 kb,25,10000,0.70477,0.85016
+Holstein bulls,pm2mb,247,all,±50 kb,50,10,0,0.20899
+Holstein bulls,pm2mb,247,all,±50 kb,50,30,0.10884,0.64863
+Holstein bulls,pm2mb,247,all,±50 kb,50,100,0.69057,0.8629
+Holstein bulls,pm2mb,247,all,±50 kb,50,300,0.78514,0.9014
+Holstein bulls,pm2mb,247,all,±50 kb,50,1000,0.82366,0.91523
+Holstein bulls,pm2mb,247,all,±50 kb,50,3000,0.82975,0.9178
+Holstein bulls,pm2mb,247,all,±50 kb,50,10000,0.83004,0.91796
+Holstein bulls,pm2mb,247,all,±100 kb,100,10,0,0.26068
+Holstein bulls,pm2mb,247,all,±100 kb,100,30,0.19017,0.72268
+Holstein bulls,pm2mb,247,all,±100 kb,100,100,0.8145,0.92101
+Holstein bulls,pm2mb,247,all,±100 kb,100,300,0.88345,0.94811
+Holstein bulls,pm2mb,247,all,±100 kb,100,1000,0.90481,0.9558
+Holstein bulls,pm2mb,247,all,±100 kb,100,3000,0.90756,0.95682
+Holstein bulls,pm2mb,247,all,±100 kb,100,10000,0.90758,0.95687
+Holstein bulls,pm2mb,247,0.01-0.05,itself,0,10,0,0.0087753
+Holstein bulls,pm2mb,247,0.01-0.05,itself,0,30,0,0.066465
+Holstein bulls,pm2mb,247,0.01-0.05,itself,0,100,0.038389,0.13352
+Holstein bulls,pm2mb,247,0.01-0.05,itself,0,300,0.07388,0.15915
+Holstein bulls,pm2mb,247,0.01-0.05,itself,0,1000,0.085174,0.16416
+Holstein bulls,pm2mb,247,0.01-0.05,itself,0,3000,0.085174,0.1642
+Holstein bulls,pm2mb,247,0.01-0.05,itself,0,10000,0.085174,0.1642
+Holstein bulls,pm2mb,247,0.01-0.05,±5 kb,5,10,0,0.066454
+Holstein bulls,pm2mb,247,0.01-0.05,±5 kb,5,30,0.0028782,0.25989
+Holstein bulls,pm2mb,247,0.01-0.05,±5 kb,5,100,0.11101,0.38519
+Holstein bulls,pm2mb,247,0.01-0.05,±5 kb,5,300,0.16874,0.42028
+Holstein bulls,pm2mb,247,0.01-0.05,±5 kb,5,1000,0.18086,0.42613
+Holstein bulls,pm2mb,247,0.01-0.05,±5 kb,5,3000,0.18103,0.42618
+Holstein bulls,pm2mb,247,0.01-0.05,±5 kb,5,10000,0.18103,0.42618
+Holstein bulls,pm2mb,247,0.01-0.05,±10 kb,10,10,0,0.096571
+Holstein bulls,pm2mb,247,0.01-0.05,±10 kb,10,30,0.015027,0.3491
+Holstein bulls,pm2mb,247,0.01-0.05,±10 kb,10,100,0.19244,0.49467
+Holstein bulls,pm2mb,247,0.01-0.05,±10 kb,10,300,0.26214,0.53174
+Holstein bulls,pm2mb,247,0.01-0.05,±10 kb,10,1000,0.27353,0.53759
+Holstein bulls,pm2mb,247,0.01-0.05,±10 kb,10,3000,0.27394,0.53764
+Holstein bulls,pm2mb,247,0.01-0.05,±10 kb,10,10000,0.27394,0.53764
+Holstein bulls,pm2mb,247,0.01-0.05,±25 kb,25,10,0,0.14659
+Holstein bulls,pm2mb,247,0.01-0.05,±25 kb,25,30,0.059037,0.48122
+Holstein bulls,pm2mb,247,0.01-0.05,±25 kb,25,100,0.36001,0.64855
+Holstein bulls,pm2mb,247,0.01-0.05,±25 kb,25,300,0.44423,0.68513
+Holstein bulls,pm2mb,247,0.01-0.05,±25 kb,25,1000,0.45692,0.69038
+Holstein bulls,pm2mb,247,0.01-0.05,±25 kb,25,3000,0.45732,0.69042
+Holstein bulls,pm2mb,247,0.01-0.05,±25 kb,25,10000,0.45725,0.69042
+Holstein bulls,pm2mb,247,0.01-0.05,±50 kb,50,10,0,0.19107
+Holstein bulls,pm2mb,247,0.01-0.05,±50 kb,50,30,0.12051,0.57988
+Holstein bulls,pm2mb,247,0.01-0.05,±50 kb,50,100,0.5174,0.75536
+Holstein bulls,pm2mb,247,0.01-0.05,±50 kb,50,300,0.60219,0.78925
+Holstein bulls,pm2mb,247,0.01-0.05,±50 kb,50,1000,0.61268,0.79378
+Holstein bulls,pm2mb,247,0.01-0.05,±50 kb,50,3000,0.61286,0.79382
+Holstein bulls,pm2mb,247,0.01-0.05,±50 kb,50,10000,0.61293,0.79382
+Holstein bulls,pm2mb,247,0.01-0.05,±100 kb,100,10,0,0.24225
+Holstein bulls,pm2mb,247,0.01-0.05,±100 kb,100,30,0.1931,0.66528
+Holstein bulls,pm2mb,247,0.01-0.05,±100 kb,100,100,0.6571,0.83818
+Holstein bulls,pm2mb,247,0.01-0.05,±100 kb,100,300,0.73543,0.86748
+Holstein bulls,pm2mb,247,0.01-0.05,±100 kb,100,1000,0.74285,0.8711
+Holstein bulls,pm2mb,247,0.01-0.05,±100 kb,100,3000,0.74326,0.87112
+Holstein bulls,pm2mb,247,0.01-0.05,±100 kb,100,10000,0.74326,0.87112
+Holstein bulls,pm2mb,247,0.05-0.10,itself,0,10,0,0.0059808
+Holstein bulls,pm2mb,247,0.05-0.10,itself,0,30,0,0.049786
+Holstein bulls,pm2mb,247,0.05-0.10,itself,0,100,0.026053,0.12422
+Holstein bulls,pm2mb,247,0.05-0.10,itself,0,300,0.059638,0.17644
+Holstein bulls,pm2mb,247,0.05-0.10,itself,0,1000,0.12076,0.20547
+Holstein bulls,pm2mb,247,0.05-0.10,itself,0,3000,0.12223,0.2076
+Holstein bulls,pm2mb,247,0.05-0.10,itself,0,10000,0.12223,0.2076
+Holstein bulls,pm2mb,247,0.05-0.10,±5 kb,5,10,0,0.063451
+Holstein bulls,pm2mb,247,0.05-0.10,±5 kb,5,30,0.0010709,0.25398
+Holstein bulls,pm2mb,247,0.05-0.10,±5 kb,5,100,0.098067,0.41272
+Holstein bulls,pm2mb,247,0.05-0.10,±5 kb,5,300,0.18007,0.48437
+Holstein bulls,pm2mb,247,0.05-0.10,±5 kb,5,1000,0.25709,0.51609
+Holstein bulls,pm2mb,247,0.05-0.10,±5 kb,5,3000,0.2594,0.51816
+Holstein bulls,pm2mb,247,0.05-0.10,±5 kb,5,10000,0.25946,0.51816
+Holstein bulls,pm2mb,247,0.05-0.10,±10 kb,10,10,0,0.094491
+Holstein bulls,pm2mb,247,0.05-0.10,±10 kb,10,30,0.0064924,0.34891
+Holstein bulls,pm2mb,247,0.05-0.10,±10 kb,10,100,0.18876,0.53465
+Holstein bulls,pm2mb,247,0.05-0.10,±10 kb,10,300,0.29585,0.60746
+Holstein bulls,pm2mb,247,0.05-0.10,±10 kb,10,1000,0.37228,0.63692
+Holstein bulls,pm2mb,247,0.05-0.10,±10 kb,10,3000,0.37435,0.63874
+Holstein bulls,pm2mb,247,0.05-0.10,±10 kb,10,10000,0.37441,0.63875
+Holstein bulls,pm2mb,247,0.05-0.10,±25 kb,25,10,0,0.14581
+Holstein bulls,pm2mb,247,0.05-0.10,±25 kb,25,30,0.039595,0.48627
+Holstein bulls,pm2mb,247,0.05-0.10,±25 kb,25,100,0.39522,0.70012
+Holstein bulls,pm2mb,247,0.05-0.10,±25 kb,25,300,0.53402,0.76832
+Holstein bulls,pm2mb,247,0.05-0.10,±25 kb,25,1000,0.59897,0.79234
+Holstein bulls,pm2mb,247,0.05-0.10,±25 kb,25,3000,0.60107,0.79372
+Holstein bulls,pm2mb,247,0.05-0.10,±25 kb,25,10000,0.60102,0.79372
+Holstein bulls,pm2mb,247,0.05-0.10,±50 kb,50,10,0,0.19081
+Holstein bulls,pm2mb,247,0.05-0.10,±50 kb,50,30,0.089231,0.58326
+Holstein bulls,pm2mb,247,0.05-0.10,±50 kb,50,100,0.56439,0.80378
+Holstein bulls,pm2mb,247,0.05-0.10,±50 kb,50,300,0.7045,0.86316
+Holstein bulls,pm2mb,247,0.05-0.10,±50 kb,50,1000,0.75463,0.88174
+Holstein bulls,pm2mb,247,0.05-0.10,±50 kb,50,3000,0.75617,0.88272
+Holstein bulls,pm2mb,247,0.05-0.10,±50 kb,50,10000,0.75619,0.88272
+Holstein bulls,pm2mb,247,0.05-0.10,±100 kb,100,10,0,0.24282
+Holstein bulls,pm2mb,247,0.05-0.10,±100 kb,100,30,0.15626,0.66522
+Holstein bulls,pm2mb,247,0.05-0.10,±100 kb,100,100,0.70785,0.87761
+Holstein bulls,pm2mb,247,0.05-0.10,±100 kb,100,300,0.82875,0.92545
+Holstein bulls,pm2mb,247,0.05-0.10,±100 kb,100,1000,0.86523,0.93888
+Holstein bulls,pm2mb,247,0.05-0.10,±100 kb,100,3000,0.86621,0.93956
+Holstein bulls,pm2mb,247,0.05-0.10,±100 kb,100,10000,0.86638,0.93956
+Holstein bulls,pm2mb,247,0.10-0.20,itself,0,10,0,0.0054098
+Holstein bulls,pm2mb,247,0.10-0.20,itself,0,30,0,0.047598
+Holstein bulls,pm2mb,247,0.10-0.20,itself,0,100,0.026539,0.12354
+Holstein bulls,pm2mb,247,0.10-0.20,itself,0,300,0.056543,0.18103
+Holstein bulls,pm2mb,247,0.10-0.20,itself,0,1000,0.11914,0.23736
+Holstein bulls,pm2mb,247,0.10-0.20,itself,0,3000,0.16242,0.25159
+Holstein bulls,pm2mb,247,0.10-0.20,itself,0,10000,0.16242,0.25194
+Holstein bulls,pm2mb,247,0.10-0.20,±5 kb,5,10,0,0.069453
+Holstein bulls,pm2mb,247,0.10-0.20,±5 kb,5,30,0.00080056,0.2873
+Holstein bulls,pm2mb,247,0.10-0.20,±5 kb,5,100,0.12853,0.46591
+Holstein bulls,pm2mb,247,0.10-0.20,±5 kb,5,300,0.2113,0.54278
+Holstein bulls,pm2mb,247,0.10-0.20,±5 kb,5,1000,0.32223,0.59693
+Holstein bulls,pm2mb,247,0.10-0.20,±5 kb,5,3000,0.35496,0.60869
+Holstein bulls,pm2mb,247,0.10-0.20,±5 kb,5,10000,0.35571,0.60897
+Holstein bulls,pm2mb,247,0.10-0.20,±10 kb,10,10,0,0.10305
+Holstein bulls,pm2mb,247,0.10-0.20,±10 kb,10,30,0.0053371,0.39342
+Holstein bulls,pm2mb,247,0.10-0.20,±10 kb,10,100,0.24841,0.60186
+Holstein bulls,pm2mb,247,0.10-0.20,±10 kb,10,300,0.36212,0.67689
+Holstein bulls,pm2mb,247,0.10-0.20,±10 kb,10,1000,0.47469,0.72293
+Holstein bulls,pm2mb,247,0.10-0.20,±10 kb,10,3000,0.49893,0.73211
+Holstein bulls,pm2mb,247,0.10-0.20,±10 kb,10,10000,0.49943,0.73232
+Holstein bulls,pm2mb,247,0.10-0.20,±25 kb,25,10,0,0.15744
+Holstein bulls,pm2mb,247,0.10-0.20,±25 kb,25,30,0.041629,0.53975
+Holstein bulls,pm2mb,247,0.10-0.20,±25 kb,25,100,0.49739,0.77222
+Holstein bulls,pm2mb,247,0.10-0.20,±25 kb,25,300,0.6256,0.83541
+Holstein bulls,pm2mb,247,0.10-0.20,±25 kb,25,1000,0.71444,0.86698
+Holstein bulls,pm2mb,247,0.10-0.20,±25 kb,25,3000,0.728,0.87253
+Holstein bulls,pm2mb,247,0.10-0.20,±25 kb,25,10000,0.72832,0.87264
+Holstein bulls,pm2mb,247,0.10-0.20,±50 kb,50,10,0,0.203
+Holstein bulls,pm2mb,247,0.10-0.20,±50 kb,50,30,0.096461,0.63518
+Holstein bulls,pm2mb,247,0.10-0.20,±50 kb,50,100,0.68153,0.86778
+Holstein bulls,pm2mb,247,0.10-0.20,±50 kb,50,300,0.79932,0.91699
+Holstein bulls,pm2mb,247,0.10-0.20,±50 kb,50,1000,0.85612,0.93747
+Holstein bulls,pm2mb,247,0.10-0.20,±50 kb,50,3000,0.86304,0.94065
+Holstein bulls,pm2mb,247,0.10-0.20,±50 kb,50,10000,0.86306,0.94071
+Holstein bulls,pm2mb,247,0.10-0.20,±100 kb,100,10,0,0.25453
+Holstein bulls,pm2mb,247,0.10-0.20,±100 kb,100,30,0.16831,0.71018
+Holstein bulls,pm2mb,247,0.10-0.20,±100 kb,100,100,0.813,0.9267
+Holstein bulls,pm2mb,247,0.10-0.20,±100 kb,100,300,0.90154,0.96207
+Holstein bulls,pm2mb,247,0.10-0.20,±100 kb,100,1000,0.9368,0.97442
+Holstein bulls,pm2mb,247,0.10-0.20,±100 kb,100,3000,0.94072,0.97607
+Holstein bulls,pm2mb,247,0.10-0.20,±100 kb,100,10000,0.9408,0.9761
+Holstein bulls,pm2mb,247,0.20-0.50,itself,0,10,0,0.0051172
+Holstein bulls,pm2mb,247,0.20-0.50,itself,0,30,0,0.047762
+Holstein bulls,pm2mb,247,0.20-0.50,itself,0,100,0.031577,0.12286
+Holstein bulls,pm2mb,247,0.20-0.50,itself,0,300,0.059428,0.17661
+Holstein bulls,pm2mb,247,0.20-0.50,itself,0,1000,0.096041,0.25382
+Holstein bulls,pm2mb,247,0.20-0.50,itself,0,3000,0.20824,0.29981
+Holstein bulls,pm2mb,247,0.20-0.50,itself,0,10000,0.21392,0.30468
+Holstein bulls,pm2mb,247,0.20-0.50,±5 kb,5,10,0,0.080103
+Holstein bulls,pm2mb,247,0.20-0.50,±5 kb,5,30,0.00026733,0.33853
+Holstein bulls,pm2mb,247,0.20-0.50,±5 kb,5,100,0.17335,0.5326
+Holstein bulls,pm2mb,247,0.20-0.50,±5 kb,5,300,0.25354,0.60204
+Holstein bulls,pm2mb,247,0.20-0.50,±5 kb,5,1000,0.35144,0.66513
+Holstein bulls,pm2mb,247,0.20-0.50,±5 kb,5,3000,0.4539,0.69556
+Holstein bulls,pm2mb,247,0.20-0.50,±5 kb,5,10000,0.45656,0.6986
+Holstein bulls,pm2mb,247,0.20-0.50,±10 kb,10,10,0,0.11847
+Holstein bulls,pm2mb,247,0.20-0.50,±10 kb,10,30,0.0049457,0.46029
+Holstein bulls,pm2mb,247,0.20-0.50,±10 kb,10,100,0.33647,0.68242
+Holstein bulls,pm2mb,247,0.20-0.50,±10 kb,10,300,0.44445,0.74597
+Holstein bulls,pm2mb,247,0.20-0.50,±10 kb,10,1000,0.54818,0.79447
+Holstein bulls,pm2mb,247,0.20-0.50,±10 kb,10,3000,0.61893,0.8154
+Holstein bulls,pm2mb,247,0.20-0.50,±10 kb,10,10000,0.6205,0.81745
+Holstein bulls,pm2mb,247,0.20-0.50,±25 kb,25,10,0,0.17789
+Holstein bulls,pm2mb,247,0.20-0.50,±25 kb,25,30,0.045595,0.61524
+Holstein bulls,pm2mb,247,0.20-0.50,±25 kb,25,100,0.6331,0.84966
+Holstein bulls,pm2mb,247,0.20-0.50,±25 kb,25,300,0.73885,0.8954
+Holstein bulls,pm2mb,247,0.20-0.50,±25 kb,25,1000,0.81086,0.9223
+Holstein bulls,pm2mb,247,0.20-0.50,±25 kb,25,3000,0.84199,0.932
+Holstein bulls,pm2mb,247,0.20-0.50,±25 kb,25,10000,0.84334,0.93288
+Holstein bulls,pm2mb,247,0.20-0.50,±50 kb,50,10,0,0.22597
+Holstein bulls,pm2mb,247,0.20-0.50,±50 kb,50,30,0.11535,0.70802
+Holstein bulls,pm2mb,247,0.20-0.50,±50 kb,50,100,0.81643,0.93008
+Holstein bulls,pm2mb,247,0.20-0.50,±50 kb,50,300,0.89031,0.95912
+Holstein bulls,pm2mb,247,0.20-0.50,±50 kb,50,1000,0.92989,0.97274
+Holstein bulls,pm2mb,247,0.20-0.50,±50 kb,50,3000,0.93983,0.97674
+Holstein bulls,pm2mb,247,0.20-0.50,±50 kb,50,10000,0.94045,0.97707
+Holstein bulls,pm2mb,247,0.20-0.50,±100 kb,100,10,0,0.27785
+Holstein bulls,pm2mb,247,0.20-0.50,±100 kb,100,30,0.20968,0.77377
+Holstein bulls,pm2mb,247,0.20-0.50,±100 kb,100,100,0.92327,0.97118
+Holstein bulls,pm2mb,247,0.20-0.50,±100 kb,100,300,0.96212,0.98679
+Holstein bulls,pm2mb,247,0.20-0.50,±100 kb,100,1000,0.97881,0.99241
+Holstein bulls,pm2mb,247,0.20-0.50,±100 kb,100,3000,0.98269,0.99373
+Holstein bulls,pm2mb,247,0.20-0.50,±100 kb,100,10000,0.98266,0.99383
+Holstein bulls,pm1mb_same,247,all,itself,0,10,0,0.0080317
+Holstein bulls,pm1mb_same,247,all,itself,0,30,1.3868e-05,0.055989
+Holstein bulls,pm1mb_same,247,all,itself,0,100,0.03217,0.12612
+Holstein bulls,pm1mb_same,247,all,itself,0,300,0.062199,0.17415
+Holstein bulls,pm1mb_same,247,all,itself,0,1000,0.10252,0.22513
+Holstein bulls,pm1mb_same,247,all,itself,0,3000,0.1612,0.24882
+Holstein bulls,pm1mb_same,247,all,itself,0,10000,0.16364,0.25105
+Holstein bulls,pm1mb_same,247,all,±5 kb,5,10,0,0.092677
+Holstein bulls,pm1mb_same,247,all,±5 kb,5,30,0.0027662,0.31489
+Holstein bulls,pm1mb_same,247,all,±5 kb,5,100,0.14184,0.4725
+Holstein bulls,pm1mb_same,247,all,±5 kb,5,300,0.21733,0.53578
+Holstein bulls,pm1mb_same,247,all,±5 kb,5,1000,0.29609,0.58059
+Holstein bulls,pm1mb_same,247,all,±5 kb,5,3000,0.34898,0.59677
+Holstein bulls,pm1mb_same,247,all,±5 kb,5,10000,0.35059,0.59819
+Holstein bulls,pm1mb_same,247,all,±10 kb,10,10,0,0.13718
+Holstein bulls,pm1mb_same,247,all,±10 kb,10,30,0.015262,0.42801
+Holstein bulls,pm1mb_same,247,all,±10 kb,10,100,0.26845,0.6074
+Holstein bulls,pm1mb_same,247,all,±10 kb,10,300,0.36882,0.66807
+Holstein bulls,pm1mb_same,247,all,±10 kb,10,1000,0.45166,0.70439
+Holstein bulls,pm1mb_same,247,all,±10 kb,10,3000,0.48769,0.7158
+Holstein bulls,pm1mb_same,247,all,±10 kb,10,10000,0.48873,0.71676
+Holstein bulls,pm1mb_same,247,all,±25 kb,25,10,0,0.20982
+Holstein bulls,pm1mb_same,247,all,±25 kb,25,30,0.080454,0.58184
+Holstein bulls,pm1mb_same,247,all,±25 kb,25,100,0.51662,0.7729
+Holstein bulls,pm1mb_same,247,all,±25 kb,25,300,0.62556,0.82207
+Holstein bulls,pm1mb_same,247,all,±25 kb,25,1000,0.68767,0.84487
+Holstein bulls,pm1mb_same,247,all,±25 kb,25,3000,0.70443,0.85048
+Holstein bulls,pm1mb_same,247,all,±25 kb,25,10000,0.70516,0.85089
+Holstein bulls,pm1mb_same,247,all,±50 kb,50,10,0,0.27336
+Holstein bulls,pm1mb_same,247,all,±50 kb,50,30,0.17319,0.68343
+Holstein bulls,pm1mb_same,247,all,±50 kb,50,100,0.69436,0.86584
+Holstein bulls,pm1mb_same,247,all,±50 kb,50,300,0.78606,0.90256
+Holstein bulls,pm1mb_same,247,all,±50 kb,50,1000,0.82442,0.9162
+Holstein bulls,pm1mb_same,247,all,±50 kb,50,3000,0.83036,0.91876
+Holstein bulls,pm1mb_same,247,all,±50 kb,50,10000,0.83065,0.91892
+Holstein bulls,pm1mb_same,247,all,±100 kb,100,10,0,0.34802
+Holstein bulls,pm1mb_same,247,all,±100 kb,100,30,0.29381,0.76409
+Holstein bulls,pm1mb_same,247,all,±100 kb,100,100,0.82045,0.92458
+Holstein bulls,pm1mb_same,247,all,±100 kb,100,300,0.8848,0.94958
+Holstein bulls,pm1mb_same,247,all,±100 kb,100,1000,0.90596,0.95703
+Holstein bulls,pm1mb_same,247,all,±100 kb,100,3000,0.90856,0.95804
+Holstein bulls,pm1mb_same,247,all,±100 kb,100,10000,0.90857,0.95809
+Holstein bulls,pm1mb_same,247,0.01-0.05,itself,0,10,0,0.01185
+Holstein bulls,pm1mb_same,247,0.01-0.05,itself,0,30,6.6588e-05,0.072455
+Holstein bulls,pm1mb_same,247,0.01-0.05,itself,0,100,0.040427,0.13548
+Holstein bulls,pm1mb_same,247,0.01-0.05,itself,0,300,0.074738,0.16047
+Holstein bulls,pm1mb_same,247,0.01-0.05,itself,0,1000,0.085908,0.16538
+Holstein bulls,pm1mb_same,247,0.01-0.05,itself,0,3000,0.085908,0.16543
+Holstein bulls,pm1mb_same,247,0.01-0.05,itself,0,10000,0.085908,0.16543
+Holstein bulls,pm1mb_same,247,0.01-0.05,±5 kb,5,10,0,0.085231
+Holstein bulls,pm1mb_same,247,0.01-0.05,±5 kb,5,30,0.0062076,0.27511
+Holstein bulls,pm1mb_same,247,0.01-0.05,±5 kb,5,100,0.11386,0.38852
+Holstein bulls,pm1mb_same,247,0.01-0.05,±5 kb,5,300,0.16959,0.42234
+Holstein bulls,pm1mb_same,247,0.01-0.05,±5 kb,5,1000,0.18192,0.42804
+Holstein bulls,pm1mb_same,247,0.01-0.05,±5 kb,5,3000,0.182,0.42809
+Holstein bulls,pm1mb_same,247,0.01-0.05,±5 kb,5,10000,0.182,0.42809
+Holstein bulls,pm1mb_same,247,0.01-0.05,±10 kb,10,10,0,0.12404
+Holstein bulls,pm1mb_same,247,0.01-0.05,±10 kb,10,30,0.024425,0.36907
+Holstein bulls,pm1mb_same,247,0.01-0.05,±10 kb,10,100,0.19553,0.49887
+Holstein bulls,pm1mb_same,247,0.01-0.05,±10 kb,10,300,0.26355,0.53429
+Holstein bulls,pm1mb_same,247,0.01-0.05,±10 kb,10,1000,0.27459,0.53993
+Holstein bulls,pm1mb_same,247,0.01-0.05,±10 kb,10,3000,0.27482,0.53998
+Holstein bulls,pm1mb_same,247,0.01-0.05,±10 kb,10,10000,0.27492,0.53998
+Holstein bulls,pm1mb_same,247,0.01-0.05,±25 kb,25,10,0,0.18998
+Holstein bulls,pm1mb_same,247,0.01-0.05,±25 kb,25,30,0.085604,0.50913
+Holstein bulls,pm1mb_same,247,0.01-0.05,±25 kb,25,100,0.36515,0.65434
+Holstein bulls,pm1mb_same,247,0.01-0.05,±25 kb,25,300,0.44703,0.68858
+Holstein bulls,pm1mb_same,247,0.01-0.05,±25 kb,25,1000,0.45823,0.6936
+Holstein bulls,pm1mb_same,247,0.01-0.05,±25 kb,25,3000,0.45872,0.69364
+Holstein bulls,pm1mb_same,247,0.01-0.05,±25 kb,25,10000,0.45864,0.69363
+Holstein bulls,pm1mb_same,247,0.01-0.05,±50 kb,50,10,0,0.25124
+Holstein bulls,pm1mb_same,247,0.01-0.05,±50 kb,50,30,0.16908,0.61509
+Holstein bulls,pm1mb_same,247,0.01-0.05,±50 kb,50,100,0.52506,0.7628
+Holstein bulls,pm1mb_same,247,0.01-0.05,±50 kb,50,300,0.60528,0.79371
+Holstein bulls,pm1mb_same,247,0.01-0.05,±50 kb,50,1000,0.61505,0.79794
+Holstein bulls,pm1mb_same,247,0.01-0.05,±50 kb,50,3000,0.61529,0.79797
+Holstein bulls,pm1mb_same,247,0.01-0.05,±50 kb,50,10000,0.61529,0.79797
+Holstein bulls,pm1mb_same,247,0.01-0.05,±100 kb,100,10,0,0.32581
+Holstein bulls,pm1mb_same,247,0.01-0.05,±100 kb,100,30,0.27312,0.70858
+Holstein bulls,pm1mb_same,247,0.01-0.05,±100 kb,100,100,0.66868,0.84748
+Holstein bulls,pm1mb_same,247,0.01-0.05,±100 kb,100,300,0.73982,0.87308
+Holstein bulls,pm1mb_same,247,0.01-0.05,±100 kb,100,1000,0.74709,0.87634
+Holstein bulls,pm1mb_same,247,0.01-0.05,±100 kb,100,3000,0.74717,0.87636
+Holstein bulls,pm1mb_same,247,0.01-0.05,±100 kb,100,10000,0.74717,0.87636
+Holstein bulls,pm1mb_same,247,0.05-0.10,itself,0,10,0,0.0080084
+Holstein bulls,pm1mb_same,247,0.05-0.10,itself,0,30,0,0.054058
+Holstein bulls,pm1mb_same,247,0.05-0.10,itself,0,100,0.026708,0.12521
+Holstein bulls,pm1mb_same,247,0.05-0.10,itself,0,300,0.059728,0.17671
+Holstein bulls,pm1mb_same,247,0.05-0.10,itself,0,1000,0.1206,0.20555
+Holstein bulls,pm1mb_same,247,0.05-0.10,itself,0,3000,0.12223,0.20771
+Holstein bulls,pm1mb_same,247,0.05-0.10,itself,0,10000,0.12223,0.20772
+Holstein bulls,pm1mb_same,247,0.05-0.10,±5 kb,5,10,0,0.081339
+Holstein bulls,pm1mb_same,247,0.05-0.10,±5 kb,5,30,0.0026103,0.26863
+Holstein bulls,pm1mb_same,247,0.05-0.10,±5 kb,5,100,0.1002,0.41471
+Holstein bulls,pm1mb_same,247,0.05-0.10,±5 kb,5,300,0.17992,0.4848
+Holstein bulls,pm1mb_same,247,0.05-0.10,±5 kb,5,1000,0.25791,0.51628
+Holstein bulls,pm1mb_same,247,0.05-0.10,±5 kb,5,3000,0.25946,0.51835
+Holstein bulls,pm1mb_same,247,0.05-0.10,±5 kb,5,10000,0.25954,0.51836
+Holstein bulls,pm1mb_same,247,0.05-0.10,±10 kb,10,10,0,0.1215
+Holstein bulls,pm1mb_same,247,0.05-0.10,±10 kb,10,30,0.013216,0.36874
+Holstein bulls,pm1mb_same,247,0.05-0.10,±10 kb,10,100,0.1895,0.53708
+Holstein bulls,pm1mb_same,247,0.05-0.10,±10 kb,10,300,0.29583,0.60797
+Holstein bulls,pm1mb_same,247,0.05-0.10,±10 kb,10,1000,0.3726,0.63715
+Holstein bulls,pm1mb_same,247,0.05-0.10,±10 kb,10,3000,0.37444,0.63896
+Holstein bulls,pm1mb_same,247,0.05-0.10,±10 kb,10,10000,0.37457,0.63897
+Holstein bulls,pm1mb_same,247,0.05-0.10,±25 kb,25,10,0,0.18938
+Holstein bulls,pm1mb_same,247,0.05-0.10,±25 kb,25,30,0.065539,0.5147
+Holstein bulls,pm1mb_same,247,0.05-0.10,±25 kb,25,100,0.39915,0.70356
+Holstein bulls,pm1mb_same,247,0.05-0.10,±25 kb,25,300,0.53399,0.76901
+Holstein bulls,pm1mb_same,247,0.05-0.10,±25 kb,25,1000,0.59971,0.79266
+Holstein bulls,pm1mb_same,247,0.05-0.10,±25 kb,25,3000,0.60127,0.79401
+Holstein bulls,pm1mb_same,247,0.05-0.10,±25 kb,25,10000,0.60134,0.79402
+Holstein bulls,pm1mb_same,247,0.05-0.10,±50 kb,50,10,0,0.25131
+Holstein bulls,pm1mb_same,247,0.05-0.10,±50 kb,50,30,0.13482,0.61918
+Holstein bulls,pm1mb_same,247,0.05-0.10,±50 kb,50,100,0.57062,0.80823
+Holstein bulls,pm1mb_same,247,0.05-0.10,±50 kb,50,300,0.70463,0.86406
+Holstein bulls,pm1mb_same,247,0.05-0.10,±50 kb,50,1000,0.75545,0.88219
+Holstein bulls,pm1mb_same,247,0.05-0.10,±50 kb,50,3000,0.75658,0.88315
+Holstein bulls,pm1mb_same,247,0.05-0.10,±50 kb,50,10000,0.7566,0.88315
+Holstein bulls,pm1mb_same,247,0.05-0.10,±100 kb,100,10,0,0.32678
+Holstein bulls,pm1mb_same,247,0.05-0.10,±100 kb,100,30,0.23154,0.70923
+Holstein bulls,pm1mb_same,247,0.05-0.10,±100 kb,100,100,0.71727,0.88305
+Holstein bulls,pm1mb_same,247,0.05-0.10,±100 kb,100,300,0.8302,0.92664
+Holstein bulls,pm1mb_same,247,0.05-0.10,±100 kb,100,1000,0.86597,0.93951
+Holstein bulls,pm1mb_same,247,0.05-0.10,±100 kb,100,3000,0.86685,0.94014
+Holstein bulls,pm1mb_same,247,0.05-0.10,±100 kb,100,10000,0.86687,0.94014
+Holstein bulls,pm1mb_same,247,0.10-0.20,itself,0,10,0,0.007121
+Holstein bulls,pm1mb_same,247,0.10-0.20,itself,0,30,0,0.051233
+Holstein bulls,pm1mb_same,247,0.10-0.20,itself,0,100,0.027601,0.12387
+Holstein bulls,pm1mb_same,247,0.10-0.20,itself,0,300,0.056855,0.18102
+Holstein bulls,pm1mb_same,247,0.10-0.20,itself,0,1000,0.11996,0.23737
+Holstein bulls,pm1mb_same,247,0.10-0.20,itself,0,3000,0.16242,0.25159
+Holstein bulls,pm1mb_same,247,0.10-0.20,itself,0,10000,0.16242,0.25195
+Holstein bulls,pm1mb_same,247,0.10-0.20,±5 kb,5,10,0,0.08877
+Holstein bulls,pm1mb_same,247,0.10-0.20,±5 kb,5,30,0.002335,0.30225
+Holstein bulls,pm1mb_same,247,0.10-0.20,±5 kb,5,100,0.12927,0.46675
+Holstein bulls,pm1mb_same,247,0.10-0.20,±5 kb,5,300,0.21263,0.54287
+Holstein bulls,pm1mb_same,247,0.10-0.20,±5 kb,5,1000,0.32108,0.59698
+Holstein bulls,pm1mb_same,247,0.10-0.20,±5 kb,5,3000,0.35488,0.6087
+Holstein bulls,pm1mb_same,247,0.10-0.20,±5 kb,5,10000,0.35579,0.60898
+Holstein bulls,pm1mb_same,247,0.10-0.20,±10 kb,10,10,0,0.1321
+Holstein bulls,pm1mb_same,247,0.10-0.20,±10 kb,10,30,0.012342,0.41374
+Holstein bulls,pm1mb_same,247,0.10-0.20,±10 kb,10,100,0.24996,0.60306
+Holstein bulls,pm1mb_same,247,0.10-0.20,±10 kb,10,300,0.36312,0.67702
+Holstein bulls,pm1mb_same,247,0.10-0.20,±10 kb,10,1000,0.47444,0.72298
+Holstein bulls,pm1mb_same,247,0.10-0.20,±10 kb,10,3000,0.49888,0.73212
+Holstein bulls,pm1mb_same,247,0.10-0.20,±10 kb,10,10000,0.49943,0.73234
+Holstein bulls,pm1mb_same,247,0.10-0.20,±25 kb,25,10,0,0.20378
+Holstein bulls,pm1mb_same,247,0.10-0.20,±25 kb,25,30,0.07238,0.56833
+Holstein bulls,pm1mb_same,247,0.10-0.20,±25 kb,25,100,0.50024,0.77381
+Holstein bulls,pm1mb_same,247,0.10-0.20,±25 kb,25,300,0.62611,0.83557
+Holstein bulls,pm1mb_same,247,0.10-0.20,±25 kb,25,1000,0.71525,0.86702
+Holstein bulls,pm1mb_same,247,0.10-0.20,±25 kb,25,3000,0.7277,0.87255
+Holstein bulls,pm1mb_same,247,0.10-0.20,±25 kb,25,10000,0.72824,0.87267
+Holstein bulls,pm1mb_same,247,0.10-0.20,±50 kb,50,10,0,0.26664
+Holstein bulls,pm1mb_same,247,0.10-0.20,±50 kb,50,30,0.15609,0.67068
+Holstein bulls,pm1mb_same,247,0.10-0.20,±50 kb,50,100,0.68545,0.86993
+Holstein bulls,pm1mb_same,247,0.10-0.20,±50 kb,50,300,0.80039,0.91731
+Holstein bulls,pm1mb_same,247,0.10-0.20,±50 kb,50,1000,0.85628,0.93755
+Holstein bulls,pm1mb_same,247,0.10-0.20,±50 kb,50,3000,0.86298,0.94069
+Holstein bulls,pm1mb_same,247,0.10-0.20,±50 kb,50,10000,0.86298,0.94075
+Holstein bulls,pm1mb_same,247,0.10-0.20,±100 kb,100,10,0,0.34143
+Holstein bulls,pm1mb_same,247,0.10-0.20,±100 kb,100,30,0.26288,0.75274
+Holstein bulls,pm1mb_same,247,0.10-0.20,±100 kb,100,100,0.81872,0.92932
+Holstein bulls,pm1mb_same,247,0.10-0.20,±100 kb,100,300,0.90338,0.96244
+Holstein bulls,pm1mb_same,247,0.10-0.20,±100 kb,100,1000,0.93688,0.97448
+Holstein bulls,pm1mb_same,247,0.10-0.20,±100 kb,100,3000,0.9408,0.97614
+Holstein bulls,pm1mb_same,247,0.10-0.20,±100 kb,100,10000,0.94096,0.97617
+Holstein bulls,pm1mb_same,247,0.20-0.50,itself,0,10,0,0.0066675
+Holstein bulls,pm1mb_same,247,0.20-0.50,itself,0,30,0,0.051075
+Holstein bulls,pm1mb_same,247,0.20-0.50,itself,0,100,0.03215,0.12306
+Holstein bulls,pm1mb_same,247,0.20-0.50,itself,0,300,0.059561,0.17661
+Holstein bulls,pm1mb_same,247,0.20-0.50,itself,0,1000,0.096531,0.25383
+Holstein bulls,pm1mb_same,247,0.20-0.50,itself,0,3000,0.20845,0.29984
+Holstein bulls,pm1mb_same,247,0.20-0.50,itself,0,10000,0.21392,0.30469
+Holstein bulls,pm1mb_same,247,0.20-0.50,±5 kb,5,10,0,0.1016
+Holstein bulls,pm1mb_same,247,0.20-0.50,±5 kb,5,30,0.0014035,0.35419
+Holstein bulls,pm1mb_same,247,0.20-0.50,±5 kb,5,100,0.17408,0.53305
+Holstein bulls,pm1mb_same,247,0.20-0.50,±5 kb,5,300,0.25388,0.60208
+Holstein bulls,pm1mb_same,247,0.20-0.50,±5 kb,5,1000,0.35046,0.66526
+Holstein bulls,pm1mb_same,247,0.20-0.50,±5 kb,5,3000,0.45332,0.69556
+Holstein bulls,pm1mb_same,247,0.20-0.50,±5 kb,5,10000,0.45648,0.69862
+Holstein bulls,pm1mb_same,247,0.20-0.50,±10 kb,10,10,0,0.15069
+Holstein bulls,pm1mb_same,247,0.20-0.50,±10 kb,10,30,0.012966,0.48121
+Holstein bulls,pm1mb_same,247,0.20-0.50,±10 kb,10,100,0.33647,0.68286
+Holstein bulls,pm1mb_same,247,0.20-0.50,±10 kb,10,300,0.44423,0.74599
+Holstein bulls,pm1mb_same,247,0.20-0.50,±10 kb,10,1000,0.54966,0.79457
+Holstein bulls,pm1mb_same,247,0.20-0.50,±10 kb,10,3000,0.61875,0.81544
+Holstein bulls,pm1mb_same,247,0.20-0.50,±10 kb,10,10000,0.62075,0.81748
+Holstein bulls,pm1mb_same,247,0.20-0.50,±25 kb,25,10,0,0.22844
+Holstein bulls,pm1mb_same,247,0.20-0.50,±25 kb,25,30,0.086535,0.64368
+Holstein bulls,pm1mb_same,247,0.20-0.50,±25 kb,25,100,0.63285,0.85034
+Holstein bulls,pm1mb_same,247,0.20-0.50,±25 kb,25,300,0.73838,0.89551
+Holstein bulls,pm1mb_same,247,0.20-0.50,±25 kb,25,1000,0.81086,0.92243
+Holstein bulls,pm1mb_same,247,0.20-0.50,±25 kb,25,3000,0.8421,0.93204
+Holstein bulls,pm1mb_same,247,0.20-0.50,±25 kb,25,10000,0.8435,0.93291
+Holstein bulls,pm1mb_same,247,0.20-0.50,±50 kb,50,10,0,0.29387
+Holstein bulls,pm1mb_same,247,0.20-0.50,±50 kb,50,30,0.19528,0.74195
+Holstein bulls,pm1mb_same,247,0.20-0.50,±50 kb,50,100,0.81757,0.93079
+Holstein bulls,pm1mb_same,247,0.20-0.50,±50 kb,50,300,0.8904,0.95921
+Holstein bulls,pm1mb_same,247,0.20-0.50,±50 kb,50,1000,0.93014,0.97279
+Holstein bulls,pm1mb_same,247,0.20-0.50,±50 kb,50,3000,0.93997,0.97679
+Holstein bulls,pm1mb_same,247,0.20-0.50,±50 kb,50,10000,0.94061,0.97712
+Holstein bulls,pm1mb_same,247,0.20-0.50,±100 kb,100,10,0,0.36826
+Holstein bulls,pm1mb_same,247,0.20-0.50,±100 kb,100,30,0.33766,0.81294
+Holstein bulls,pm1mb_same,247,0.20-0.50,±100 kb,100,100,0.92556,0.97191
+Holstein bulls,pm1mb_same,247,0.20-0.50,±100 kb,100,300,0.9618,0.98692
+Holstein bulls,pm1mb_same,247,0.20-0.50,±100 kb,100,1000,0.97914,0.99249
+Holstein bulls,pm1mb_same,247,0.20-0.50,±100 kb,100,3000,0.98286,0.99379
+Holstein bulls,pm1mb_same,247,0.20-0.50,±100 kb,100,10000,0.98282,0.99389

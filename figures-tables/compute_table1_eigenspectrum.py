@@ -13,12 +13,12 @@ Outputs (all CSV, in tables/):
       (N=100,000 for Ne=20 and 50; N=200,000 for Ne=100) so that the
       spectrum is well-resolved.
 
-  tableS6_eig98.csv                  [Supp]
+  tableS3_eig98.csv                  [Supp]
       Same long-form layout, Me = number of top eigenvalues capturing
       98% of total spectral mass.  Adds an 'EIG98_over_4NeL' column
       showing the ratio against the theoretical Me.
 
-  tableS7_eig99.csv                  [Supp]
+  tableS4_eig99.csv                  [Supp]
       Same as above with 99% mass cutoff.
 
 Usage:
@@ -151,10 +151,10 @@ def main(eigen_dir, out_dir):
     for rows, fname, label in [
         (rows_main, 'table1_eigenspectrum.csv',
          'Main Table 1 (Me = 4*Ne*L, long form)'),
-        (rows_e98,  'tableS6_eig98.csv',
-         'Supp Table S6 (Me = EIG_98%, long form)'),
-        (rows_e99,  'tableS7_eig99.csv',
-         'Supp Table S7 (Me = EIG_99%, long form)'),
+        (rows_e98,  'tableS3_eig98.csv',
+         'Supp Table S3 (Me = EIG_98%, long form)'),
+        (rows_e99,  'tableS4_eig99.csv',
+         'Supp Table S4 (Me = EIG_99%, long form)'),
     ]:
         df   = pd.DataFrame(rows)
         path = os.path.join(out_dir, fname)

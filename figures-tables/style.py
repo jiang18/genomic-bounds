@@ -108,7 +108,7 @@ def clean_axes(ax):
 
 
 # ---------------------------------------------------------------------------
-# Panel label helper  (A), (B), (C) ...
+# Panel label helper  (a), (b), (c) ...
 # ---------------------------------------------------------------------------
 def panel_label(ax, label, x=-0.18, y=1.05, fontsize=8, fontweight='bold'):
     ax.text(x, y, label, transform=ax.transAxes,
