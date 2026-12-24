@@ -1,4 +1,4 @@
-population,run,maf_class,window,window_kb,lambda,share_localized
+population,run,maf_class,window,window_kb,eta,share_localized
 Duroc,main,all,itself,0,1,0
 Duroc,main,all,itself,0,1.3335,0
 Duroc,main,all,itself,0,1.7783,0

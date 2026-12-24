@@ -2,7 +2,7 @@
 
 Scripts and archived results for the fine-mapping analyses (main text Sections 2.6, 3.5, and 4.5; Supplementary Note Sections S11-S18): Figure 6, Table 3, Supplementary Figure 3, and Supplementary Tables 9-12.
 
-**Notation.** The code and the column names were written before the notation of the paper was final. `lambda` in the code is the NCP $\eta$ in the paper (so `lambda_star` is $\eta^*(X)$), and `k*` or `kstar` is $\kappa^*(X)$.
+**Notation.** In the code, `eta` is the NCP $\eta$, `eta_star` is $\eta^{\ast}(X)$, and `kappa_star` is $\kappa^{\ast}(X)$.
 
 ## Layout
 

@@ -1,4 +1,4 @@
-population,run,n,maf_class,window,window_kb,lambda,share_localized,mean_PX
+population,run,n,maf_class,window,window_kb,eta,share_localized,mean_PX
 Duroc,main,191,all,itself,0,10,0,0.0027763
 Duroc,main,191,all,itself,0,30,0.00025893,0.026636
 Duroc,main,191,all,itself,0,100,0.011437,0.16007

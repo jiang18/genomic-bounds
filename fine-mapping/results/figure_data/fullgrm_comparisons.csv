@@ -1,4 +1,4 @@
-sample,comparison,h2,maf_class,window,lambda_star_num,lambda_star_den,ratio,ratio_ci_lo,ratio_ci_hi,share30_num,share30_den,share30_diff
+sample,comparison,h2,maf_class,window,eta_star_num,eta_star_den,ratio,ratio_ci_lo,ratio_ci_hi,share30_num,share30_den,share30_diff
 Duroc,approximation,0.1,all,itself,888.23,998.33,0.88972,0.88305,0.89402,0.00023913,0.00023913,0
 Duroc,net,0.1,all,itself,888.23,998.7,0.88939,0.87373,0.89983,0.00023913,0.00025893,-1.9803e-05
 Duroc,approximation,0.3,all,itself,794.21,998.33,0.79554,0.78847,0.80093,0.00025112,0.00023913,1.199e-05

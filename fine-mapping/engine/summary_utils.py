@@ -1,9 +1,9 @@
-"""Shared functions of the summary scripts (lambda* and k* tables, MAF-weighted quantiles)."""
+"""Shared functions of the summary scripts (eta* and kappa* tables, MAF-weighted quantiles)."""
 import os
 import sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from finemap_summary import lam_at  # noqa: E402
+from finemap_summary import eta_at  # noqa: E402
 
 CL = ["0.01-0.05", "0.05-0.10", "0.10-0.20", "0.20-0.50"]
 GROUPS = ["all"] + CL
@@ -12,10 +12,10 @@ WIN = [wlab(x) for x in (0, 5e3, 1e4, 2.5e4, 5e4, 1e5)]
 
 
 def star_table(P, grid, cls, w, xs, rng, boot=200, grid_max=1e4, p=0.9, ref=30.0):
-    """lambda* (or k*) per MAF group (all = class-weighted with w, then the 4 classes) and window.
+    """eta* (or kappa*) per MAF group (all = class-weighted with w, then the 4 classes) and window.
     star = grid value at which the share with E[P_X] >= p reaches 0.5 (log-linear interpolation; inf = not reached);
     CI = 2.5/97.5 percentiles of `boot` resamples of causal variants within MAF class (NaN when > 2.5% of the
-    resamples do not reach 0.5); ceiling = 1 - share at grid_max; share_ref = share at grid value `ref` (log-linear).
+    resamples do not reach 0.5); ceiling = share at grid_max; share_ref = share at grid value `ref` (log-linear).
     Returns (rows, shares) with shares[g, grid, window] on the kept grid."""
     keep = grid <= grid_max * (1 + 1e-9)
     B, grid = P[:, keep, :] >= p, grid[keep]
@@ -30,7 +30,7 @@ def star_table(P, grid, cls, w, xs, rng, boot=200, grid_max=1e4, p=0.9, ref=30.0
     bt = np.full((boot, 5, nx), np.nan)
     for b in range(boot):
         sb = shares([rng.choice(i, len(i)) for i in idx])
-        bt[b] = [[lam_at(grid, sb[g, :, x], 0.5) for x in range(nx)] for g in range(5)]
+        bt[b] = [[eta_at(grid, sb[g, :, x], 0.5) for x in range(nx)] for g in range(5)]
     rows = []
     for g, gname in enumerate(GROUPS):
         for x in range(nx):
@@ -38,7 +38,7 @@ def star_table(P, grid, cls, w, xs, rng, boot=200, grid_max=1e4, p=0.9, ref=30.0
             fin = np.isfinite(bb)
             lo, hi = np.percentile(bb[fin], [2.5, 97.5]) if fin.mean() >= 0.975 else (np.nan, np.nan)
             rows.append({"maf_class": gname, "window": wlab(xs[x]), "window_kb": int(xs[x]) // 1000,
-                         "star": lam_at(grid, s[g, :, x], 0.5), "ci_lo": lo, "ci_hi": hi, "ceiling": 1 - s[g, -1, x],
+                         "star": eta_at(grid, s[g, :, x], 0.5), "ci_lo": lo, "ci_hi": hi, "ceiling": s[g, -1, x],
                          "share_ref": float(np.interp(np.log(ref), np.log(grid), s[g, :, x])),
                          "n_causal": len(cls) if g == 0 else len(idx[g - 1])})
     return rows, s, grid

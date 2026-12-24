@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Fine-mapping simulation under the idealized single-effect bound, for a fixed list of causal variants (Section S17.1).
-The engine is finemap_sim.work itself (imported, unchanged); only the causal selection differs: causal variants come
+The engine is finemap_sim.work; causal variants come
 from results/causal/<POP>.npz and are located in the bed by variant ID (position checked), so the
-same list works for subsets of individuals and for the +-2 Mb candidate region. lambda grid 1..1e4, 8 per decade.
-Output: npz in the finemap_sim.py format (P, K, ncand, chr, pos, maf, cls, lams, xs, kx, kt, class_share, ...), with
+same list works for subsets of individuals and for the +-2 Mb candidate region. eta grid 1..1e4, 8 per decade.
+Output: npz in the finemap_sim.py format (P, K, ncand, chr, pos, maf, cls, etas, xs, kx, kt, class_share, ...), with
 maf = MAF in this bed, idx = bed row within the chromosome, cls = the MAF-class label.
 Usage: simulate_idealized.py --bed-pattern 'dir/POP_chr{c}' --chroms 1-18 --causal causal/POP.npz --causal-tsv causal/POP.tsv.gz
                       --out out.npz [--window 1000000] [--min-end-dist 1000000] [--procs 100] [--seed S]
@@ -20,7 +20,7 @@ import pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import finemap_sim as F  # noqa: E402
 
-F.LAMS = 10 ** np.arange(0, 4.00001, 1 / 8)
+F.ETAS = 10 ** np.arange(0, 4.00001, 1 / 8)
 
 
 def main():
@@ -74,7 +74,7 @@ def main():
     m = pd.concat(meta, ignore_index=True)
     np.savez_compressed(a.out, P=np.concatenate(res_p), K=np.concatenate(res_k), ncand=np.concatenate(res_n),
                         chr=m["chr"].to_numpy(), idx=m["idx"].to_numpy(), pos=m["pos"].to_numpy(), maf=m["maf"].to_numpy(), cls=m["cls"].to_numpy(),
-                        id=m["id"].to_numpy().astype(str), lams=F.LAMS, xs=F.XS, kx=F.KX, kt=F.KT, class_share=share,
+                        id=m["id"].to_numpy().astype(str), etas=F.ETAS, xs=F.XS, kx=F.KX, kt=F.KT, class_share=share,
                         reps=a.reps, window=a.window, seed=a.seed, n_dropped_absent=drop["absent_or_maf"],
                         n_dropped_end=drop["end_dist"])
     print(f"done: {len(m):,} causal variants; dropped {drop}; {time.time() - t00:.0f}s", flush=True)

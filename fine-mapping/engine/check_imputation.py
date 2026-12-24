@@ -4,7 +4,7 @@ For the sampled causal variants on BTA25, count candidates (variant-set members 
 distance >= 5 kb (the engine's K count), once with the Beagle-filled genotypes (variant-set bed) and once with the
 observed GQ >= 20 genotypes only (cattle/pgen/gq20.chr25, same 247 bulls and variants), r2 pairwise-complete:
 computed over the bulls observed at both variants. Reports the share with such a proxy per MAF class and for all MAF.
-Outputs: results/figure_data/imputation_check.csv, imputation/c4_per_variant.tsv.gz
+Outputs: results/figure_data/imputation_check.csv, imputation/per_variant.tsv.gz
 """
 import os
 import sys
@@ -54,7 +54,7 @@ pv = pd.DataFrame(rows)
 # check: the filled count equals the count stored by the simulation (K[:, kx = 5 kb, kt = 0.999])
 eng = z["K"][c25][:, 0, 3]
 pv["n_engine"] = eng
-pv.to_csv(f"{R}/imputation/c4_per_variant.tsv.gz", sep="\t", index=False)
+pv.to_csv(f"{R}/imputation/per_variant.tsv.gz", sep="\t", index=False)
 out = []
 for gs, col in [("filled", "n_filled"), ("observed", "n_observed")]:
     has = pv[col].to_numpy() >= 1

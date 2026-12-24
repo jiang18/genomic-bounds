@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Summaries of finemap_sim.py output.
 
-Mean expected P_X(lambda) over causal variants (genome-wide: MAF classes weighted by their share of variants;
-also per MAF class), the lambda at which the mean curve reaches 0.5 and 0.95 (log-linear interpolation), the share
-of causal variants whose expected P_X reaches 0.95 at each lambda, and strong-partner counts.
+Mean expected P_X(eta) over causal variants (genome-wide: MAF classes weighted by their share of variants;
+also per MAF class), the eta at which the mean curve reaches 0.5 and 0.95 (log-linear interpolation), the share
+of causal variants whose expected P_X reaches 0.95 at each eta, and strong-partner counts.
 Usage: finemap_summary.py --out <prefix> label=file.npz [...]
 """
 import argparse
@@ -19,14 +19,14 @@ COL = ["#0b0b0b", "#2a78d6", "#8a5cc2", "#eb6834", "#1baf7a", "#4a3aa7"]
 plt.rcParams.update({"axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#8a8a86", "font.size": 9})
 
 
-def lam_at(lams, y, target):
-    """Smallest lambda at which y(lambda) reaches target (log-linear interpolation); inf if never."""
+def eta_at(etas, y, target):
+    """Smallest eta at which y(eta) reaches target (log-linear interpolation); inf if never."""
     k = np.argmax(y >= target)
     if y[k] < target:
         return np.inf
     if k == 0:
-        return lams[0]
-    x0, x1, y0, y1 = np.log(lams[k - 1]), np.log(lams[k]), y[k - 1], y[k]
+        return etas[0]
+    x0, x1, y0, y1 = np.log(etas[k - 1]), np.log(etas[k]), y[k - 1], y[k]
     return float(np.exp(x0 + (target - y0) * (x1 - x0) / (y1 - y0)))
 
 
@@ -45,22 +45,22 @@ def main():
     for spec in a.inputs:
         lab, f = spec.split("=", 1)
         z = load(f); runs.append((lab, z))
-        P, cls, lams, xs, w = z["P"], z["cls"], z["lams"], z["xs"], z["class_share"]
+        P, cls, etas, xs, w = z["P"], z["cls"], z["etas"], z["xs"], z["class_share"]
         groups = [("all (weighted)", None)] + [(CLS[c], c) for c in range(4)]
         for gname, c in groups:
             if c is None:
-                mean = sum(w[k] * P[cls == k].mean(axis=0) for k in range(4))          # lambda x X
+                mean = sum(w[k] * P[cls == k].mean(axis=0) for k in range(4))          # eta x X
                 frac95 = sum(w[k] * (P[cls == k] >= 0.95).mean(axis=0) for k in range(4))
             else:
                 mean = P[cls == c].mean(axis=0); frac95 = (P[cls == c] >= 0.95).mean(axis=0)
             for xi, x in enumerate(xs):
                 thr_rows.append({"population": lab, "MAF": gname, "window": XLAB[int(x)],
-                                 "lambda_P0.5": lam_at(lams, mean[:, xi], 0.5), "lambda_P0.95": lam_at(lams, mean[:, xi], 0.95),
-                                 "P_at_max_lambda": float(mean[-1, xi]),
-                                 "lambda_half_of_causal_reach_0.95": lam_at(lams, frac95[:, xi], 0.5),
-                                 "lambda_90pct_of_causal_reach_0.95": lam_at(lams, frac95[:, xi], 0.9)})
-                for li, lam in enumerate(lams):
-                    curve_rows.append({"population": lab, "MAF": gname, "window": XLAB[int(x)], "lambda": lam,
+                                 "eta_P0.5": eta_at(etas, mean[:, xi], 0.5), "eta_P0.95": eta_at(etas, mean[:, xi], 0.95),
+                                 "P_at_max_eta": float(mean[-1, xi]),
+                                 "eta_half_of_causal_reach_0.95": eta_at(etas, frac95[:, xi], 0.5),
+                                 "eta_90pct_of_causal_reach_0.95": eta_at(etas, frac95[:, xi], 0.9)})
+                for li, eta in enumerate(etas):
+                    curve_rows.append({"population": lab, "MAF": gname, "window": XLAB[int(x)], "eta": eta,
                                        "mean_P": mean[li, xi], "share_causal_P>=0.95": frac95[li, xi]})
         K = z["K"]
         for a_, x in enumerate(z["kx"]):
@@ -74,13 +74,13 @@ def main():
     thr = pd.DataFrame(thr_rows); thr.to_csv(f"{a.out}.thresholds.tsv", sep="\t", index=False, float_format="%.4g")
     pd.DataFrame(curve_rows).to_csv(f"{a.out}.curves.tsv", sep="\t", index=False, float_format="%.5g")
     kt = pd.DataFrame(k_rows); kt.to_csv(f"{a.out}.partners.tsv", sep="\t", index=False, float_format="%.4g")
-    # figure: mean P_X(lambda) per population (genome-wide weighted), one panel per population
+    # figure: mean P_X(eta) per population (genome-wide weighted), one panel per population
     fig, axs = plt.subplots(1, len(runs), figsize=(5.2 * len(runs), 4.2), sharey=True, squeeze=False)
     for ax, (lab, z) in zip(axs[0], runs):
-        P, cls, lams, xs, w = z["P"], z["cls"], z["lams"], z["xs"], z["class_share"]
+        P, cls, etas, xs, w = z["P"], z["cls"], z["etas"], z["xs"], z["class_share"]
         mean = sum(w[k] * P[cls == k].mean(axis=0) for k in range(4))
         for xi, x in enumerate(xs):
-            ax.plot(lams, mean[:, xi], lw=2, color=COL[xi], label=XLAB[int(x)])
+            ax.plot(etas, mean[:, xi], lw=2, color=COL[xi], label=XLAB[int(x)])
         for h in (0.5, 0.95):
             ax.axhline(h, color="#d6d6d2", lw=0.8, zorder=0)
         ax.set_xscale("log"); ax.set_ylim(0, 1.02); ax.set_xlabel("λ = Nβ²"); ax.set_title(lab, fontsize=9.5)

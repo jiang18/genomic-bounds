@@ -11,10 +11,10 @@ beyond D, chance correlations in the reference panel outweigh genuine LD). With 
 u_C = G_C (sum_s g_s alpha_s) / n (prefix sums over position-sorted background variants; R is never formed).
 Large-N limit: LOCO z_l is proportional to b_l = beta * r_li + u_l, so the single-effect posterior concentrates on
 argmax_l |b_l|; exact ties (identical proxies) share the mass equally, as the posterior does in finemap_sim.py.
-Effect scale: beta^2 = k * v_i, with v_i the background variance at the causal variant (mean of u_i^2 over replicates).
-P_X(k) = expected share of the posterior mass within +-X of i, for X in XS and k on a grid (1e-1 .. 1e4, 8 per decade).
-Saved with the finemap_sim.py keys (P, cls, class_share, xs, ncand; the k grid as "lams") so that
-engine/summarize_loco.py gives k*(X) directly.
+Effect scale: beta^2 = kappa * v_i, with v_i the background variance at the causal variant (mean of u_i^2 over replicates).
+P_X(kappa) = expected share of the posterior mass within +-X of i, for X in XS and kappa on a grid (1e-1 .. 1e4, 8 per decade).
+Saved with the finemap_sim.py keys (P, cls, class_share, xs, ncand) and the kappa grid as "kappas", so that
+engine/summarize_loco.py gives kappa*(X) directly.
 Usage: simulate_loco_limit.py --sim-npz run.npz --bed-pattern 'dir/grp_chr{c}' --chroms 1-18 --out out.npz
                       --d-bg 10000000 [--m-bg 10000] [--reps 200] [--procs 60] [--seed 1]
 """
@@ -31,7 +31,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from finemap_sim import read_bed, standardize, XS  # noqa: E402
 from ldscore_windows import causal_rows  # noqa: E402
 
-KS = 10 ** np.arange(-1, 4.00001, 1 / 8)
+KAPPAS = 10 ** np.arange(-1, 4.00001, 1 / 8)
 WINDOW = 1000000
 G_CHR = POS_CHR = BG_POS = BG_PRE = None
 D_BG = None
@@ -40,7 +40,7 @@ D_BG = None
 def work(idxs):
     n = G_CHR.shape[1]
     reps = len(BG_POS)
-    out = np.zeros((len(idxs), len(KS), len(XS)), np.float32)
+    out = np.zeros((len(idxs), len(KAPPAS), len(XS)), np.float32)
     ncand = np.zeros(len(idxs), np.int32); vbg = np.zeros(len(idxs))
     for t, i in enumerate(idxs):
         p = POS_CHR[i]
@@ -62,8 +62,8 @@ def work(idxs):
         vbg[t] = v; ncand[t] = hi - lo
         if v <= 0:
             out[t] = np.nan; continue
-        for ki, k in enumerate(KS):
-            B = np.abs(np.float32(np.sqrt(k * v)) * r[:, None] + U)
+        for ki, kappa in enumerate(KAPPAS):
+            B = np.abs(np.float32(np.sqrt(kappa * v)) * r[:, None] + U)
             mx = B.max(axis=0)
             tie = B >= mx * np.float32(1 - 1e-6)            # exact ties among identical proxies
             ntie = tie.sum(axis=0)
@@ -100,7 +100,7 @@ def main():
     rng = np.random.default_rng(a.seed)
     alloc = rng.multinomial(a.m_bg, lens / lens.sum(), size=a.reps)          # reps x chromosomes
     seeds = rng.integers(1 << 31, size=len(chroms))
-    P = np.full((len(chrs), len(KS), len(XS)), np.nan, np.float32)
+    P = np.full((len(chrs), len(KAPPAS), len(XS)), np.nan, np.float32)
     ncand = np.zeros(len(chrs), np.int32); vbg = np.full(len(chrs), np.nan)
     for ci_, c in enumerate(chroms):
         rows = np.nonzero(chrs == c)[0]
@@ -138,7 +138,7 @@ def main():
               f"{time.time() - t0:.0f}s", flush=True)
     keep = ~np.isnan(P[:, 0, 0])
     np.savez_compressed(a.out, P=P[keep], src_row=np.nonzero(keep)[0], cls=z["cls"][keep], chr=chrs[keep], pos=poss[keep], maf=mafs[keep],
-                        class_share=z["class_share"], xs=XS, lams=KS, ncand=ncand[keep], v_bg=vbg[keep],
+                        class_share=z["class_share"], xs=XS, kappas=KAPPAS, ncand=ncand[keep], v_bg=vbg[keep],
                         m_bg=a.m_bg, d_bg=a.d_bg, reps=a.reps, window=WINDOW)
 
 

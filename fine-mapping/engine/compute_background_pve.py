@@ -1,6 +1,6 @@
 """Background PVE: rbar2_i = [1 + sum_{l != i}(r2adj_il - f)] / M_chr (Section S17.4); nothing is set to zero.
 Run from fine-mapping/ after exact_ld_scores.py. Outputs (results/background_pve/): rbar2_per_variant.csv.gz, rbar2_summary.csv,
-step1_check.csv (sampled scores vs scores with every variant), step2_baseline_by_maf.csv (baseline f by MAF class).
+sampled_scores_check.csv (sampled scores vs scores with every variant), baseline_by_maf.csv (baseline f by MAF class).
 loco_requirement.py then computes the LOCO effect-size requirement."""
 import sys
 sys.dont_write_bytecode = True; sys.path.insert(0, 'engine')
@@ -15,7 +15,6 @@ for pop, key in POPS:
     assert (z['pos'] == a['pos']).all() and (z['chr'] == a['chr']).all() and (z['cls'] == a['cls']).all()
     cls, w, n, ch = a['cls'], a['class_share'], int(z['n']), z['chr']; f = float(z['inter_r2adj'].mean())
     mc = z['m_chr']; M = mc.sum(); Mc = mc[ch - 1].astype(float); assert (mc == x['m']).all() and n == int(x['n'])
-    # Step 1
     near = z['l_adj_2Mb'] - f * (z['m_2Mb'] - 1); Mb, mb = z['M'][:, 1:], z['mean'][:, 1:]; assert (z['m_2Mb'] + Mb.sum(1) == Mc).all() and np.isfinite(mb).all()
     far = (Mb * (mb - f)).sum(1); rb, rb2 = (near + far) / Mc, near / Mc
     # exact: every variant on the chromosome
@@ -26,7 +25,7 @@ for pop, key in POPS:
     for lab, new, ref, c in [('400, whole chromosome', rb[s4], e4, cls[s4]), ('400, within 2 Mb', rb2[s4], e42, cls[s4]), ('all 50,000, whole chromosome', rb, ex, cls)]:
         u, v = wq(new, c, w, .5), wq(ref, c, w, .5)
         chk.append(dict(population=pop, comparison=lab, median_estimate=u, median_every_variant=v, diff_pct=100 * (u / v - 1), correlation=np.corrcoef(new, ref)[0, 1], share_le0_estimate=wshare(new <= 0, c, w), share_le0_every_variant=wshare(ref <= 0, c, w)))
-    # Step 2: exact mean r2adj of each class with every variant on the other chromosomes; SE deletes one chromosome at a time (from both sides)
+    # exact mean r2adj of each class with every variant on the other chromosomes; SE deletes one chromosome at a time (from both sides)
     nc = len(m); A = adj(S, m); A[np.arange(50000), ch - 1] = 0
     T = np.array([[A[(cls == k) & (ch == c + 1)].sum(0) for c in range(nc)] for k in range(4)]); cnt = np.array([[((cls == k) & (ch == c + 1)).sum() for c in range(nc)] for k in range(4)])
     N = cnt[:, :, None] * m[None, None] * (1 - np.eye(nc))[None]
@@ -44,7 +43,7 @@ for pop, key in POPS:
     pv.append(pd.DataFrame(dict(population=pop, chr=ch, pos=z['pos'], maf=a['maf'], maf_class=np.array(GROUPS[1:])[cls], class_weight=w[cls], M_chr=Mc.astype(int), rbar2=rb, rbar2_2mb=rb2)))
 D = lambda v: pd.DataFrame(v)
 pd.concat(pv).to_csv(f'{O}/rbar2_per_variant.csv.gz', index=False, float_format='%.6g')
-for v, nm in [(summ, 'rbar2_summary'), (chk, 'step1_check'), (ft, 'step2_baseline_by_maf')]:
+for v, nm in [(summ, 'rbar2_summary'), (chk, 'sampled_scores_check'), (ft, 'baseline_by_maf')]:
     D(v).to_csv(f'{O}/{nm}.csv', index=False, float_format='%.5g', na_rep='NA')
 pd.set_option('display.width', 260, 'display.max_columns', 40)
 p = lambda t: print(t.to_string(index=False, float_format=lambda v: f'{v:.4g}'), '\n')

@@ -1,7 +1,7 @@
 """LD scores with every variant of each chromosome, computed exactly from the genotypes (used by compute_background_pve.py to check the sampled scores).
 For standardized genotypes (n animals), sum over the variants l of chromosome d of r_il^2 = z_i' (Z_d' Z_d) z_i / n^2, so one n x n matrix
 per chromosome gives the sum over EVERY variant, for all 50,000 sampled variants. No sampling of partners.
-Also, for 400 new random variants (100 per MAF class, chromosome ends included), the same sums pair by pair (direct), with the +-2 Mb part.
+Also, for 400 random variants (100 per MAF class, chromosome ends included), the same sums pair by pair (direct), with the +-2 Mb part.
 Output: work_<key>.npz (S: 50,000 x chromosomes, sum of r^2; m; direct sums)."""
 import os, sys, time
 os.environ['OPENBLAS_NUM_THREADS'] = '4'

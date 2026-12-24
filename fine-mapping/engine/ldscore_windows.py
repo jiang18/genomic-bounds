@@ -52,8 +52,8 @@ def match_causal(pos, maf, cpos, cmaf):
 
 
 def causal_rows(z, rows, pos, maf):
-    """bed rows of the causal variants rows (one chromosome): the stored bed index when the run saved one (recent
-    runs, engine/simulate_idealized.py; position checked), otherwise match_causal"""
+    """bed rows of the causal variants rows (one chromosome): the bed index stored by
+    engine/simulate_idealized.py if present (position checked), otherwise match_causal"""
     if "idx" in z.files:
         idx = z["idx"][rows].astype(np.int64)
         assert (pos[idx] == z["pos"][rows]).all() and np.all(np.diff(idx) > 0), "stored causal bed index inconsistent"

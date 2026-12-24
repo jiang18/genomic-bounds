@@ -1,4 +1,4 @@
-sample,N,h2,maf_class,window,Nb2_star_full,Nb2_star_removed,ratio,pred_tr,pred_S12.3,cbar_eq4,cbar_causal
+sample,N,h2,maf_class,window,Nb2_star_full,Nb2_star_removed,ratio,pred_lower,pred_upper,cbar_eq4,cbar_causal
 Duroc,331,0.1,all,itself,1006.8,898.5,1.1205,1.0971,1.2282,0.88536,0.90469
 Duroc,331,0.1,all,±5 kb,584.01,521.05,1.1208,1.0971,1.2282,0.88536,0.90469
 Duroc,331,0.1,all,±10 kb,539,481.58,1.1192,1.0971,1.2282,0.88536,0.90469

@@ -2,7 +2,7 @@
 fig6_finemap_resolution.py
 --------------------------
 Figure 6 and Supplementary Figure 3: fine-mapping resolution from
-whole-genome sequence LD (revision runs of 2026-11-13/15).
+whole-genome sequence LD.
 
   Figure 6 (--which main)
     (a) eta*(X) against X for the four main-text populations
@@ -21,18 +21,10 @@ whole-genome sequence LD (revision runs of 2026-11-13/15).
     panel per window, four main-text populations, all causal variants.
     Dotted line at 0.5.
 
-Conventions (revision): the resolution requirement is eta*(X); the data
-files still call it `lambda_star` / `lambda`. The data files' `ceiling`
-column is the OLD definition (share NOT localized at 1e4), so the plotted
-ceiling is 1 - `ceiling`. eta*(X) is not defined when the new ceiling is
-below 0.5 (data: inf).
-
-The former Supplementary Figures 4 (reference-size series) and 5 (windowed
-LD scores) were dropped in the revision; their last versions are in
-_archive/2026-12-13/.
+eta*(X) is not defined when the ceiling is below 0.5 (data: inf).
 
 Data: ../fine-mapping/results/figure_data/
-      {lambda_star, localized_curves}.csv  (run == 'main')
+      {eta_star, localized_curves}.csv  (run == 'main')
 
 Usage (from inside figures-tables/; on Windows set PYTHONIOENCODING=utf-8):
     python fig6_finemap_resolution.py --which main   --out figures/fig6_finemap_resolution.pdf
@@ -69,9 +61,8 @@ def load_main(d, name):
 
 
 def fig_main(d, out):
-    ls = load_main(d, 'lambda_star.csv')
-    ls['ceiling_new'] = 1.0 - ls['ceiling']
-    ls['defined'] = np.isfinite(ls['lambda_star']) & (ls['ceiling_new'] >= 0.5)
+    ls = load_main(d, 'eta_star.csv')
+    ls['defined'] = np.isfinite(ls['eta_star']) & (ls['ceiling'] >= 0.5)
     xpos = {w: i for i, w in enumerate(WIN_ORDER)}
     ytop = {'all': 3.1e4, '0.20-0.50': 1.75e4}   # rows for 'not defined'
 
@@ -87,13 +78,13 @@ def fig_main(d, out):
             col = POP_COLORS[pop]
             mfc = col if maf == 'all' else 'white'
             r = s[s.defined]
-            ax.plot(r['x'], r['lambda_star'], lsty, color=col, lw=1.0,
+            ax.plot(r['x'], r['eta_star'], lsty, color=col, lw=1.0,
                     marker=mk, ms=3.2, mfc=mfc, mec=col, mew=0.8, zorder=3)
             nd = s[~s.defined]
             ax.plot(nd['x'], np.full(len(nd), ytop[maf]), linestyle='none',
                     marker=mk, ms=3.2, mfc=mfc, mec=col, mew=0.8,
                     zorder=3)
-            bx.plot(s['x'], s['ceiling_new'], lsty, color=col, lw=1.0,
+            bx.plot(s['x'], s['ceiling'], lsty, color=col, lw=1.0,
                     marker=mk, ms=3.2, mfc=mfc, mec=col, mew=0.8,
                     clip_on=False, zorder=3)
     ax.axhline(1.2e4, color='#BBBBBB', lw=0.5, zorder=1)
@@ -142,8 +133,8 @@ def fig_curves(d, out):
         a = axes.flat[k]
         for pop in MAIN:
             s = cv[(cv.population == pop) & (cv.window_kb == w)]
-            s = s.sort_values('lambda')
-            a.plot(s['lambda'], s['share_localized'], color=POP_COLORS[pop],
+            s = s.sort_values('eta')
+            a.plot(s['eta'], s['share_localized'], color=POP_COLORS[pop],
                    lw=1.0, label=pop)
         a.axhline(0.5, color='#777777', lw=0.6, ls=':')
         a.set_xscale('log')
@@ -165,7 +156,7 @@ def fig_curves(d, out):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[1])
     ap.add_argument('--data_dir', default=DEFAULT_DATA,
-                    help='revision figure_data folder (default: %(default)s)')
+                    help='figure_data folder (default: %(default)s)')
     ap.add_argument('--which', choices=['main', 'curves'], default='main',
                     help='main = Figure 6; curves = Supplementary Figure 3')
     ap.add_argument('--out', default='figures/fig6_finemap_resolution.pdf')

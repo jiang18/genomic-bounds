@@ -77,7 +77,7 @@ def make_figure(out_path):
             ax.axhline(bound, color=color, lw=1.2, ls=':',
                        alpha=0.7, zorder=1)
 
-            # Full-GRM cbar -- dashed, no markers (original style)
+            # Full-GRM cbar -- dashed, no markers
             ax.plot(N_arr, sub['cbar_full'].values,
                     color=color, ls='--', lw=1.0, zorder=2)
 

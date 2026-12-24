@@ -207,7 +207,7 @@ If you use this code or the archived data in your work, please cite the accompan
 > https://doi.org/10.64898/2026.06.02.729628
 
 The version of this repository used for the paper is archived at Zenodo:
-> https://doi.org/10.5281/zenodo.25611675
+> https://doi.org/10.5281/zenodo.25613663
 
 ## License
 

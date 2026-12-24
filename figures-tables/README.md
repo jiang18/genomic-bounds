@@ -88,7 +88,7 @@ via relative paths:
 | Supp. Table S2: per-SNP NCP | 4.2 | `compute_tableS2_per_snp_ncp.py` | `tables/tableS2_per_snp_ncp.csv` |
 | Supp. Table S5: S(N) values | 4.3 | `compute_tableS5_sigmoid_sum.py` | `tables/tableS5_sigmoid_sum.csv` |
 | Supp. Table S7: c-bar values | 4.3 | `compute_tableS7_cbar.py` | `tables/tableS7_cbar.csv` |
-| Supp. Table S8: GBLUP reliability | 4.4 | ≈`../msprime/gblup_reliability.csv` | `tables/tableS8_gblup_reliability.csv` |
+| Supp. Table S8: GBLUP reliability | 4.4 | `../msprime/gblup_reliability.csv` | `tables/tableS8_gblup_reliability.csv` |
 | Supp. Table S6: Group B properties (S_A, S_B, U_B, Jensen gap) | 4.3 | `compute_tableS6_group_b.py` | `tables/tableS6_group_b.csv` |
 | Supp. Table S3: EIG98 spectrum | 4.3 | `compute_table1_eigenspectrum.py` | `tables/tableS3_eig98.csv` |
 | Supp. Table S4: EIG99 spectrum | 4.3 | `compute_table1_eigenspectrum.py` | `tables/tableS4_eig99.csv` |
@@ -108,7 +108,7 @@ python compute_table1_eigenspectrum.py --eigen_dir ../msprime/eigen_out
 # Table 2 (transposed)
 python compute_table2_thresholds.py
 
-# Table 3 + Tables S9-S12 (fine-mapping from sequence LD; revision data)
+# Table 3 + Tables S9-S12 (fine-mapping from sequence LD)
 # On Windows set PYTHONIOENCODING=utf-8 first (window labels contain the plus-minus sign)
 python compute_table3_finemap.py --data_dir ../fine-mapping/results/figure_data --out_dir tables
 python compute_tableS10_fullgrm.py --data_dir ../fine-mapping/results/figure_data --out tables/tableS10_fullgrm.csv
@@ -150,16 +150,19 @@ are kept for reproducibility but are not publication tables.
 
 ## Species parameters (from Supplementary Note S15)
 
-| Species | Ne | L (Morgans) | Me = 4NeL |
+| Species | Ne | L (Morgans) | Me |
 |---|---|---|---|
 | Cattle | 100 | 25 | 10,000 |
 | Pig | 50 | 20 | 4,000 |
 | Chicken | 50 | 30 | 6,000 |
-| Human | 10,000 | 35 | 1,400,000 |
+| Human | 5,000 | 35 | 700,000 |
 
-These are the authoritative values used in Table 2 and throughout the
-manuscript. The msprime simulations use L = 25 Morgans (cattle genome)
-for all Ne values.
+These values are used in Table 2 and throughout the manuscript. In
+livestock, Me is approximated by 4NeL. In humans, Me is the number of LD
+eigenvalues that carry 98% of the spectral mass in European-ancestry data
+(`../human-ld-spectrum/`), and Ne is the value for which 4NeL equals it.
+The msprime simulations use L = 25 Morgans (cattle genome) for all Ne
+values.
 
 ## Key design decisions
 
@@ -170,7 +173,7 @@ these additional values are discussed in the text rather than shown in
 every figure or table.
 
 ### N used in eigenvalue tables
-Table 1 (and S7/S8) compute eigenvalue spectral parameters at the
+Tables 1, S3, and S4 give eigenvalue spectral parameters at the
 *largest* available N for each Ne (100,000 for Ne=20 and 50; 200,000
 for Ne=100) so that the eigenvalue spectrum is well-resolved.
 

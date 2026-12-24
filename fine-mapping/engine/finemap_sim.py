@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Expected fine-mapping posterior mass near the causal variant under the single-effect model, by simulation.
 
-For a causal variant i with lambda = N * beta^2 (the NCP eta in the paper; standardized genotypes and phenotype, large N),
+For a causal variant i with eta = N * beta^2 (the NCP; standardized genotypes and phenotype, large N),
 the marginal z-scores of all candidates j within +-W of i are
-    z = sqrt(lambda) * R[:, i] + eps,   eps ~ N(0, R),
+    z = sqrt(eta) * R[:, i] + eps,   eps ~ N(0, R),
 with R the LD (correlation) matrix of the reference sample. Using the standardized genotype matrix G (m x n,
 rows = variants) and R = G G^T / n:  R[:, i] = G g_i / n and eps = G u / sqrt(n), u ~ N(0, I_n) (exact).
-PIP_j = exp(z_j^2 / 2) / sum_k exp(z_k^2 / 2)   (profile likelihood; E[(z_i^2 - z_j^2)/2] = lambda (1 - r_ij^2)/2, Eq. 14)
+PIP_j = exp(z_j^2 / 2) / sum_k exp(z_k^2 / 2)   (profile likelihood; E[(z_i^2 - z_j^2)/2] = eta (1 - r_ij^2)/2, Eq. 14)
 P_X   = sum of PIP_j over candidates with |pos_j - pos_i| <= X     (X = 0: the causal variant itself)
-The same noise draws are reused across the lambda grid (common random numbers). Expected P_X is the mean over replicates.
+The same noise draws are reused across the eta grid (common random numbers). Expected P_X is the mean over replicates.
 
 Causal variants: stratified by MAF class (equal numbers per class), excluding variants within W of a chromosome end.
 Candidates: every variant in the (MAF >= 1%) bed files. With --complete-only, variants with any missing genotype are
@@ -31,7 +31,7 @@ os.environ.setdefault("MKL_NUM_THREADS", "1")
 
 MAFB = np.array([0.01, 0.05, 0.10, 0.20, 0.5000001])
 XS = np.array([0, 5000, 10000, 25000, 50000, 100000])
-LAMS = 10 ** np.arange(0, 5.0001, 1 / 8)          # 1 .. 1e5, 8 per decade
+ETAS = 10 ** np.arange(0, 5.0001, 1 / 8)          # 1 .. 1e5, 8 per decade
 KX = np.array([5000, 25000, 50000, 100000]); KT = np.array([0.8, 0.9, 0.95, 0.999])
 
 
@@ -69,7 +69,7 @@ def work(task):
     idxs, seed = task
     rng = np.random.default_rng(seed)
     n = G_CHR.shape[1]
-    out_p = np.zeros((len(idxs), len(LAMS), len(XS)), np.float32)
+    out_p = np.zeros((len(idxs), len(ETAS), len(XS)), np.float32)
     out_k = np.zeros((len(idxs), len(KX), len(KT)), np.int32)
     ncand = np.zeros(len(idxs), np.int32)
     for t, i in enumerate(idxs):
@@ -92,8 +92,8 @@ def work(task):
         valid = bounds < m_
         eps = Gw @ rng.standard_normal((n, ARGS.reps)).astype(np.float32) / np.float32(np.sqrt(n))
         z = np.empty_like(eps)
-        for li, lam in enumerate(LAMS):
-            np.multiply(r[:, None], np.float32(np.sqrt(lam)), out=z)
+        for li, eta in enumerate(ETAS):
+            np.multiply(r[:, None], np.float32(np.sqrt(eta)), out=z)
             z += eps
             np.multiply(z, z, out=z); z *= np.float32(0.5)
             z -= z.max(axis=0, keepdims=True)
@@ -105,7 +105,7 @@ def work(task):
             tot = cs[-1]
             for xi in range(len(cut)):
                 out_p[t, li, xi] = (cs[xi] / tot).mean()
-            if out_p[t, li, 0] >= 0.9999:                  # saturated: all larger lambda give P_X = 1
+            if out_p[t, li, 0] >= 0.9999:                  # saturated: all larger eta give P_X = 1
                 out_p[t, li + 1:, :] = 1.0
                 break
         for a_, x in enumerate(KX):
@@ -128,12 +128,12 @@ def main():
     ap.add_argument("--procs", type=int, default=100)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--complete-only", action="store_true")
-    ap.add_argument("--lam-per-decade", type=int, default=8, help="lambda grid density (default 8 per decade)")
+    ap.add_argument("--eta-per-decade", type=int, default=8, help="eta grid density (default 8 per decade)")
     ap.add_argument("--only-chr", default=None, help="restrict causal variants to one chromosome (testing)")
     ap.add_argument("--causal-pos", type=int, default=None, help="single causal variant at this bp (testing)")
     ARGS = a = ap.parse_args()
-    global LAMS
-    LAMS = 10 ** np.arange(0, 5.0001, 1 / a.lam_per_decade)
+    global ETAS
+    ETAS = 10 ** np.arange(0, 5.0001, 1 / a.eta_per_decade)
     lo_c, hi_c = (int(v) for v in a.chroms.split("-"))
     chroms = list(range(lo_c, hi_c + 1))
     rng = np.random.default_rng(a.seed)
@@ -176,7 +176,7 @@ def main():
     meta = pd.concat(res_meta, ignore_index=True)
     np.savez_compressed(a.out, P=np.concatenate(res_p), K=np.concatenate(res_k), ncand=np.concatenate(res_n),
                         chr=meta["chr"].to_numpy(), pos=meta["pos"].to_numpy(), maf=meta["maf"].to_numpy(),
-                        cls=meta["cls"].to_numpy(), lams=LAMS, xs=XS, kx=KX, kt=KT,
+                        cls=meta["cls"].to_numpy(), etas=ETAS, xs=XS, kx=KX, kt=KT,
                         class_share=class_share.reindex(range(4)).to_numpy(), reps=a.reps, window=a.window)
 
 

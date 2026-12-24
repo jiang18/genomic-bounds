@@ -123,7 +123,7 @@ def make_figure(eigen_dir, out_path):
             lambda x, _: f'{int(x/1000)}k' if x >= 1000 else f'{int(x)}'))
 
         # Y-axis is shared across panels but show labels on every panel
-        # so readers can eyeball values without tracing back to panel A.
+        # so readers can eyeball values without tracing back to panel a.
         ax.set_ylim(bottom=0)
         ax.tick_params(axis='y', labelleft=True)
 

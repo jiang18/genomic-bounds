@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
 """Full-GRM fine-mapping simulation (Sections S12.2 and S17.2).
 
-Statistics are drawn from N(sqrt(lambda_full) R_V[, i], R_V) on real sequence LD, with relatives kept.
+Statistics are drawn from N(sqrt(eta_full) R_V[, i], R_V) on real sequence LD, with relatives kept.
   Z    genotypes standardized within the (unpruned) sample, N individuals
   G    = Z_g Z_g' / M_g from the GRM markers (mean diagonal 1);  G = U diag(gamma) U'
   V    = h2 G + (1 - h2) I;  K = Z_C' V^-1 Z_C;  R_V = D^-1/2 K D^-1/2;  R = Z_C' Z_C / N
 Exact implementation: A = Z U (rows = variants) is computed once per chromosome; for each h2, row j of the GLS
 "genotype" matrix is A_j * s / sqrt(K_jj / N) with s_k = (h2 gamma_k + 1 - h2)^-1/2, so that R_V = A~ A~' / N.
-The idealized ordinary-LD run uses s = 1 (R exactly). The engine is finemap_sim.py's, unchanged: r = X X[0] / N,
-eps = X u / sqrt(N), u ~ N(0, I_N), z = sqrt(lambda) r + eps, PIP ~ exp(z^2/2), P_X per window; the same u is used for
-the idealized run and all h2 (common random numbers across settings and across lambda).
-Pair quantities (Output 1, sanity checks) are computed in float64 from A for every causal-candidate pair.
+The idealized ordinary-LD run uses s = 1 (R exactly). The engine is that of finemap_sim.py: r = X X[0] / N,
+eps = X u / sqrt(N), u ~ N(0, I_N), z = sqrt(eta) r + eps, PIP ~ exp(z^2/2), P_X per window; the same u is used for
+the idealized run and all h2 (common random numbers across settings and across eta).
+Pair quantities are computed in float64 from A for every causal-candidate pair.
 
 The unpruned bed must equal the variant-set bim row for row (engine/check_fullgrm_genotypes.py), so causal
 variants are located by the stored bed index (idx); every sampled causal variant is used.
 Usage: simulate_fullgrm.py --sample DUR --bed-pattern 'results/fullgrm/bed/DUR_chr{c}' --chroms 1-18
                       --causal-npz results/idealized/DUR.npz --grm-prefix results/fullgrm/grm/DUR
                       --out-dir results/fullgrm/npz --seed S [--procs 100]
-       simulate_fullgrm.py --validate-engine --bed-pattern ...   (bit-exact comparison of the copied engine loop with finemap_sim.work)
+       simulate_fullgrm.py --validate-engine --bed-pattern ...   (checks that posterior_mass and finemap_sim.work give identical results)
 """
 import argparse
 import multiprocessing as mp
@@ -31,7 +31,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import finemap_sim  # noqa: E402
 from finemap_sim import read_bed, XS  # noqa: E402
 
-LAMS = 10 ** np.arange(0, 4.00001, 1 / 8)            # 1 .. 1e4, 8 per decade (33 values)
+ETAS = 10 ** np.arange(0, 4.00001, 1 / 8)            # 1 .. 1e4, 8 per decade (33 values)
 H2 = [0.1, 0.3, 0.5, 0.7, 0.9]
 H2_CHECK = 1e-6
 # columns of the weight matrix W: 0 = ideal (s = 1), 1 = h2 1e-6 (check), 2.. = H2
@@ -51,16 +51,16 @@ REPS = 200
 
 
 def posterior_mass(r, eps, d):
-    """finemap_sim.work's lambda loop, copied unchanged (validated bit-exact with --validate-engine)."""
+    """The eta loop of finemap_sim.work (--validate-engine checks that the results are identical)."""
     cut = [1] + [int(np.searchsorted(d, x, "right")) for x in XS[1:]]
     m_ = len(d)
     bounds = np.array([0] + cut, dtype=np.intp)
     empty = bounds >= np.append(bounds[1:], m_)
     valid = bounds < m_
-    out = np.zeros((len(LAMS), len(XS)), np.float32)
+    out = np.zeros((len(ETAS), len(XS)), np.float32)
     z = np.empty_like(eps)
-    for li, lam in enumerate(LAMS):
-        np.multiply(r[:, None], np.float32(np.sqrt(lam)), out=z)
+    for li, eta in enumerate(ETAS):
+        np.multiply(r[:, None], np.float32(np.sqrt(eta)), out=z)
         z += eps
         np.multiply(z, z, out=z); z *= np.float32(0.5)
         z -= z.max(axis=0, keepdims=True)
@@ -91,7 +91,7 @@ def work(task):
     idxs, seed, cls = task
     rng = np.random.default_rng(seed)
     N = NSAMP; nw = W.shape[1]; nh = len(H2)
-    out_p = np.zeros((len(ENGINE_COLS), len(idxs), len(LAMS), len(XS)), np.float32)
+    out_p = np.zeros((len(ENGINE_COLS), len(idxs), len(ETAS), len(XS)), np.float32)
     kii = np.zeros((len(idxs), nw)); ncand = np.zeros(len(idxs), np.int32)
     bound = np.full((len(idxs), nw - 1), -np.inf)       # max (LHS - RHS) / (N / (1 - h2)) over pairs; cols 1e-6, H2
     bound_rel = np.full((len(idxs), nw - 1), -np.inf)   # max (LHS - RHS) / RHS over pairs with 1 - r2 > 1e-6
@@ -195,7 +195,7 @@ def validate_engine(a):
     g, pos = read_bed(a.bed_pattern.format(c=a.validate_chr))
     finemap_sim.G_CHR, finemap_sim.POS_CHR = g, pos
     finemap_sim.ARGS = argparse.Namespace(window=WINDOW, reps=REPS)
-    finemap_sim.LAMS = 10 ** np.arange(0, 5.0001, 1 / 8)
+    finemap_sim.ETAS = 10 ** np.arange(0, 5.0001, 1 / 8)
     idxs = np.linspace(len(pos) * 0.2, len(pos) * 0.8, a.validate_n).astype(int)
     _, ref, _, _ = finemap_sim.work((idxs, 12345))
     rng = np.random.default_rng(12345); n = g.shape[1]
@@ -208,7 +208,7 @@ def validate_engine(a):
         rr = Gw @ Gw[0] / n
         eps = Gw @ rng.standard_normal((n, REPS)).astype(np.float32) / np.float32(np.sqrt(n))
         mine = posterior_mass(rr, eps, d)
-        mx = max(mx, float(np.max(np.abs(mine - ref[t, :len(LAMS)]))))
+        mx = max(mx, float(np.max(np.abs(mine - ref[t, :len(ETAS)]))))
     print(f"engine validation: {len(idxs)} causal variants, max |P_mine - P_finemap_sim| = {mx:.3g}", flush=True)
 
 
@@ -244,7 +244,7 @@ def main():
     rng = np.random.default_rng(a.seed)
     nc_all = len(zc)
     nset = len(ENGINE_COLS); nw = len(HCOL); nh = len(H2)
-    P = np.full((nset, nc_all, len(LAMS), len(XS)), np.nan, np.float32)
+    P = np.full((nset, nc_all, len(ETAS), len(XS)), np.nan, np.float32)
     KII = np.full((nc_all, nw), np.nan); NC = np.zeros(nc_all, np.int32); MAFU = np.full(nc_all, np.nan)
     BND = np.full((nc_all, nw - 1), np.nan); BNDR = np.full((nc_all, nw - 1), np.nan)
     CHKR = np.full(nc_all, np.nan); CHKRHO = np.full(nc_all, np.nan); NPAIR = np.zeros(nc_all, np.int32)
@@ -301,7 +301,7 @@ def main():
     keep = ~np.isnan(P[0, :, 0, 0])
     base = dict(cls=zcls[keep], chr=zc[keep], pos=zp[keep], idx=zidx[keep], id=z["id"][keep], maf=MAFU[keep], maf_main=zm[keep],
                 class_share=z["class_share"],
-                xs=XS, lams=LAMS, ncand=NC[keep], reps=REPS, window=WINDOW)
+                xs=XS, etas=ETAS, ncand=NC[keep], reps=REPS, window=WINDOW)
     for e, lab in enumerate(ENGINE_LABELS):
         np.savez_compressed(f"{a.out_dir}/{a.sample}_{lab}.npz", P=P[e, keep], setting=lab,
                             h2=(np.nan if lab == "ideal" else float(lab[1:])), **base)

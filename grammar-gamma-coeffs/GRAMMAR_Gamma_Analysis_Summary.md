@@ -24,7 +24,7 @@ The three datasets were:
 - `genotypedata.7z`: Chinese Holstein cows, used for full-GRM and LOCO
 - `figshare_sheep_karacabey_merino_50K.vcf`: Karacabey Merino sheep, used for full-GRM and LOCO
 
-Relevant local files:
+Files:
 
 - Full-GRM script: `compute_grammar_gamma_coeffs.py`
 - LOCO script: `compute_loco_grammar_gamma_coeffs.py`
@@ -34,7 +34,7 @@ Relevant local files:
 
 ## Datasets
 
-| Dataset | Species / breed | Source format | Planned use |
+| Dataset | Species / breed | Source format | Use |
 | --- | --- | --- | --- |
 | `Cattle_geno` | German Holstein bulls | PLINK BED/BIM/FAM | Full-GRM only |
 | `genotypedata.7z` | Chinese Holstein cows | PED/MAP in archive | Full-GRM and LOCO |

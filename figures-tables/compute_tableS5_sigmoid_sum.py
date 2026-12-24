@@ -5,13 +5,13 @@ Generates Supplementary Table S5: S(N) values underlying Figure 3.
 
 The table has two blocks distinguished by the column ``fig3_row``:
 
-  fig3_row = 'top'  (panels A, B, C of Figure 3)
+  fig3_row = 'top'  (panels a, b, c of Figure 3)
       h2 in {0.1, 0.3, 0.5} -- the three curves plotted in the top row.
       For each (Ne, h2), evaluate S(N) at every available N in the
       simulation grid (the full N-trajectory shown in the top-row
       curves).
 
-  fig3_row = 'bottom'  (panels D, E, F of Figure 3)
+  fig3_row = 'bottom'  (panels d, e, f of Figure 3)
       N in {10,000; 20,000; 50,000} -- the three curves plotted in
       the bottom row.  For each (Ne, N), evaluate S(N) at a dense
       grid of h2 values spanning the plotted range [0.05, 0.95].
@@ -123,8 +123,8 @@ def main(eigen_dir, out_dir):
     out_path = os.path.join(out_dir, 'tableS5_sigmoid_sum.csv')
     df_out.to_csv(out_path, index=False)
     print('\n=== Table S5: S(N) values underlying Figure 3 ===')
-    print(f'Top-row rows (panels A, B, C):    {len(df_top):4d}')
-    print(f'Bottom-row rows (panels D, E, F): {len(df_bot):4d}')
+    print(f'Top-row rows (panels a, b, c):    {len(df_top):4d}')
+    print(f'Bottom-row rows (panels d, e, f): {len(df_bot):4d}')
     print(f'Total rows:                       {len(df_out):4d}')
     print(f'\nSaved: {out_path}')
 

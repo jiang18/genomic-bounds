@@ -6,7 +6,7 @@ Per pair (causal i, candidate j, r = r_ij) and h2, with contrast e = (x_i - r x_
   identity: true = (1 - r2)(c_e - d^2/c_j)
   contrast form / true = (1 - r2) c_e / true (>= 1);  d^2/(c_j c_e) is the dropped term's relative size
 References: c-bar_Eq4 = sum gamma w / N; c-bar_causal = class-weighted mean K_ii/N over all 50,000 causal variants
-(= fullgrm_runs.csv cbar, used by P2); tr(V^-1)/N = mean w;  w = 1/(h2 gamma + 1 - h2).
+(= fullgrm_runs.csv cbar); tr(V^-1)/N = mean w;  w = 1/(h2 gamma + 1 - h2).
 Outputs: figure_data/fullgrm_contrast_pairs.csv, fullgrm/crossterm/pairs_checks.txt
 """
 import numpy as np
@@ -35,7 +35,7 @@ for S, key, seed in SAMPLES:
         ident = float(np.max(np.abs(true - (1 - r2) * (ce - dd * dd / cj)) / true))
         form = (1 - r2) * ce / true
         rel = dd * dd / (cj * ce)
-        cbp = float(ci.mean())                                     # pair-weighted (definition of the earlier Duroc table)
+        cbp = float(ci.mean())                                     # pair-weighted
         chk.append(f"  h2 {h}: identity max rel err {ident:.1e}; min form/true {form.min():.7f}; max c_e(1-h2) {(ce * (1 - h)).max():.4f}; "
                    f"cbar Eq4 {eq4:.4f}, causal {cbc:.4f}, pair-weighted {cbp:.4f}; tr(V^-1)/N {trN:.4f}")
         for b, lab in list(enumerate(LAB)) + [(None, "all")]:

@@ -2,16 +2,16 @@
 compute_tableS12_loco.py
 ------------------------
 Supplementary Table 12: LOCO fine-mapping threshold ratio kappa*(X) and the
-LOCO threshold relative to the GWAS detection floor (revision Part B).
+LOCO threshold relative to the GWAS detection floor.
 
 Inputs (--data_dir, default ../fine-mapping/results/figure_data):
   (--qbg_dir, default ../fine-mapping/results/background_pve)
-  loco_threshold.csv  kappa*(X) (column `k_star`) with CI, old-definition
-                      ceiling, median q_bg (r-bar^2 averaged over variants,
+  loco_threshold.csv  kappa*(X) (column `kappa_star`) with CI, ceiling,
+                      median q_bg (r-bar^2 averaged over variants,
                       negative estimates kept), LOCO threshold, q_min, ratio;
                       M_bg = 1e4 (main) and 1e5 (check); all causal variants
   (--data_dir)
-  loco_kstar.csv      kappa*(X) with CI per MAF class; used to cross-check
+  loco_kappa_star.csv kappa*(X) with CI per MAF class; used to cross-check
                       the CIs (maf_class == 'all')
 
 Rows: four populations x six windows (causal variant itself, +-5 ... +-100 kb).
@@ -20,12 +20,11 @@ Columns (M_bg = 1e4 unless stated; PVE at h^2 = 0.3):
   kappa_star, kappa_star_ci_lo, kappa_star_ci_hi
                        kappa*(X); n.d. when not defined (ceiling below 0.5)
   ceiling              share of causal variants localized (E[P_X] >= 0.9) at
-                       kappa = 1e4 (= 1 - the data file's old `ceiling`)
+                       kappa = 1e4
   kappa_star_Mbg_1e5   kappa*(X) with 1e5 background variants (check)
-  median_qbg_pct       median q_bg (% PVE at h^2 = 0.3)
-  loco_requirement_pct kappa* x median q_bg (%)
-  q_min_pct            GWAS detection floor 30 h^2 / M_e (%)
-  requirement_over_q_min  LOCO requirement / q_min
+  loco_requirement_h2_0.3_pct  kappa* x median q_bg (%)
+  requirement_over_q_min       LOCO requirement / q_min, with
+                               q_min = 30 h^2 / M_e
 
 Usage (from inside figures-tables/; on Windows set PYTHONIOENCODING=utf-8):
     python compute_tableS12_loco.py \
@@ -60,7 +59,7 @@ def main():
     ap = argparse.ArgumentParser(description='Supplementary Table 12 '
                                  '(LOCO threshold ratio kappa*).')
     ap.add_argument('--data_dir', default=DEFAULT_DATA,
-                    help='revision figure_data folder (default: %(default)s)')
+                    help='figure_data folder (default: %(default)s)')
     ap.add_argument('--qbg_dir', default=DEFAULT_QBG,
                     help='folder with the q_bg-based loco_threshold.csv '
                          '(default: %(default)s)')
@@ -69,20 +68,20 @@ def main():
 
     th = pd.read_csv(os.path.join(args.qbg_dir, 'loco_threshold.csv'))
     th['M_bg'] = th['M_bg'].astype(float)
-    ks = pd.read_csv(os.path.join(args.data_dir, 'loco_kstar.csv'))
+    ks = pd.read_csv(os.path.join(args.data_dir, 'loco_kappa_star.csv'))
     ks['M_bg'] = ks['M_bg'].astype(float)
     ks = ks[ks.maf_class == 'all']
 
-    m = th.merge(ks[['population', 'M_bg', 'window', 'k_star', 'ci_lo',
+    m = th.merge(ks[['population', 'M_bg', 'window', 'kappa_star', 'ci_lo',
                      'ci_hi', 'ceiling']],
                  on=['population', 'M_bg', 'window'], suffixes=('', '_ks'),
                  validate='1:1')
-    for a, b in [('k_star', 'k_star_ks'), ('k_star_ci_lo', 'ci_lo'),
-                 ('k_star_ci_hi', 'ci_hi'), ('ceiling', 'ceiling_ks')]:
+    for a, b in [('kappa_star', 'kappa_star_ks'), ('kappa_star_ci_lo', 'ci_lo'),
+                 ('kappa_star_ci_hi', 'ci_hi'), ('ceiling', 'ceiling_ks')]:
         diff = np.nanmax(np.abs(np.where(np.isinf(m[a]), 0, m[a])
                                 - np.where(np.isinf(m[b]), 0, m[b])))
         if diff > 1e-9:
-            print(f'WARNING: loco_threshold {a} differs from loco_kstar '
+            print(f'WARNING: loco_threshold {a} differs from loco_kappa_star '
                   f'(max |diff| {diff})')
 
     # requirement / q_min with M_e (human 7e5 = empirical EIG98,
@@ -91,11 +90,10 @@ def main():
           'Human EUR': 700_000}
     m['threshold_over_q_min'] = m['loco_threshold_pct_h2_0.3'] / (
         m['population'].map(ME).rdiv(100 * 30 * 0.3))
-    m['ceiling_new'] = 1.0 - m['ceiling']
-    defined = np.isfinite(m['k_star']) & (m['ceiling_new'] >= 0.5)
-    if (np.isfinite(m['k_star']) != (m['ceiling_new'] >= 0.5)).any():
+    defined = np.isfinite(m['kappa_star']) & (m['ceiling'] >= 0.5)
+    if (np.isfinite(m['kappa_star']) != (m['ceiling'] >= 0.5)).any():
         print('WARNING: kappa* finite/inf disagrees with ceiling >= 0.5')
-    m.loc[~defined, ['k_star', 'k_star_ci_lo', 'k_star_ci_hi',
+    m.loc[~defined, ['kappa_star', 'kappa_star_ci_lo', 'kappa_star_ci_hi',
                      'loco_threshold_pct_h2_0.3', 'threshold_over_q_min']] \
         = np.nan
 
@@ -109,13 +107,13 @@ def main():
             rows.append({
                 'population': pop,
                 'X_kb': WIN_KB[w],
-                'kappa_star': one(r['k_star']),
-                'kappa_star_ci_lo': ND if pd.isna(r['k_star_ci_lo'])
-                else f"{r['k_star_ci_lo']:.1f}",
-                'kappa_star_ci_hi': ND if pd.isna(r['k_star_ci_hi'])
-                else f"{r['k_star_ci_hi']:.1f}",
-                'ceiling': f"{r['ceiling_new']:.3f}",
-                'kappa_star_Mbg_1e5': one(c['k_star']),
+                'kappa_star': one(r['kappa_star']),
+                'kappa_star_ci_lo': ND if pd.isna(r['kappa_star_ci_lo'])
+                else f"{r['kappa_star_ci_lo']:.1f}",
+                'kappa_star_ci_hi': ND if pd.isna(r['kappa_star_ci_hi'])
+                else f"{r['kappa_star_ci_hi']:.1f}",
+                'ceiling': f"{r['ceiling']:.3f}",
+                'kappa_star_Mbg_1e5': one(c['kappa_star']),
                 'loco_requirement_h2_0.3_pct': sig(r['loco_threshold_pct_h2_0.3']),
                 'requirement_over_q_min':
                     ND if pd.isna(r['threshold_over_q_min'])

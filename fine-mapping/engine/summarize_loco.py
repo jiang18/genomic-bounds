@@ -9,8 +9,8 @@ Per causal variant at least 2 Mb from a chromosome end (q/h2 values, L = autosom
   share beyond +-2 Mb = far_kb / (near_kb + far_kb)
 LD-score profile: cumulative bias-adjusted, floor-corrected score at +-2/5/10/20 Mb and whole chromosome, in kb at the
 population-constant density rho = mean m(+-1 Mb) / 2000 kb; band contributions len_B * (mean_B - floor).
-k*: from engine/simulate_loco_limit.py, same criterion, bootstrap and MAF weighting as lambda* (engine/summary_utils.star_table).
-Outputs (results/figure_data/): loco_{kstar,curves,ldscore_profile,diagnostics}.csv. The background PVE used in the paper is
+kappa*: from engine/simulate_loco_limit.py, same criterion, bootstrap and MAF weighting as eta* (engine/summary_utils.star_table).
+Outputs (results/figure_data/): loco_{kappa_star,curves,ldscore_profile,diagnostics}.csv. The background PVE used in the paper is
 computed by compute_background_pve.py, and the effect-size requirement by loco_requirement.py.
 """
 import os
@@ -46,7 +46,7 @@ def summarize(pop, key, sp, rng):
     Mb, lenb = z["M"][k][:, 1:], z["len_kb"][k][:, 1:]
     rho = z["m_1Mb"].mean() / 2000.0
     cum = np.column_stack([near_cnt, near_cnt[:, None] + np.cumsum(Mb * (mean - fl), 1)]) / rho
-    out = {k_: [] for k_ in ["qbg", "prof", "kstar", "curves", "thr", "nbg", "diag"]}
+    out = {k_: [] for k_ in ["qbg", "prof", "kappa_star", "curves", "thr", "nbg", "diag"]}
     q3 = lambda v, sel: {f"{nm}": wq(v, cls, w, q, sel) for nm, q in [("median", 0.5), ("p10", 0.1), ("p90", 0.9)]}
     for g, sel in zip(GROUPS, [None, 0, 1, 2, 3]):
         r = {"population": pop, "maf_class": g, "n_causal_used": int(len(cls) if sel is None else (cls == sel).sum()),
@@ -60,29 +60,27 @@ def summarize(pop, key, sp, rng):
             out["prof"].append({"population": pop, "maf_class": g, "kind": "cumulative", "window": wn, **{f"{q}_kb": v for q, v in q3(cum[:, j], sel).items()}})
         for j, b in enumerate(BANDS):
             out["prof"].append({"population": pop, "maf_class": g, "kind": "band", "window": b, **{f"{q}_kb": v for q, v in q3(band_kb[:, j], sel).items()}})
-    # k*
-    ks = {}
-    lam_share = {}
+    # kappa*
+    dev = {}
     for m, _ in MBG:
         s = np.load(fsim[m])
-        tab, sh, grid = star_table(s["P"], s["lams"], s["cls"], s["class_share"], s["xs"], rng, boot=BOOT)
+        tab, sh, grid = star_table(s["P"], s["kappas"], s["cls"], s["class_share"], s["xs"], rng, boot=BOOT)
         for t in tab:
-            out["kstar"].append({"population": pop, "M_bg": m, "maf_class": t["maf_class"], "window": t["window"],
-                                 "window_kb": t["window_kb"], "k_star": t["star"], "ci_lo": t["ci_lo"], "ci_hi": t["ci_hi"],
-                                 "ceiling": t["ceiling"], "n_causal": t["n_causal"]})
-        ks[m] = {t["window"]: t for t in tab if t["maf_class"] == "all"}
+            out["kappa_star"].append({"population": pop, "M_bg": m, "maf_class": t["maf_class"], "window": t["window"],
+                                 "window_kb": t["window_kb"], "kappa_star": t["star"], "ci_lo": t["ci_lo"], "ci_hi": t["ci_hi"],
+                                 "ceiling": f'{t["ceiling"]:.6f}', "n_causal": t["n_causal"]})
         for gi, g in enumerate(GROUPS):
             for x, wn in enumerate(WIN):
-                out["curves"] += [{"population": pop, "M_bg": m, "maf_class": g, "window": wn, "k": kv, "share_localized": v}
+                out["curves"] += [{"population": pop, "M_bg": m, "maf_class": g, "window": wn, "kappa": kv, "share_localized": v}
                                   for kv, v in zip(grid, sh[gi, :, x])]
-        # check: share localized at k = 1e4 vs at lambda = 1e4 (same causal variants)
+        # check: share localized at kappa = 1e4 vs at eta = 1e4 (same causal variants)
         rows = s["src_row"]
-        PA = fm["P"][rows][:, np.argmin(abs(fm["lams"] - 1e4)), :] >= 0.9
-        PK = s["P"][:, np.argmin(abs(s["lams"] - 1e4)), :] >= 0.9
+        PA = fm["P"][rows][:, np.argmin(abs(fm["etas"] - 1e4)), :] >= 0.9
+        PK = s["P"][:, np.argmin(abs(s["kappas"] - 1e4)), :] >= 0.9
         c_ = s["cls"]
-        lam_share[m] = max(abs(wshare(PA[:, x], c_, w, sel) - wshare(PK[:, x], c_, w, sel))
+        dev[m] = max(abs(wshare(PA[:, x], c_, w, sel) - wshare(PK[:, x], c_, w, sel))
                            for x in range(PA.shape[1]) for sel in [None, 0, 1, 2, 3])
-        lam_share[m + "_n"] = len(rows)
+        dev[m + "_n"] = len(rows)
     # diagnostics
     mt = z["m_chr"].sum()
     vb = np.isfinite(z["mean"][:, 0])
@@ -104,9 +102,9 @@ def summarize(pop, key, sp, rng):
                         "pool5000_vs_20000_far_corr": float(np.corrcoef(far5, far20)[0, 1]),
                         "background_window_kb": DBG[sp], "noise_over_genuine_sampling": float(np.median(mD / (n - 1) / gen)),
                         "noise_over_genuine_sampling_plus_floor": float(np.median((mD / (n - 1) + max(fl, 0) * mD) / gen)),
-                        "max_abs_share_k1e4_minus_share_lambda1e4_M1e4": lam_share["1e4"],
-                        "max_abs_share_k1e4_minus_share_lambda1e4_M1e5": lam_share["1e5"],
-                        "n_causal_k_sim_M1e4": lam_share["1e4_n"], "n_causal_k_sim_M1e5": lam_share["1e5_n"]})
+                        "max_abs_share_kappa1e4_minus_share_eta1e4_M1e4": dev["1e4"],
+                        "max_abs_share_kappa1e4_minus_share_eta1e4_M1e5": dev["1e5"],
+                        "n_causal_kappa_sim_M1e4": dev["1e4_n"], "n_causal_kappa_sim_M1e5": dev["1e5_n"]})
     return out
 
 
@@ -116,6 +114,6 @@ for pop, key, sp in POPS:
     o = summarize(pop, key, sp, rng)
     acc = o if acc is None else {k_: acc[k_] + o[k_] for k_ in acc}
     print(pop, "done", flush=True)
-for k_, f in {"prof": "loco_ldscore_profile", "kstar": "loco_kstar", "curves": "loco_curves", "diag": "loco_diagnostics"}.items():
+for k_, f in {"prof": "loco_ldscore_profile", "kappa_star": "loco_kappa_star", "curves": "loco_curves", "diag": "loco_diagnostics"}.items():
     pd.DataFrame(acc[k_]).to_csv(f"{FD}/{f}.csv", index=False, float_format="%.5g", na_rep="NA")
 print(pd.DataFrame(acc["diag"]).T.to_string())

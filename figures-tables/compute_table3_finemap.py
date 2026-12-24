@@ -2,29 +2,25 @@
 compute_table3_finemap.py
 -------------------------
 Table 3 and Supplementary Table 9: fine-mapping resolution from
-whole-genome sequence LD (revision runs of 2026-11-13/15).
+whole-genome sequence LD.
 
 Inputs (--data_dir, default ../fine-mapping/results/figure_data):
-  lambda_star.csv  - eta*(X) (column `lambda_star`), 95% CI, old-definition
-                     ceiling, per population x run x MAF class x window
+  eta_star.csv     - eta*(X), 95% CI, and ceiling, per population x run x
+                     MAF class x window
   datasets.csv     - sample sizes
 Only `run == 'main'` rows are used (the four main-text populations).
 
-Revision conventions:
-  * eta*(X) is the resolution requirement (the data files call it
-    `lambda_star`). It is in NCP units, eta = N beta^2 / (1 - h^2).
+Conventions:
+  * eta*(X) is the resolution requirement. It is in NCP units,
+    eta = N beta^2 / (1 - h^2).
   * Ceiling = share of causal variants LOCALIZED (E[P_X] >= 0.9) at
-    eta = 1e4 = 1 - the data files' `ceiling` (old definition: share NOT
-    localized). eta*(X) is not defined (n.d.) when the ceiling is below 0.5
+    eta = 1e4. eta*(X) is not defined (n.d.) when the ceiling is below 0.5
     (data: inf).
   * Minimum PVE under the idealized single-effect bound (Equation 15):
-    eta*(X) (1 - h^2) / N, computed here directly from eta*(X). (The
-    `pve_simple_regression_*` and `pve_fullGRM_eq14floor_*` columns of
-    thresholds_pve.csv are NOT used: the former is eta*/N without the
-    (1 - h^2) factor, the latter is the retired single full-GRM floor.)
-  * GWAS detection floor (Equation 10): q_min = 30 h^2 / M_e, with the
-    M_e (pig 4,000; cattle 10,000; human 7e5, the empirical EIG98
-    of European-ancestry LD; Supplementary Note S15).
+    eta*(X) (1 - h^2) / N, computed here directly from eta*(X).
+  * GWAS detection floor (Equation 10): q_min = 30 h^2 / M_e, with
+    M_e = 4,000 in pigs, 10,000 in cattle, and 7e5 in humans (the empirical
+    EIG98 of European-ancestry LD; Supplementary Note S15).
 
 Outputs (in --out_dir):
   table3_finemap.csv            Table 3: four populations x (+-10, +-100 kb);
@@ -69,15 +65,14 @@ def sig3(x):
 
 
 def load(d):
-    ls = pd.read_csv(os.path.join(d, 'lambda_star.csv'))
+    ls = pd.read_csv(os.path.join(d, 'eta_star.csv'))
     ls = ls[ls['run'] == 'main'].copy()
-    ls['ceiling_new'] = 1.0 - ls['ceiling']
-    ls['defined'] = np.isfinite(ls['lambda_star']) & (ls['ceiling_new'] >= 0.5)
-    bad = ls[np.isfinite(ls['lambda_star']) != (ls['ceiling_new'] >= 0.5)]
+    ls['defined'] = np.isfinite(ls['eta_star']) & (ls['ceiling'] >= 0.5)
+    bad = ls[np.isfinite(ls['eta_star']) != (ls['ceiling'] >= 0.5)]
     if len(bad):
         print('WARNING: eta* finite/inf disagrees with ceiling >= 0.5:')
         print(bad.to_string())
-    ls.loc[~ls['defined'], ['lambda_star', 'ci_lo', 'ci_hi']] = np.nan
+    ls.loc[~ls['defined'], ['eta_star', 'ci_lo', 'ci_hi']] = np.nan
     ls['window'] = ls['window'].str.replace('±', '+-', regex=False)
     ls['Me'] = ls['population'].map(ME)
     ls['pop_order'] = ls['population'].map(MAIN_ORDER.index)
@@ -89,14 +84,14 @@ def main():
     ap = argparse.ArgumentParser(description='Table 3 and Supplementary '
                                  'Table 9 (fine-mapping resolution).')
     ap.add_argument('--data_dir', default=DEFAULT_DATA,
-                    help='revision figure_data folder (default: %(default)s)')
+                    help='figure_data folder (default: %(default)s)')
     ap.add_argument('--out_dir', default='tables')
     args = ap.parse_args()
     os.makedirs(args.out_dir, exist_ok=True)
 
     ls = load(args.data_dir)
     ds = pd.read_csv(os.path.join(args.data_dir, 'datasets.csv'))
-    n_ref = dict(zip(ds['population'], ds['n_unrelated_parts_A_C']))
+    n_ref = dict(zip(ds['population'], ds['n_unrelated']))
     ls['n'] = ls['population'].map(n_ref)
 
     def eta_txt(x):
@@ -108,14 +103,14 @@ def main():
         'individuals': ls['n'],
         'maf_class': ls['maf_class'],
         'X_kb': ls['window_kb'],
-        'eta_star': ls['lambda_star'].map(eta_txt),
+        'eta_star': ls['eta_star'].map(eta_txt),
         'eta_star_ci_lo': ls['ci_lo'].map(eta_txt),
         'eta_star_ci_hi': ls['ci_hi'].map(eta_txt),
-        'ceiling': ls['ceiling_new'].map(lambda x: f'{x:.3f}'),
+        'ceiling': ls['ceiling'].map(lambda x: f'{x:.3f}'),
     })
     for h2 in H2S:
         for N in NS:
-            v = 100 * ls['lambda_star'] * (1 - h2) / N
+            v = 100 * ls['eta_star'] * (1 - h2) / N
             s9[f'required_pve_h2_{h2}_N{N}_pct'] = v.map(sig3)
     s9.to_csv(os.path.join(args.out_dir, 'tableS9_idealized.csv'),
               index=False)
@@ -133,14 +128,14 @@ def main():
                 'Population': pop,
                 'n': int(a['n']),
                 'Window': f'+-{w} kb',
-                'eta_star_all': sig3(a['lambda_star']),
-                'eta_star_common': sig3(c['lambda_star']),
-                'ceiling_all': f"{a['ceiling_new']:.2f}",
-                'ceiling_common': f"{c['ceiling_new']:.2f}",
+                'eta_star_all': sig3(a['eta_star']),
+                'eta_star_common': sig3(c['eta_star']),
+                'ceiling_all': f"{a['ceiling']:.2f}",
+                'ceiling_common': f"{c['ceiling']:.2f}",
                 'pve_idealized_all_pct':
-                    sig3(100 * a['lambda_star'] * (1 - h2) / N),
+                    sig3(100 * a['eta_star'] * (1 - h2) / N),
                 'pve_idealized_common_pct':
-                    sig3(100 * c['lambda_star'] * (1 - h2) / N),
+                    sig3(100 * c['eta_star'] * (1 - h2) / N),
                 'Me': me,
                 'q_min_pct': sig3(100 * 30 * h2 / me),
             })
